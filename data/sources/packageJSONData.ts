@@ -160,7 +160,7 @@ export const packageJSONData = {
       }
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -250,7 +250,7 @@ export const packageJSONData = {
       "codsen-utils": "^1.10.3"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -340,7 +340,7 @@ export const packageJSONData = {
       "codsen-utils": "^1.10.3"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -426,7 +426,7 @@ export const packageJSONData = {
       }
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -519,7 +519,7 @@ export const packageJSONData = {
       "codsen-utils": "^1.10.3"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -606,7 +606,7 @@ export const packageJSONData = {
       }
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -706,7 +706,7 @@ export const packageJSONData = {
       "object-path": "^0.11.8"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -800,7 +800,7 @@ export const packageJSONData = {
       "codsen-utils": "^1.10.3"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -897,7 +897,7 @@ export const packageJSONData = {
       "codsen-utils": "^1.10.3"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -1019,7 +1019,7 @@ export const packageJSONData = {
       "util-array-object-or-both": "^5.2.2"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -1108,7 +1108,7 @@ export const packageJSONData = {
       }
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -1196,7 +1196,7 @@ export const packageJSONData = {
       "ranges-is-index-within": "^4.2.1"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -1281,7 +1281,7 @@ export const packageJSONData = {
       "codsen-utils": "^1.10.3"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -1350,7 +1350,7 @@ export const packageJSONData = {
       "codsen-utils": "^1.10.3"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -1426,7 +1426,7 @@ export const packageJSONData = {
       }
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -1512,7 +1512,7 @@ export const packageJSONData = {
       "@types/picomatch": "^4.0.3"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -1591,7 +1591,7 @@ export const packageJSONData = {
       "codsen-format-diagnostic-value": "^1.1.1"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -1677,7 +1677,7 @@ export const packageJSONData = {
       "codsen-utils": "^1.10.3"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -1767,7 +1767,7 @@ export const packageJSONData = {
       "currency.js": "^2.0.4"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -1850,13 +1850,13 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "@inquirer/prompts": "^7.10.1",
+      "@inquirer/prompts": "^8.8.2",
       "codsen-glob": "^1.1.2",
       "codsen-utils": "^1.10.3",
       "csv-sort": "^7.2.6"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -1944,7 +1944,7 @@ export const packageJSONData = {
       "string-remove-thousand-separators": "^7.2.6"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -2027,7 +2027,7 @@ export const packageJSONData = {
     },
     "dependencies": {
       "all-named-html-entities": "^3.2.1",
-      "ansi-regex": "^6.3.0",
+      "ansi-regex": "^6.6.0",
       "codsen-utils": "^1.10.3",
       "html-entities-not-email-friendly": "^0.10.1",
       "html-entity-codec": "^1.1.0",
@@ -2048,7 +2048,7 @@ export const packageJSONData = {
       "test-mixer": "^4.4.3"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -2136,10 +2136,10 @@ export const packageJSONData = {
     "devDependencies": {
       "ast-monkey": "^10.0.1",
       "codsen-glob": "^1.1.2",
-      "p-map": "^7.0.7"
+      "p-map": "^7.1.2"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -2221,7 +2221,7 @@ export const packageJSONData = {
       "codsen-utils": "^1.10.3"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -2298,14 +2298,14 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "@inquirer/prompts": "^7.10.1",
+      "@inquirer/prompts": "^8.8.2",
       "codsen-glob": "^1.1.2",
       "codsen-utils": "^1.10.3",
       "email-all-chars-within-ascii": "^5.2.6",
       "string-left-right": "^6.2.5"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -2399,7 +2399,7 @@ export const packageJSONData = {
       "string-uglify": "^3.2.2"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -2486,7 +2486,7 @@ export const packageJSONData = {
       "string-unfancy": "^6.3.1"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -2570,7 +2570,7 @@ export const packageJSONData = {
       "string-left-right": "^6.2.5"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -2658,7 +2658,7 @@ export const packageJSONData = {
       "generate-atomic-css": "^3.2.5"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -2736,7 +2736,7 @@ export const packageJSONData = {
       }
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -2838,7 +2838,7 @@ export const packageJSONData = {
       "test-mixer": "^4.4.3"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -2918,7 +2918,7 @@ export const packageJSONData = {
       }
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -3004,7 +3004,7 @@ export const packageJSONData = {
       }
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -3089,7 +3089,7 @@ export const packageJSONData = {
       }
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -3180,7 +3180,7 @@ export const packageJSONData = {
       "string-match-left-right": "^9.2.6"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -3271,7 +3271,7 @@ export const packageJSONData = {
       "test-mixer": "^4.4.3"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -3357,7 +3357,7 @@ export const packageJSONData = {
       }
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -3446,7 +3446,7 @@ export const packageJSONData = {
       "ranges-apply": "^7.2.6"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -3526,7 +3526,7 @@ export const packageJSONData = {
       }
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -3615,7 +3615,7 @@ export const packageJSONData = {
       "ranges-push": "^7.3.3"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -3704,7 +3704,7 @@ export const packageJSONData = {
       "js-row-num": "^7.2.6"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -3784,10 +3784,10 @@ export const packageJSONData = {
       "codsen-glob": "^1.1.2",
       "codsen-utils": "^1.10.3",
       "json-comb-core": "^8.2.7",
-      "p-map": "^7.0.7"
+      "p-map": "^7.1.2"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -3875,14 +3875,14 @@ export const packageJSONData = {
       "object-no-new-keys": "^5.3.5",
       "object-set-all-values-to": "^6.2.6",
       "semver-compare": "^1.0.0",
-      "sort-keys": "^5.1.0"
+      "sort-keys": "^6.0.1"
     },
     "devDependencies": {
       "@types/semver-compare": "^1.0.3",
-      "p-map": "^7.0.7"
+      "p-map": "^7.1.2"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -3961,13 +3961,13 @@ export const packageJSONData = {
     },
     "dependencies": {
       "codsen-glob": "^1.1.2",
-      "sort-package-json": "^2.15.1"
+      "sort-package-json": "^3.7.1"
     },
     "devDependencies": {
-      "p-map": "^7.0.7"
+      "p-map": "^7.1.2"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -4067,7 +4067,7 @@ export const packageJSONData = {
       "string-remove-duplicate-heads-tails": "^7.2.6"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -4152,7 +4152,7 @@ export const packageJSONData = {
       "codsen-utils": "^1.10.3"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -4239,10 +4239,10 @@ export const packageJSONData = {
       "lerna-clean-changelogs": "^5.2.6"
     },
     "devDependencies": {
-      "p-map": "^7.0.7"
+      "p-map": "^7.1.2"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -4326,7 +4326,7 @@ export const packageJSONData = {
       "codsen-utils": "^1.10.3"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -4409,7 +4409,7 @@ export const packageJSONData = {
       "codsen-utils": "^1.10.3"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -4502,7 +4502,7 @@ export const packageJSONData = {
       "codsen-utils": "^1.10.3"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -4592,7 +4592,7 @@ export const packageJSONData = {
       "object-merge-advanced": "^14.2.5"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -4676,7 +4676,7 @@ export const packageJSONData = {
       "codsen-utils": "^1.10.3"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -4761,7 +4761,7 @@ export const packageJSONData = {
       "str-indexes-of-plus": "^5.2.2"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -4849,7 +4849,7 @@ export const packageJSONData = {
       "util-nonempty": "^5.2.3"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -4934,7 +4934,7 @@ export const packageJSONData = {
       "codsen-utils": "^1.10.3"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -5018,7 +5018,7 @@ export const packageJSONData = {
       "codsen-utils": "^1.10.3"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -5105,7 +5105,7 @@ export const packageJSONData = {
       "ranges-merge": "^9.2.6"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -5191,7 +5191,7 @@ export const packageJSONData = {
       "ranges-apply": "^7.2.6"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -5271,7 +5271,7 @@ export const packageJSONData = {
       "ranges-merge": "^9.2.6"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -5346,7 +5346,7 @@ export const packageJSONData = {
       }
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -5433,7 +5433,7 @@ export const packageJSONData = {
       "ranges-sort": "^6.2.5"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -5513,7 +5513,7 @@ export const packageJSONData = {
       "ranges-invert": "^6.2.6"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -5598,7 +5598,7 @@ export const packageJSONData = {
       "string-collapse-leading-whitespace": "^7.3.1"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -5679,7 +5679,7 @@ export const packageJSONData = {
       "codsen-utils": "^1.10.3"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -5764,7 +5764,7 @@ export const packageJSONData = {
       }
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -5843,14 +5843,14 @@ export const packageJSONData = {
     "dependencies": {
       "@types/hast": "^3.0.5",
       "unified": "^11.0.5",
-      "unist-util-visit": "^5.1.0"
+      "unist-util-visit": "^5.2.0"
     },
     "devDependencies": {
       "rehype": "^13.0.2",
       "rehype-parse": "^9.0.1"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -5936,7 +5936,7 @@ export const packageJSONData = {
       }
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -6029,7 +6029,7 @@ export const packageJSONData = {
       "vfile": "^6.0.3"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -6109,7 +6109,7 @@ export const packageJSONData = {
       }
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -6192,7 +6192,7 @@ export const packageJSONData = {
       "ranges-apply": "^7.2.6"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -6279,7 +6279,7 @@ export const packageJSONData = {
       }
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -6366,7 +6366,7 @@ export const packageJSONData = {
       }
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -6453,7 +6453,7 @@ export const packageJSONData = {
       "test-mixer": "^4.4.3"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -6542,7 +6542,7 @@ export const packageJSONData = {
       "test-mixer": "^4.4.3"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -6625,7 +6625,7 @@ export const packageJSONData = {
       "string-left-right": "^6.2.5"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -6711,7 +6711,7 @@ export const packageJSONData = {
       "string-match-left-right": "^9.2.6"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -6798,7 +6798,7 @@ export const packageJSONData = {
       "string-left-right": "^6.2.5"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -6889,7 +6889,7 @@ export const packageJSONData = {
       "string-typo-match": "^1.1.0"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -6975,7 +6975,7 @@ export const packageJSONData = {
       "codsen-utils": "^1.10.3"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -7057,7 +7057,7 @@ export const packageJSONData = {
       "codsen-utils": "^1.10.3"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -7140,7 +7140,7 @@ export const packageJSONData = {
       "codsen-utils": "^1.10.3"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -7225,7 +7225,7 @@ export const packageJSONData = {
       "codsen-utils": "^1.10.3"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -7317,7 +7317,7 @@ export const packageJSONData = {
       "string-trim-spaces-only": "^5.3.1"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -7403,7 +7403,7 @@ export const packageJSONData = {
       "ranges-push": "^7.3.3"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -7497,7 +7497,7 @@ export const packageJSONData = {
       "string-strip-html": "^13.7.8"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -7593,7 +7593,7 @@ export const packageJSONData = {
       "ranges-invert": "^6.2.6"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -7679,7 +7679,7 @@ export const packageJSONData = {
       "codsen-format-diagnostic-value": "^1.1.1"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -7765,7 +7765,7 @@ export const packageJSONData = {
       }
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -7852,7 +7852,7 @@ export const packageJSONData = {
       "various": {}
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -7940,7 +7940,7 @@ export const packageJSONData = {
       "html-entity-codec": "^1.1.0"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -8024,7 +8024,7 @@ export const packageJSONData = {
       "codsen-utils": "^1.10.3"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -8113,7 +8113,7 @@ export const packageJSONData = {
       "string-left-right": "^6.2.5"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -8208,10 +8208,10 @@ export const packageJSONData = {
       "package-json": "^10.0.1"
     },
     "devDependencies": {
-      "p-map": "^7.0.7"
+      "p-map": "^7.1.2"
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -8294,7 +8294,7 @@ export const packageJSONData = {
       "various": {}
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
@@ -8374,7 +8374,7 @@ export const packageJSONData = {
       }
     },
     "engines": {
-      "node": ">=18.20.8"
+      "node": ">=20.19.4"
     },
     "publishConfig": {
       "registry": "https://registry.npmjs.org/"
