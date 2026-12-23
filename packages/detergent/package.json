@@ -71,7 +71,7 @@
   },
   "dependencies": {
     "all-named-html-entities": "^3.2.1",
-    "ansi-regex": "^6.3.0",
+    "ansi-regex": "^6.6.0",
     "codsen-utils": "^1.10.3",
     "html-entities-not-email-friendly": "^0.10.1",
     "html-entity-codec": "^1.1.0",
@@ -92,7 +92,7 @@
     "test-mixer": "^4.4.3"
   },
   "engines": {
-    "node": ">=18.20.8"
+    "node": ">=20.19.4"
   },
   "publishConfig": {
     "registry": "https://registry.npmjs.org/"

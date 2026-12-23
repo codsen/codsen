@@ -588,11 +588,9 @@ function det(str: string, opts?: Partial<Opts>): Res {
                 (!configuredTagName.startsWith("/") &&
                   !(
                     // slash is present
-                    (
-                      tag.slashPresent &&
-                      // and it's frontal (slash as in </td> not <br/>)
-                      tag.slashPresent < tag.nameEnds
-                    )
+                    tag.slashPresent &&
+                    // and it's frontal (slash as in </td> not <br/>)
+                    tag.slashPresent < tag.nameEnds
                   ) &&
                   tagName !== null &&
                   tagName === removeTrailingSlash(configuredTagName)),
