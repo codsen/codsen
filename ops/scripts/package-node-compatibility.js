@@ -59,7 +59,7 @@ const MAX_OUTPUT_BYTES = 50 * 1024 * 1024;
 const CHILD_TIMEOUT_MS = 30_000;
 const PACK_TIMEOUT_MS = 5 * 60_000;
 const INSTALL_TIMEOUT_MS = 15 * 60_000;
-const UNIT_TIMEOUT_MS = 120_000;
+const UNIT_TIMEOUT_MS = 5 * 60_000;
 const COPY_EXCLUSIONS = new Set([
   ".turbo",
   "coverage",
