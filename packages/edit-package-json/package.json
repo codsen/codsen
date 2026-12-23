@@ -76,10 +76,10 @@
   "devDependencies": {
     "ast-monkey": "^10.0.1",
     "codsen-glob": "^1.1.2",
-    "p-map": "^7.0.7"
+    "p-map": "^7.1.2"
   },
   "engines": {
-    "node": ">=18.20.8"
+    "node": ">=20.19.4"
   },
   "publishConfig": {
     "registry": "https://registry.npmjs.org/"
