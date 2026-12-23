@@ -370,11 +370,9 @@ function isAttrClosing(
         //                      here
         !(
           // rule must not trigger before the suspected quote index
-          (
-            i >= isThisClosingIdx &&
-            // there's colon to the left of a suspected quote
-            str[left(str, isThisClosingIdx) as number] === ":"
-          )
+          i >= isThisClosingIdx &&
+          // there's colon to the left of a suspected quote
+          str[left(str, isThisClosingIdx) as number] === ":"
         );
 
       DEV && console.log(`RES:`);
@@ -829,11 +827,9 @@ function isAttrClosing(
       //                       here
       !(
         // we're part the suspected closing, on another closing
-        (
-          i > isThisClosingIdx + 1 &&
-          // colon is to the left of suspected
-          str[left(str, isThisClosingIdx) as number] === ":"
-        )
+        i > isThisClosingIdx + 1 &&
+        // colon is to the left of suspected
+        str[left(str, isThisClosingIdx) as number] === ":"
       ) &&
       //
       // the suspected quote is the fourth,
@@ -965,15 +961,13 @@ function isAttrClosing(
             //         ^   ^       ^
             //        /    |        \
             //   start   suspected   we're here
-            (
-              (lastQuoteWasMatched &&
-                lastMatchedQuotesPairsStartIsAt === idxOfAttrOpening &&
-                lastMatchedQuotesPairsEndIsAt === isThisClosingIdx) ||
-              // or quotes can be mismatching, but last chunk's start should
-              // match a confirmed attribute regex (with matching quotes and
-              // equal present)
-              guaranteedAttrStartsAtX(str, chunkStartsAt as number)
-            )
+            (lastQuoteWasMatched &&
+              lastMatchedQuotesPairsStartIsAt === idxOfAttrOpening &&
+              lastMatchedQuotesPairsEndIsAt === isThisClosingIdx) ||
+            // or quotes can be mismatching, but last chunk's start should
+            // match a confirmed attribute regex (with matching quotes and
+            // equal present)
+            guaranteedAttrStartsAtX(str, chunkStartsAt as number)
           ) &&
           //
           // continuing with catch clauses of the insurance case:
