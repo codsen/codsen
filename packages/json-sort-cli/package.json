@@ -66,13 +66,13 @@
   },
   "dependencies": {
     "codsen-glob": "^1.1.2",
-    "sort-package-json": "^2.15.1"
+    "sort-package-json": "^3.7.1"
   },
   "devDependencies": {
-    "p-map": "^7.0.7"
+    "p-map": "^7.1.2"
   },
   "engines": {
-    "node": ">=18.20.8"
+    "node": ">=20.19.4"
   },
   "publishConfig": {
     "registry": "https://registry.npmjs.org/"
