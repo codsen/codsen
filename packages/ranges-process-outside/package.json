@@ -60,7 +60,7 @@
     "ranges-invert": "^6.2.6"
   },
   "engines": {
-    "node": ">=18.20.8"
+    "node": ">=20.19.4"
   },
   "publishConfig": {
     "registry": "https://registry.npmjs.org/"
