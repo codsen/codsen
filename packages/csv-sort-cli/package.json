@@ -70,13 +70,13 @@
     }
   },
   "dependencies": {
-    "@inquirer/prompts": "^7.10.1",
+    "@inquirer/prompts": "^8.8.2",
     "codsen-glob": "^1.1.2",
     "codsen-utils": "^1.10.3",
     "csv-sort": "^7.2.6"
   },
   "engines": {
-    "node": ">=18.20.8"
+    "node": ">=20.19.4"
   },
   "publishConfig": {
     "registry": "https://registry.npmjs.org/"
