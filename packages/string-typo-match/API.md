@@ -14,7 +14,7 @@ const result = matcher.match("scren");
 // result.bestMatch === "screen"
 ```
 
-Node.js support starts at `18.20.8`. The ESM build exports `matchTypos`,
+Node.js support starts at `20.19.4`. The ESM build exports `matchTypos`,
 `createMatcher`, `defaults`, and `version`, plus generated TypeScript types.
 The direct-browser `dist/string-typo-match.umd.js` script exposes the same API
 as `stringTypoMatch` and targets the repository's Chromium 58 contract.

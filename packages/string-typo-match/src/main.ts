@@ -15,9 +15,7 @@ export interface TypoCosts {
 }
 
 export type Keyboard =
-  | null
-  | "qwerty"
-  | Readonly<Record<string, readonly string[]>>;
+  null | "qwerty" | Readonly<Record<string, readonly string[]>>;
 
 export interface MatchOptions {
   maxEvents: 1 | 2;
