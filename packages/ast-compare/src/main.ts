@@ -11,12 +11,7 @@ import { version as v } from "../package.json";
 const version: string = v;
 
 export type JsonValue =
-  | string
-  | number
-  | boolean
-  | null
-  | JsonObject
-  | JsonArray;
+  string | number | boolean | null | JsonObject | JsonArray;
 export type JsonObject = {
   readonly [Key in string]?: JsonValue | undefined;
 };
