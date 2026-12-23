@@ -41,12 +41,7 @@ export interface HeadsAndTailsObj {
 
 export type CountThreshold = number | false | null;
 export type IgnorePreset =
-  | "all"
-  | "hexo"
-  | "hugo"
-  | "jinja"
-  | "liquid"
-  | "nunjucks";
+  "all" | "hexo" | "hugo" | "jinja" | "liquid" | "nunjucks";
 export type IgnoreEntry = HeadsAndTailsObj | IgnorePreset;
 export type TagRange =
   | readonly [from: number, to: number]
