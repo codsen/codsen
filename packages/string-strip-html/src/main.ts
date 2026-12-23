@@ -109,11 +109,7 @@ export interface CdataTag extends TokenBase {
 }
 
 export type CallbackToken =
-  | CompleteTag
-  | IncompleteTag
-  | InferredTag
-  | CommentTag
-  | CdataTag;
+  CompleteTag | IncompleteTag | InferredTag | CommentTag | CdataTag;
 
 export type Tag = CallbackToken;
 

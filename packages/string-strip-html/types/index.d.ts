@@ -55,11 +55,7 @@ interface CdataTag extends TokenBase {
   readonly kind: "cdata";
 }
 type CallbackToken =
-  | CompleteTag
-  | IncompleteTag
-  | InferredTag
-  | CommentTag
-  | CdataTag;
+  CompleteTag | IncompleteTag | InferredTag | CommentTag | CdataTag;
 type Tag = CallbackToken;
 type CallbackRange = readonly [
   from: number,
