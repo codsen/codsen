@@ -20,9 +20,7 @@ export interface ReadonlyTreeObject {
 export interface ReadonlyTreeArray extends ReadonlyArray<ReadonlyTreeValue> {}
 
 export type ReadonlyTreeValue =
-  | TreePrimitive
-  | ReadonlyTreeObject
-  | ReadonlyTreeArray;
+  TreePrimitive | ReadonlyTreeObject | ReadonlyTreeArray;
 
 export interface TreeObject {
   [key: string]: TreeValue;
@@ -69,8 +67,7 @@ export interface InputOpts {
 }
 
 export type SelectorOpts<Value = ReadonlyTreeValue> =
-  | { key: string; val?: Value | undefined }
-  | { key?: null; val: Value };
+  { key: string; val?: Value | undefined } | { key?: null; val: Value };
 
 export type Opts<Value = ReadonlyTreeValue> = InputOpts & SelectorOpts<Value>;
 
@@ -466,8 +463,7 @@ function setOwnValue(
 }
 
 type InspectResult =
-  | { keys: string[]; ok: true }
-  | { ok: false; reason: string };
+  { keys: string[]; ok: true } | { ok: false; reason: string };
 
 type CloneResult =
   | {
