@@ -65,14 +65,14 @@
   "dependencies": {
     "@types/hast": "^3.0.5",
     "unified": "^11.0.5",
-    "unist-util-visit": "^5.1.0"
+    "unist-util-visit": "^5.2.0"
   },
   "devDependencies": {
     "rehype": "^13.0.2",
     "rehype-parse": "^9.0.1"
   },
   "engines": {
-    "node": ">=18.20.8"
+    "node": ">=20.19.4"
   },
   "publishConfig": {
     "registry": "https://registry.npmjs.org/"
