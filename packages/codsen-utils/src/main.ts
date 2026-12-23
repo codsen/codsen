@@ -72,12 +72,7 @@ const objectConstructorSource = functionToString.call(Object);
 
 // From "type-fest" by Sindre Sorhus:
 export type JSONValue =
-  | string
-  | number
-  | boolean
-  | null
-  | JSONObject
-  | JSONArray;
+  string | number | boolean | null | JSONObject | JSONArray;
 export type JsonObject = { [Key in string]?: JSONValue };
 export type JSONArray = JSONValue[];
 export interface JSONObject {
