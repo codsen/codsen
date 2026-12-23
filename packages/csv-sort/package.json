@@ -78,7 +78,7 @@
     "currency.js": "^2.0.4"
   },
   "engines": {
-    "node": ">=18.20.8"
+    "node": ">=20.19.4"
   },
   "publishConfig": {
     "registry": "https://registry.npmjs.org/"
