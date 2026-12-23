@@ -17,9 +17,7 @@ export interface TreeObject {
   [key: string]: TreeValue;
 }
 export type ReadonlyTreeValue =
-  | TreePrimitive
-  | ReadonlyTreeArray
-  | ReadonlyTreeObject;
+  TreePrimitive | ReadonlyTreeArray | ReadonlyTreeObject;
 export interface ReadonlyTreeArray extends ReadonlyArray<ReadonlyTreeValue> {}
 export interface ReadonlyTreeObject {
   readonly [key: string]: ReadonlyTreeValue;

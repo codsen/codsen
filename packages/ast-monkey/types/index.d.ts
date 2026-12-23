@@ -72,13 +72,7 @@ declare function traverse(tree1: TreeValue, cb1: Callback): TreeValue;
 
 declare const version: string;
 type JsonValue =
-  | string
-  | number
-  | boolean
-  | null
-  | undefined
-  | JsonObject
-  | JsonArray;
+  string | number | boolean | null | undefined | JsonObject | JsonArray;
 type JsonObject = {
   [Key in string]?: JsonValue;
 };

@@ -96,8 +96,7 @@ export interface GetOpts extends OnlyOpts {
 }
 
 type LegacySetOpts =
-  | { key: string; val?: JsonValue }
-  | { key?: null; val: JsonValue };
+  { key: string; val?: JsonValue } | { key?: null; val: JsonValue };
 
 export type SetOpts = { index: TraversalIndex } & LegacySetOpts;
 
