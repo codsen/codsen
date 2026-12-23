@@ -73,7 +73,7 @@
     "test-mixer": "^4.4.3"
   },
   "engines": {
-    "node": ">=18.20.8"
+    "node": ">=20.19.4"
   },
   "publishConfig": {
     "registry": "https://registry.npmjs.org/"
