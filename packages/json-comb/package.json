@@ -1,6 +1,6 @@
 {
   "name": "json-comb",
-  "version": "0.11.7",
+  "version": "0.12.0",
   "description": "Command line app to manage sets of JSON files",
   "keywords": [
     "app",
@@ -64,9 +64,9 @@
     }
   },
   "dependencies": {
-    "codsen-glob": "^1.1.2",
-    "codsen-utils": "^1.10.3",
-    "json-comb-core": "^8.2.7",
+    "codsen-glob": "^2.0.0",
+    "codsen-utils": "^2.0.0",
+    "json-comb-core": "^9.0.0",
     "p-map": "^7.1.2"
   },
   "engines": {

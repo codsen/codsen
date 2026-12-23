@@ -1,6 +1,6 @@
 {
   "name": "string-left-right",
-  "version": "6.2.5",
+  "version": "7.0.0",
   "description": "Looks up the first non-whitespace character to the left/right of a given index",
   "keywords": [
     "check",
@@ -69,7 +69,7 @@
     }
   },
   "dependencies": {
-    "codsen-utils": "^1.10.3"
+    "codsen-utils": "^2.0.0"
   },
   "engines": {
     "node": ">=20.19.4"

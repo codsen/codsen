@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## 5.0.0 (2026-12-23)
+
+- feat(generate-atomic-css-cli)!: require Node.js 20.19.4 or newer ([bad95f7](https://github.com/codsen/codsen/commit/bad95f7ac3d6707a7aa06e5cafbcdae688b2613f))
+
+### BREAKING CHANGES
+
+- Node.js 18 is no longer supported; the minimum is now Node.js 20.19.4.
+
 ## 4.2.5 (2026-09-06)
 
 ### Bug Fixes

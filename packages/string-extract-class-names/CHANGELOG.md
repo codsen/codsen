@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## 9.0.0 (2026-12-23)
+
+- feat(string-extract-class-names)!: require Node.js 20.19.4 or newer ([1494585](https://github.com/codsen/codsen/commit/1494585fca096501966281e2c8a8a79d154885f6))
+
+### BREAKING CHANGES
+
+- Node.js 18 is no longer supported; the minimum is now Node.js 20.19.4.
+
 ## 8.4.0 (2026-09-09)
 
 ### Features

@@ -1,6 +1,6 @@
 {
   "name": "string-collapse-white-space",
-  "version": "11.2.7",
+  "version": "12.0.0",
   "description": "Replace chunks of whitespace with a single spaces",
   "keywords": [
     "chunk",
@@ -65,12 +65,12 @@
     }
   },
   "dependencies": {
-    "codsen-utils": "^1.10.3",
-    "ranges-apply": "^7.2.6",
-    "ranges-push": "^7.3.3"
+    "codsen-utils": "^2.0.0",
+    "ranges-apply": "^8.0.0",
+    "ranges-push": "^8.0.0"
   },
   "devDependencies": {
-    "test-mixer": "^4.4.3"
+    "test-mixer": "^5.0.0"
   },
   "engines": {
     "node": ">=20.19.4"

@@ -1,6 +1,6 @@
 {
   "name": "ranges-merge",
-  "version": "9.2.6",
+  "version": "10.0.0",
   "description": "Merge and sort string index ranges",
   "keywords": [
     "index",
@@ -69,8 +69,8 @@
     }
   },
   "dependencies": {
-    "codsen-utils": "^1.10.3",
-    "ranges-sort": "^6.2.5"
+    "codsen-utils": "^2.0.0",
+    "ranges-sort": "^7.0.0"
   },
   "engines": {
     "node": ">=20.19.4"

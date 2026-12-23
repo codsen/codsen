@@ -1,6 +1,6 @@
 {
   "name": "object-no-new-keys",
-  "version": "5.3.5",
+  "version": "6.0.0",
   "description": "Check, does a plain object (AST/JSON) has any unique keys, not present in a reference object (another AST/JSON)",
   "keywords": [
     "compare",
@@ -68,7 +68,7 @@
     }
   },
   "dependencies": {
-    "codsen-utils": "^1.10.3"
+    "codsen-utils": "^2.0.0"
   },
   "engines": {
     "node": ">=20.19.4"

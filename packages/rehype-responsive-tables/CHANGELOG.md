@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## 3.0.0 (2026-12-23)
+
+- feat(rehype-responsive-tables)!: require Node.js 20.19.4 or newer ([1f1398b](https://github.com/codsen/codsen/commit/1f1398b6ac61c218934f6c6a84b30b61f4a899ee))
+
+### BREAKING CHANGES
+
+- Node.js 18 is no longer supported; the minimum is now Node.js 20.19.4.
+
 ## 2.2.0 (2026-08-19)
 
 ### Bug Fixes

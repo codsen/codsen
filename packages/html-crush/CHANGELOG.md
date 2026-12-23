@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## 7.0.0 (2026-12-23)
+
+- feat(html-crush)!: require Node.js 20.19.4 or newer ([c2fc2b6](https://github.com/codsen/codsen/commit/c2fc2b6b71637fc461053bea796c6f594a766c3f))
+
+### BREAKING CHANGES
+
+- Node.js 18 is no longer supported; the minimum is now Node.js 20.19.4.
+
 ## 6.3.5 (2026-09-29)
 
 ### Bug Fixes

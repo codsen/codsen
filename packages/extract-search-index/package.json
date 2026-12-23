@@ -1,6 +1,6 @@
 {
   "name": "extract-search-index",
-  "version": "2.2.11",
+  "version": "3.0.0",
   "description": "Extract unique keyword input list string for search",
   "keywords": [
     "string",
@@ -67,10 +67,10 @@
     }
   },
   "dependencies": {
-    "codsen-utils": "^1.10.3",
-    "html-entity-codec": "^1.1.0",
-    "string-strip-html": "^13.7.8",
-    "string-unfancy": "^6.3.1"
+    "codsen-utils": "^2.0.0",
+    "html-entity-codec": "^2.0.0",
+    "string-strip-html": "^14.0.0",
+    "string-unfancy": "^7.0.0"
   },
   "engines": {
     "node": ">=20.19.4"

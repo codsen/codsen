@@ -1,6 +1,6 @@
 {
   "name": "codsen-glob",
-  "version": "1.1.2",
+  "version": "2.0.0",
   "description": "Fast file globbing",
   "keywords": ["files", "filesystem", "glob", "globbing"],
   "homepage": "https://codsen.com/os/codsen-glob",

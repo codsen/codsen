@@ -1,6 +1,6 @@
 {
   "name": "util-array-object-or-both",
-  "version": "5.2.2",
+  "version": "6.0.0",
   "description": "Validate and normalise user choice: array, object or both?",
   "keywords": [
     "array",

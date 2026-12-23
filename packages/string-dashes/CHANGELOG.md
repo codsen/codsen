@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## 2.0.0 (2026-12-23)
+
+- feat(string-dashes)!: require Node.js 20.19.4 or newer ([c9e79a1](https://github.com/codsen/codsen/commit/c9e79a1abb179232d5c628d8f48445c996bd6b47))
+
+### BREAKING CHANGES
+
+- Node.js 18 is no longer supported; the minimum is now Node.js 20.19.4.
+
 ## 1.4.5 (2026-09-07)
 
 ### Bug Fixes

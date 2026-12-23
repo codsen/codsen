@@ -1,6 +1,6 @@
 {
   "name": "csv-sort",
-  "version": "7.2.6",
+  "version": "8.0.0",
   "description": "Sort double-entry bookkeeping CSV from internet banking",
   "keywords": [
     "accountancy",
@@ -73,8 +73,8 @@
     }
   },
   "dependencies": {
-    "codsen-utils": "^1.10.3",
-    "csv-split-easy": "^7.2.6",
+    "codsen-utils": "^2.0.0",
+    "csv-split-easy": "^8.0.0",
     "currency.js": "^2.0.4"
   },
   "engines": {

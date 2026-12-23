@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## 4.0.0 (2026-12-23)
+
+- feat(all-named-html-entities)!: require Node.js 20.19.4 or newer ([30cedcd](https://github.com/codsen/codsen/commit/30cedcd886ff17418ef2baf781d6175db3e00be8))
+
+### BREAKING CHANGES
+
+- Node.js 18 is no longer supported; the minimum is now Node.js 20.19.4.
+
 ## 3.2.1 (2026-09-06)
 
 ### Bug Fixes

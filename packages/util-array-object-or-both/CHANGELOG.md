@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## 6.0.0 (2026-12-23)
+
+- feat(util-array-object-or-both)!: require Node.js 20.19.4 or newer ([c574b47](https://github.com/codsen/codsen/commit/c574b4758ed17e2bf7409a9941969cc8e7f0cc86))
+
+### BREAKING CHANGES
+
+- Node.js 18 is no longer supported; the minimum is now Node.js 20.19.4.
+
 ## 5.2.2 (2026-09-06)
 
 ### Performance Improvements

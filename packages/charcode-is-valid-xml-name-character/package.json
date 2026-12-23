@@ -1,6 +1,6 @@
 {
   "name": "charcode-is-valid-xml-name-character",
-  "version": "3.2.2",
+  "version": "4.0.0",
   "description": "Does a given character belong to XML spec's \"Production 4 OR 4a\" type (is acceptable for XML element's name)",
   "keywords": [
     "4",
@@ -71,7 +71,7 @@
     }
   },
   "dependencies": {
-    "ranges-is-index-within": "^4.2.1"
+    "ranges-is-index-within": "^5.0.0"
   },
   "engines": {
     "node": ">=20.19.4"

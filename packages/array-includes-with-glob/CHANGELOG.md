@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## 6.0.0 (2026-12-23)
+
+- feat(array-includes-with-glob)!: require Node.js 20.19.4 or newer ([5ac6f60](https://github.com/codsen/codsen/commit/5ac6f6067498abe9cdc428b80693bb7b7d01eeb2))
+
+### BREAKING CHANGES
+
+- Node.js 18 is no longer supported; the minimum is now Node.js 20.19.4.
+
 ## 5.2.2 (2026-09-01)
 
 ### Bug Fixes

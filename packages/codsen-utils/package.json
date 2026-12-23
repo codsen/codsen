@@ -1,6 +1,6 @@
 {
   "name": "codsen-utils",
-  "version": "1.10.3",
+  "version": "2.0.0",
   "description": "Various utility functions",
   "keywords": ["codsen", "utility", "helpers"],
   "homepage": "https://codsen.com/os/codsen-utils",
@@ -58,7 +58,7 @@
     }
   },
   "dependencies": {
-    "codsen-format-diagnostic-value": "^1.1.1"
+    "codsen-format-diagnostic-value": "^2.0.0"
   },
   "engines": {
     "node": ">=20.19.4"

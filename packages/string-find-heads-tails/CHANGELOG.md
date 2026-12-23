@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## 7.0.0 (2026-12-23)
+
+- feat(string-find-heads-tails)!: require Node.js 20.19.4 or newer ([f87fc44](https://github.com/codsen/codsen/commit/f87fc4446a9c5d8a7ef81b92a4eedaeec0c627c8))
+
+### BREAKING CHANGES
+
+- Node.js 18 is no longer supported; the minimum is now Node.js 20.19.4.
+
 ## 6.2.4 (2026-09-06)
 
 ### Performance Improvements

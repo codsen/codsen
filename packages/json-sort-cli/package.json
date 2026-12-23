@@ -1,6 +1,6 @@
 {
   "name": "json-sort-cli",
-  "version": "4.3.1",
+  "version": "5.0.0",
   "description": "Deep-sort JSON files or standard input; package.json retains its special key order",
   "keywords": [
     "app",
@@ -65,7 +65,7 @@
     }
   },
   "dependencies": {
-    "codsen-glob": "^1.1.2",
+    "codsen-glob": "^2.0.0",
     "sort-package-json": "^3.7.1"
   },
   "devDependencies": {

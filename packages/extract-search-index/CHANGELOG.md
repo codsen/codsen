@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## 3.0.0 (2026-12-23)
+
+- feat(extract-search-index)!: require Node.js 20.19.4 or newer ([27891b4](https://github.com/codsen/codsen/commit/27891b4fd4263abfec578bc5bbbd9b84efecdd05))
+
+### BREAKING CHANGES
+
+- Node.js 18 is no longer supported; the minimum is now Node.js 20.19.4.
+
 ## 2.2.6 (2026-09-09)
 
 ### Bug Fixes

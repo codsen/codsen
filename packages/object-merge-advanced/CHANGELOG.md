@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## 15.0.0 (2026-12-23)
+
+- feat(object-merge-advanced)!: require Node.js 20.19.4 or newer ([7d70f84](https://github.com/codsen/codsen/commit/7d70f845d8bcc815e30de9d2ff60ab124da7ebf9))
+
+### BREAKING CHANGES
+
+- Node.js 18 is no longer supported; the minimum is now Node.js 20.19.4.
+
 ## 14.2.3 (2026-09-06)
 
 ### Bug Fixes

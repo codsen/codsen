@@ -1,6 +1,6 @@
 {
   "name": "object-all-values-equal-to",
-  "version": "4.2.5",
+  "version": "5.0.0",
   "description": "Does the AST/nested-plain-object/array/whatever contain only one kind of value?",
   "keywords": [
     "all",
@@ -67,7 +67,7 @@
     }
   },
   "dependencies": {
-    "codsen-utils": "^1.10.3"
+    "codsen-utils": "^2.0.0"
   },
   "engines": {
     "node": ">=20.19.4"

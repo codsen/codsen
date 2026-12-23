@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## 5.0.0 (2026-12-23)
+
+- feat(ast-contains-only-empty-space)!: require Node.js 20.19.4 or newer ([31d855a](https://github.com/codsen/codsen/commit/31d855afc589fe5d278fa3f193cffe1de38c6018))
+
+### BREAKING CHANGES
+
+- Node.js 18 is no longer supported; the minimum is now Node.js 20.19.4.
+
 ## 4.2.1 (2026-09-01)
 
 ### Bug Fixes

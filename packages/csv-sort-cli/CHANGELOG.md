@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## 5.0.0 (2026-12-23)
+
+- feat(csv-sort-cli)!: require Node.js 20.19.4 or newer ([a5dc5f1](https://github.com/codsen/codsen/commit/a5dc5f15adbd7223b65b263cb9e11a9248409ea2))
+
+### BREAKING CHANGES
+
+- Node.js 18 is no longer supported; the minimum is now Node.js 20.19.4.
+
 ## 4.2.5 (2026-09-06)
 
 ### Bug Fixes

@@ -1,6 +1,6 @@
 {
   "name": "string-find-heads-tails",
-  "version": "6.2.6",
+  "version": "7.0.0",
   "description": "Finds where are arbitrary templating marker heads and tails located",
   "keywords": [
     "array",
@@ -67,9 +67,9 @@
     }
   },
   "dependencies": {
-    "arrayiffy-if-string": "^5.2.3",
-    "codsen-utils": "^1.10.3",
-    "string-match-left-right": "^9.2.6"
+    "arrayiffy-if-string": "^6.0.0",
+    "codsen-utils": "^2.0.0",
+    "string-match-left-right": "^10.0.0"
   },
   "engines": {
     "node": ">=20.19.4"

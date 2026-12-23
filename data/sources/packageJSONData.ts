@@ -85,7 +85,7 @@ export const packageJSONData = {
   },
   "all-named-html-entities": {
     "name": "all-named-html-entities",
-    "version": "3.2.1",
+    "version": "4.0.0",
     "description": "List of all named HTML entities",
     "keywords": [
       "all",
@@ -168,7 +168,7 @@ export const packageJSONData = {
   },
   "array-includes-with-glob": {
     "name": "array-includes-with-glob",
-    "version": "5.2.5",
+    "version": "6.0.0",
     "description": "Check strings against whole-string wildcard patterns",
     "keywords": [
       "array",
@@ -247,7 +247,7 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "codsen-utils": "^1.10.3"
+      "codsen-utils": "^2.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -258,7 +258,7 @@ export const packageJSONData = {
   },
   "array-pull-all-with-glob": {
     "name": "array-pull-all-with-glob",
-    "version": "7.2.5",
+    "version": "8.0.0",
     "description": "Remove array entries using whole-string wildcard patterns",
     "keywords": [
       "array",
@@ -337,7 +337,7 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "codsen-utils": "^1.10.3"
+      "codsen-utils": "^2.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -348,7 +348,7 @@ export const packageJSONData = {
   },
   "arrayiffy-if-string": {
     "name": "arrayiffy-if-string",
-    "version": "5.2.3",
+    "version": "6.0.0",
     "description": "Put non-empty strings into arrays, turn empty-ones into empty arrays. Bypass everything else.",
     "keywords": [
       "api",
@@ -434,7 +434,7 @@ export const packageJSONData = {
   },
   "ast-compare": {
     "name": "ast-compare",
-    "version": "4.2.7",
+    "version": "5.0.0",
     "description": "Compare anything: AST, objects, arrays, strings and nested thereof",
     "keywords": [
       "array",
@@ -516,7 +516,7 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "codsen-utils": "^1.10.3"
+      "codsen-utils": "^2.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -527,7 +527,7 @@ export const packageJSONData = {
   },
   "ast-contains-only-empty-space": {
     "name": "ast-contains-only-empty-space",
-    "version": "4.2.2",
+    "version": "5.0.0",
     "description": "Does AST contain only empty space?",
     "keywords": [
       "ast",
@@ -614,7 +614,7 @@ export const packageJSONData = {
   },
   "ast-deep-contains": {
     "name": "ast-deep-contains",
-    "version": "5.2.6",
+    "version": "6.0.0",
     "description": "Like t.same assert on array of objects, where element order doesn’t matter.",
     "keywords": [
       "array",
@@ -702,7 +702,7 @@ export const packageJSONData = {
       "various": {}
     },
     "dependencies": {
-      "ast-monkey": "^10.0.1",
+      "ast-monkey": "^11.0.0",
       "object-path": "^0.11.8"
     },
     "engines": {
@@ -714,7 +714,7 @@ export const packageJSONData = {
   },
   "ast-get-values-by-key": {
     "name": "ast-get-values-by-key",
-    "version": "5.2.7",
+    "version": "6.0.0",
     "description": "Extract values and paths from AST by keys OR set them by keys",
     "keywords": [
       "ast",
@@ -796,8 +796,8 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "ast-monkey": "^10.0.1",
-      "codsen-utils": "^1.10.3"
+      "ast-monkey": "^11.0.0",
+      "codsen-utils": "^2.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -808,7 +808,7 @@ export const packageJSONData = {
   },
   "ast-is-empty": {
     "name": "ast-is-empty",
-    "version": "4.2.5",
+    "version": "5.0.0",
     "description": "Find out, is nested array/object/string/AST tree is empty",
     "keywords": [
       "array",
@@ -894,7 +894,7 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "codsen-utils": "^1.10.3"
+      "codsen-utils": "^2.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -905,7 +905,7 @@ export const packageJSONData = {
   },
   "ast-monkey": {
     "name": "ast-monkey",
-    "version": "10.0.1",
+    "version": "11.0.0",
     "description": "Traverse and edit AST",
     "keywords": [
       "ast",
@@ -1013,10 +1013,10 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "ast-compare": "^4.2.7",
-      "check-types-mini": "^8.2.5",
-      "codsen-utils": "^1.10.3",
-      "util-array-object-or-both": "^5.2.2"
+      "ast-compare": "^5.0.0",
+      "check-types-mini": "^9.0.0",
+      "codsen-utils": "^2.0.0",
+      "util-array-object-or-both": "^6.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -1027,7 +1027,7 @@ export const packageJSONData = {
   },
   "ast-monkey-util": {
     "name": "ast-monkey-util",
-    "version": "3.3.1",
+    "version": "4.0.0",
     "description": "Utility library of AST helper functions",
     "keywords": [
       "ast",
@@ -1116,7 +1116,7 @@ export const packageJSONData = {
   },
   "charcode-is-valid-xml-name-character": {
     "name": "charcode-is-valid-xml-name-character",
-    "version": "3.2.2",
+    "version": "4.0.0",
     "description": "Does a given character belong to XML spec’s “Production 4 OR 4a” type (is acceptable for XML element’s name)",
     "keywords": [
       "4",
@@ -1193,7 +1193,7 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "ranges-is-index-within": "^4.2.1"
+      "ranges-is-index-within": "^5.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -1204,7 +1204,7 @@ export const packageJSONData = {
   },
   "check-types-mini": {
     "name": "check-types-mini",
-    "version": "8.2.5",
+    "version": "9.0.0",
     "description": "Validate options object",
     "keywords": [
       "compare",
@@ -1278,7 +1278,7 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "codsen-utils": "^1.10.3"
+      "codsen-utils": "^2.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -1289,7 +1289,7 @@ export const packageJSONData = {
   },
   "codsen": {
     "name": "codsen",
-    "version": "0.5.5",
+    "version": "0.6.0",
     "description": "Codsen CLI",
     "keywords": [
       "codsen",
@@ -1347,7 +1347,7 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "codsen-utils": "^1.10.3"
+      "codsen-utils": "^2.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -1358,7 +1358,7 @@ export const packageJSONData = {
   },
   "codsen-format-diagnostic-value": {
     "name": "codsen-format-diagnostic-value",
-    "version": "1.1.1",
+    "version": "2.0.0",
     "description": "Safely format untrusted JavaScript values for diagnostics",
     "keywords": [
       "diagnostic",
@@ -1434,7 +1434,7 @@ export const packageJSONData = {
   },
   "codsen-glob": {
     "name": "codsen-glob",
-    "version": "1.1.2",
+    "version": "2.0.0",
     "description": "Fast file globbing",
     "keywords": [
       "files",
@@ -1520,7 +1520,7 @@ export const packageJSONData = {
   },
   "codsen-utils": {
     "name": "codsen-utils",
-    "version": "1.10.3",
+    "version": "2.0.0",
     "description": "Various utility functions",
     "keywords": [
       "codsen",
@@ -1588,7 +1588,7 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "codsen-format-diagnostic-value": "^1.1.1"
+      "codsen-format-diagnostic-value": "^2.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -1599,7 +1599,7 @@ export const packageJSONData = {
   },
   "color-shorthand-hex-to-six-digit": {
     "name": "color-shorthand-hex-to-six-digit",
-    "version": "5.2.5",
+    "version": "6.0.0",
     "description": "Convert shorthand hex color codes into full",
     "keywords": [
       "characters",
@@ -1674,7 +1674,7 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "codsen-utils": "^1.10.3"
+      "codsen-utils": "^2.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -1685,7 +1685,7 @@ export const packageJSONData = {
   },
   "csv-sort": {
     "name": "csv-sort",
-    "version": "7.2.6",
+    "version": "8.0.0",
     "description": "Sort double-entry bookkeeping CSV from internet banking",
     "keywords": [
       "accountancy",
@@ -1762,8 +1762,8 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "codsen-utils": "^1.10.3",
-      "csv-split-easy": "^7.2.6",
+      "codsen-utils": "^2.0.0",
+      "csv-split-easy": "^8.0.0",
       "currency.js": "^2.0.4"
     },
     "engines": {
@@ -1775,7 +1775,7 @@ export const packageJSONData = {
   },
   "csv-sort-cli": {
     "name": "csv-sort-cli",
-    "version": "4.2.7",
+    "version": "5.0.0",
     "description": "Command line app to sort double-entry CSVs coming from internet banking statements",
     "keywords": [
       "accountancy",
@@ -1851,9 +1851,9 @@ export const packageJSONData = {
     },
     "dependencies": {
       "@inquirer/prompts": "^8.8.2",
-      "codsen-glob": "^1.1.2",
-      "codsen-utils": "^1.10.3",
-      "csv-sort": "^7.2.6"
+      "codsen-glob": "^2.0.0",
+      "codsen-utils": "^2.0.0",
+      "csv-sort": "^8.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -1864,7 +1864,7 @@ export const packageJSONData = {
   },
   "csv-split-easy": {
     "name": "csv-split-easy",
-    "version": "7.2.6",
+    "version": "8.0.0",
     "description": "Splits the CSV string into array of arrays, each representing a row of columns",
     "keywords": [
       "add",
@@ -1940,8 +1940,8 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "codsen-utils": "^1.10.3",
-      "string-remove-thousand-separators": "^7.2.6"
+      "codsen-utils": "^2.0.0",
+      "string-remove-thousand-separators": "^8.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -1952,7 +1952,7 @@ export const packageJSONData = {
   },
   "detergent": {
     "name": "detergent",
-    "version": "9.4.13",
+    "version": "10.0.0",
     "description": "Extract, clean, encode text and fix English style",
     "keywords": [
       "brief",
@@ -2026,26 +2026,26 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "all-named-html-entities": "^3.2.1",
+      "all-named-html-entities": "^4.0.0",
       "ansi-regex": "^6.6.0",
-      "codsen-utils": "^1.10.3",
-      "html-entities-not-email-friendly": "^0.10.1",
-      "html-entity-codec": "^1.1.0",
-      "ranges-apply": "^7.2.6",
-      "ranges-invert": "^6.2.6",
-      "ranges-process-outside": "^6.2.6",
-      "ranges-push": "^7.3.3",
-      "string-apostrophes": "^4.2.7",
-      "string-collapse-white-space": "^11.2.7",
-      "string-dashes": "^1.4.7",
-      "string-fix-broken-named-entities": "^7.2.6",
-      "string-left-right": "^6.2.5",
-      "string-range-expander": "^4.2.6",
-      "string-remove-widows": "^4.2.11",
-      "string-strip-html": "^13.7.8"
+      "codsen-utils": "^2.0.0",
+      "html-entities-not-email-friendly": "^0.11.0",
+      "html-entity-codec": "^2.0.0",
+      "ranges-apply": "^8.0.0",
+      "ranges-invert": "^7.0.0",
+      "ranges-process-outside": "^7.0.0",
+      "ranges-push": "^8.0.0",
+      "string-apostrophes": "^5.0.0",
+      "string-collapse-white-space": "^12.0.0",
+      "string-dashes": "^2.0.0",
+      "string-fix-broken-named-entities": "^8.0.0",
+      "string-left-right": "^7.0.0",
+      "string-range-expander": "^5.0.0",
+      "string-remove-widows": "^5.0.0",
+      "string-strip-html": "^14.0.0"
     },
     "devDependencies": {
-      "test-mixer": "^4.4.3"
+      "test-mixer": "^5.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -2056,7 +2056,7 @@ export const packageJSONData = {
   },
   "edit-package-json": {
     "name": "edit-package-json",
-    "version": "0.10.8",
+    "version": "0.11.0",
     "description": "Edit package.json without parsing, as string, to keep the formatting intact",
     "keywords": [
       "changes",
@@ -2129,13 +2129,13 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "codsen-utils": "^1.10.3",
-      "ranges-apply": "^7.2.6",
-      "string-left-right": "^6.2.5"
+      "codsen-utils": "^2.0.0",
+      "ranges-apply": "^8.0.0",
+      "string-left-right": "^7.0.0"
     },
     "devDependencies": {
-      "ast-monkey": "^10.0.1",
-      "codsen-glob": "^1.1.2",
+      "ast-monkey": "^11.0.0",
+      "codsen-glob": "^2.0.0",
       "p-map": "^7.1.2"
     },
     "engines": {
@@ -2147,7 +2147,7 @@ export const packageJSONData = {
   },
   "email-all-chars-within-ascii": {
     "name": "email-all-chars-within-ascii",
-    "version": "5.2.6",
+    "version": "6.0.0",
     "description": "Scans all characters within a string and checks are they within ASCII range",
     "keywords": [
       "7bit",
@@ -2218,7 +2218,7 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "codsen-utils": "^1.10.3"
+      "codsen-utils": "^2.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -2229,7 +2229,7 @@ export const packageJSONData = {
   },
   "email-all-chars-within-ascii-cli": {
     "name": "email-all-chars-within-ascii-cli",
-    "version": "4.2.7",
+    "version": "5.0.0",
     "description": "Command line app to scan email templates, are all their characters within ASCII range",
     "keywords": [
       "7bit",
@@ -2299,10 +2299,10 @@ export const packageJSONData = {
     },
     "dependencies": {
       "@inquirer/prompts": "^8.8.2",
-      "codsen-glob": "^1.1.2",
-      "codsen-utils": "^1.10.3",
-      "email-all-chars-within-ascii": "^5.2.6",
-      "string-left-right": "^6.2.5"
+      "codsen-glob": "^2.0.0",
+      "codsen-utils": "^2.0.0",
+      "email-all-chars-within-ascii": "^6.0.0",
+      "string-left-right": "^7.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -2313,7 +2313,7 @@ export const packageJSONData = {
   },
   "email-comb": {
     "name": "email-comb",
-    "version": "7.4.6",
+    "version": "8.0.0",
     "description": "Remove unused CSS from email templates",
     "keywords": [
       "body",
@@ -2385,18 +2385,18 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "array-pull-all-with-glob": "^7.2.5",
-      "codsen-utils": "^1.10.3",
-      "html-crush": "^6.3.6",
-      "html-entity-codec": "^1.1.0",
-      "ranges-apply": "^7.2.6",
-      "ranges-push": "^7.3.3",
-      "regex-empty-conditional-comments": "^3.2.3",
-      "string-extract-class-names": "^8.4.1",
-      "string-left-right": "^6.2.5",
-      "string-match-left-right": "^9.2.6",
-      "string-range-expander": "^4.2.6",
-      "string-uglify": "^3.2.2"
+      "array-pull-all-with-glob": "^8.0.0",
+      "codsen-utils": "^2.0.0",
+      "html-crush": "^7.0.0",
+      "html-entity-codec": "^2.0.0",
+      "ranges-apply": "^8.0.0",
+      "ranges-push": "^8.0.0",
+      "regex-empty-conditional-comments": "^4.0.0",
+      "string-extract-class-names": "^9.0.0",
+      "string-left-right": "^7.0.0",
+      "string-match-left-right": "^10.0.0",
+      "string-range-expander": "^5.0.0",
+      "string-uglify": "^4.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -2407,7 +2407,7 @@ export const packageJSONData = {
   },
   "extract-search-index": {
     "name": "extract-search-index",
-    "version": "2.2.11",
+    "version": "3.0.0",
     "description": "Extract unique keyword input list string for search",
     "keywords": [
       "string",
@@ -2480,10 +2480,10 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "codsen-utils": "^1.10.3",
-      "html-entity-codec": "^1.1.0",
-      "string-strip-html": "^13.7.8",
-      "string-unfancy": "^6.3.1"
+      "codsen-utils": "^2.0.0",
+      "html-entity-codec": "^2.0.0",
+      "string-strip-html": "^14.0.0",
+      "string-unfancy": "^7.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -2494,7 +2494,7 @@ export const packageJSONData = {
   },
   "generate-atomic-css": {
     "name": "generate-atomic-css",
-    "version": "3.2.5",
+    "version": "4.0.0",
     "description": "Generate Atomic CSS",
     "keywords": [
       "api",
@@ -2566,8 +2566,8 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "codsen-utils": "^1.10.3",
-      "string-left-right": "^6.2.5"
+      "codsen-utils": "^2.0.0",
+      "string-left-right": "^7.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -2578,7 +2578,7 @@ export const packageJSONData = {
   },
   "generate-atomic-css-cli": {
     "name": "generate-atomic-css-cli",
-    "version": "4.2.7",
+    "version": "5.0.0",
     "description": "Generates and updates all HTML templates’ atomic CSS",
     "keywords": [
       "atomic",
@@ -2653,9 +2653,9 @@ export const packageJSONData = {
       "various": {}
     },
     "dependencies": {
-      "codsen-glob": "^1.1.2",
-      "codsen-utils": "^1.10.3",
-      "generate-atomic-css": "^3.2.5"
+      "codsen-glob": "^2.0.0",
+      "codsen-utils": "^2.0.0",
+      "generate-atomic-css": "^4.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -2666,7 +2666,7 @@ export const packageJSONData = {
   },
   "html-all-known-attributes": {
     "name": "html-all-known-attributes",
-    "version": "6.2.1",
+    "version": "7.0.0",
     "description": "All HTML attributes known to the Humanity",
     "keywords": [
       "email",
@@ -2744,7 +2744,7 @@ export const packageJSONData = {
   },
   "html-crush": {
     "name": "html-crush",
-    "version": "6.3.6",
+    "version": "7.0.0",
     "description": "Minify email templates",
     "keywords": [
       "breaks",
@@ -2826,16 +2826,16 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "codsen-utils": "^1.10.3",
-      "html-entity-codec": "^1.1.0",
-      "ranges-push": "^7.3.3",
-      "string-extract-class-names": "^8.4.1",
-      "string-left-right": "^6.2.5",
-      "string-match-left-right": "^9.2.6",
-      "string-range-expander": "^4.2.6"
+      "codsen-utils": "^2.0.0",
+      "html-entity-codec": "^2.0.0",
+      "ranges-push": "^8.0.0",
+      "string-extract-class-names": "^9.0.0",
+      "string-left-right": "^7.0.0",
+      "string-match-left-right": "^10.0.0",
+      "string-range-expander": "^5.0.0"
     },
     "devDependencies": {
-      "test-mixer": "^4.4.3"
+      "test-mixer": "^5.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -2846,7 +2846,7 @@ export const packageJSONData = {
   },
   "html-entities-not-email-friendly": {
     "name": "html-entities-not-email-friendly",
-    "version": "0.10.1",
+    "version": "0.11.0",
     "description": "All HTML entities which are not email template friendly",
     "keywords": [
       "email",
@@ -2926,7 +2926,7 @@ export const packageJSONData = {
   },
   "html-entity-codec": {
     "name": "html-entity-codec",
-    "version": "1.1.0",
+    "version": "2.0.0",
     "description": "Decode, encode, and escape HTML character references",
     "keywords": [
       "decode",
@@ -3012,7 +3012,7 @@ export const packageJSONData = {
   },
   "is-char-suitable-for-html-attr-name": {
     "name": "is-char-suitable-for-html-attr-name",
-    "version": "4.2.3",
+    "version": "5.0.0",
     "description": "Is given character suitable to be in an HTML attribute’s name?",
     "keywords": [
       "attribute",
@@ -3097,7 +3097,7 @@ export const packageJSONData = {
   },
   "is-html-attribute-closing": {
     "name": "is-html-attribute-closing",
-    "version": "4.2.6",
+    "version": "5.0.0",
     "description": "Is a character on a given index a closing of an HTML attribute?",
     "keywords": [
       "attribute",
@@ -3174,10 +3174,10 @@ export const packageJSONData = {
       "various": {}
     },
     "dependencies": {
-      "html-all-known-attributes": "^6.2.1",
-      "is-char-suitable-for-html-attr-name": "^4.2.3",
-      "string-left-right": "^6.2.5",
-      "string-match-left-right": "^9.2.6"
+      "html-all-known-attributes": "^7.0.0",
+      "is-char-suitable-for-html-attr-name": "^5.0.0",
+      "string-left-right": "^7.0.0",
+      "string-match-left-right": "^10.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -3188,7 +3188,7 @@ export const packageJSONData = {
   },
   "is-html-tag-opening": {
     "name": "is-html-tag-opening",
-    "version": "4.2.7",
+    "version": "5.0.0",
     "description": "Does an HTML tag start at given position?",
     "keywords": [
       "bracket",
@@ -3263,12 +3263,12 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "codsen-utils": "^1.10.3",
-      "string-left-right": "^6.2.5",
-      "string-match-left-right": "^9.2.6"
+      "codsen-utils": "^2.0.0",
+      "string-left-right": "^7.0.0",
+      "string-match-left-right": "^10.0.0"
     },
     "devDependencies": {
-      "test-mixer": "^4.4.3"
+      "test-mixer": "^5.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -3279,7 +3279,7 @@ export const packageJSONData = {
   },
   "is-language-code": {
     "name": "is-language-code",
-    "version": "5.2.2",
+    "version": "6.0.0",
     "description": "Is given string a language code (as per IANA)",
     "keywords": [
       "check",
@@ -3365,7 +3365,7 @@ export const packageJSONData = {
   },
   "is-media-descriptor": {
     "name": "is-media-descriptor",
-    "version": "5.2.6",
+    "version": "6.0.0",
     "description": "Is given string a valid media descriptor (including media query)?",
     "keywords": [
       "attribute",
@@ -3439,11 +3439,11 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "string-process-comma-separated": "^4.3.5",
-      "string-typo-match": "^1.1.0"
+      "string-process-comma-separated": "^5.0.0",
+      "string-typo-match": "^2.0.0"
     },
     "devDependencies": {
-      "ranges-apply": "^7.2.6"
+      "ranges-apply": "^8.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -3454,7 +3454,7 @@ export const packageJSONData = {
   },
   "is-relative-uri": {
     "name": "is-relative-uri",
-    "version": "5.2.1",
+    "version": "6.0.0",
     "description": "Is given string a relative URI?",
     "keywords": [
       "href",
@@ -3534,7 +3534,7 @@ export const packageJSONData = {
   },
   "js-row-num": {
     "name": "js-row-num",
-    "version": "7.2.6",
+    "version": "8.0.0",
     "description": "Update all row numbers in all console.logs in JS code",
     "keywords": [
       "alt",
@@ -3610,9 +3610,9 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "codsen-utils": "^1.10.3",
-      "ranges-apply": "^7.2.6",
-      "ranges-push": "^7.3.3"
+      "codsen-utils": "^2.0.0",
+      "ranges-apply": "^8.0.0",
+      "ranges-push": "^8.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -3623,7 +3623,7 @@ export const packageJSONData = {
   },
   "js-row-num-cli": {
     "name": "js-row-num-cli",
-    "version": "4.2.7",
+    "version": "5.0.0",
     "description": "Update all row numbers in all console.logs in given files",
     "keywords": [
       "automated",
@@ -3698,10 +3698,10 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "arrayiffy-if-string": "^5.2.3",
-      "codsen-glob": "^1.1.2",
-      "codsen-utils": "^1.10.3",
-      "js-row-num": "^7.2.6"
+      "arrayiffy-if-string": "^6.0.0",
+      "codsen-glob": "^2.0.0",
+      "codsen-utils": "^2.0.0",
+      "js-row-num": "^8.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -3712,7 +3712,7 @@ export const packageJSONData = {
   },
   "json-comb": {
     "name": "json-comb",
-    "version": "0.11.7",
+    "version": "0.12.0",
     "description": "Command line app to manage sets of JSON files",
     "keywords": [
       "app",
@@ -3781,9 +3781,9 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "codsen-glob": "^1.1.2",
-      "codsen-utils": "^1.10.3",
-      "json-comb-core": "^8.2.7",
+      "codsen-glob": "^2.0.0",
+      "codsen-utils": "^2.0.0",
+      "json-comb-core": "^9.0.0",
       "p-map": "^7.1.2"
     },
     "engines": {
@@ -3795,7 +3795,7 @@ export const packageJSONData = {
   },
   "json-comb-core": {
     "name": "json-comb-core",
-    "version": "8.2.7",
+    "version": "9.0.0",
     "description": "The inner core of json-comb",
     "keywords": [
       "comb",
@@ -3868,12 +3868,12 @@ export const packageJSONData = {
       "various": {}
     },
     "dependencies": {
-      "codsen-utils": "^1.10.3",
-      "object-fill-missing-keys": "^11.2.6",
-      "object-flatten-all-arrays": "^7.2.5",
-      "object-merge-advanced": "^14.2.5",
-      "object-no-new-keys": "^5.3.5",
-      "object-set-all-values-to": "^6.2.6",
+      "codsen-utils": "^2.0.0",
+      "object-fill-missing-keys": "^12.0.0",
+      "object-flatten-all-arrays": "^8.0.0",
+      "object-merge-advanced": "^15.0.0",
+      "object-no-new-keys": "^6.0.0",
+      "object-set-all-values-to": "^7.0.0",
       "semver-compare": "^1.0.0",
       "sort-keys": "^6.0.1"
     },
@@ -3890,7 +3890,7 @@ export const packageJSONData = {
   },
   "json-sort-cli": {
     "name": "json-sort-cli",
-    "version": "4.3.1",
+    "version": "5.0.0",
     "description": "Deep-sort JSON files or standard input; package.json retains its special key order",
     "keywords": [
       "app",
@@ -3960,7 +3960,7 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "codsen-glob": "^1.1.2",
+      "codsen-glob": "^2.0.0",
       "sort-package-json": "^3.7.1"
     },
     "devDependencies": {
@@ -3975,7 +3975,7 @@ export const packageJSONData = {
   },
   "json-variables": {
     "name": "json-variables",
-    "version": "12.2.7",
+    "version": "13.0.0",
     "description": "Resolves custom-marked, cross-referenced paths in parsed JSON",
     "keywords": [
       "comb",
@@ -4055,16 +4055,16 @@ export const packageJSONData = {
       "various": {}
     },
     "dependencies": {
-      "arrayiffy-if-string": "^5.2.3",
-      "ast-get-values-by-key": "^5.2.7",
-      "ast-monkey": "^10.0.1",
-      "codsen-utils": "^1.10.3",
+      "arrayiffy-if-string": "^6.0.0",
+      "ast-get-values-by-key": "^6.0.0",
+      "ast-monkey": "^11.0.0",
+      "codsen-utils": "^2.0.0",
       "object-path": "^0.11.8",
-      "ranges-apply": "^7.2.6",
-      "ranges-push": "^7.3.3",
-      "string-find-heads-tails": "^6.2.6",
-      "string-match-left-right": "^9.2.6",
-      "string-remove-duplicate-heads-tails": "^7.2.6"
+      "ranges-apply": "^8.0.0",
+      "ranges-push": "^8.0.0",
+      "string-find-heads-tails": "^7.0.0",
+      "string-match-left-right": "^10.0.0",
+      "string-remove-duplicate-heads-tails": "^8.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -4075,7 +4075,7 @@ export const packageJSONData = {
   },
   "lerna-clean-changelogs": {
     "name": "lerna-clean-changelogs",
-    "version": "5.2.6",
+    "version": "6.0.0",
     "description": "Removes frivolous entries from commitizen generated changelogs",
     "keywords": [
       "changelog",
@@ -4149,7 +4149,7 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "codsen-utils": "^1.10.3"
+      "codsen-utils": "^2.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -4160,7 +4160,7 @@ export const packageJSONData = {
   },
   "lerna-clean-changelogs-cli": {
     "name": "lerna-clean-changelogs-cli",
-    "version": "4.2.7",
+    "version": "5.0.0",
     "description": "CLI application to cleanse the lerna/commitizen-generated changelogs",
     "keywords": [
       "changelog",
@@ -4234,9 +4234,9 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "codsen-glob": "^1.1.2",
-      "codsen-utils": "^1.10.3",
-      "lerna-clean-changelogs": "^5.2.6"
+      "codsen-glob": "^2.0.0",
+      "codsen-utils": "^2.0.0",
+      "lerna-clean-changelogs": "^6.0.0"
     },
     "devDependencies": {
       "p-map": "^7.1.2"
@@ -4250,7 +4250,7 @@ export const packageJSONData = {
   },
   "object-all-values-equal-to": {
     "name": "object-all-values-equal-to",
-    "version": "4.2.5",
+    "version": "5.0.0",
     "description": "Does the AST/nested-plain-object/array/whatever contain only one kind of value?",
     "keywords": [
       "all",
@@ -4323,7 +4323,7 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "codsen-utils": "^1.10.3"
+      "codsen-utils": "^2.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -4334,7 +4334,7 @@ export const packageJSONData = {
   },
   "object-boolean-combinations": {
     "name": "object-boolean-combinations",
-    "version": "6.3.5",
+    "version": "7.0.0",
     "description": "Consumes a defaults object with booleans, generates all possible variations of it",
     "keywords": [
       "all",
@@ -4406,7 +4406,7 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "codsen-utils": "^1.10.3"
+      "codsen-utils": "^2.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -4417,7 +4417,7 @@ export const packageJSONData = {
   },
   "object-delete-key": {
     "name": "object-delete-key",
-    "version": "4.2.7",
+    "version": "5.0.0",
     "description": "Delete keys from all arrays or plain objects, nested within anything, by key or by value or by both, and clean up afterwards. Accepts wildcards.",
     "keywords": [
       "ast",
@@ -4498,8 +4498,8 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "ast-compare": "^4.2.7",
-      "codsen-utils": "^1.10.3"
+      "ast-compare": "^5.0.0",
+      "codsen-utils": "^2.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -4510,7 +4510,7 @@ export const packageJSONData = {
   },
   "object-fill-missing-keys": {
     "name": "object-fill-missing-keys",
-    "version": "11.2.6",
+    "version": "12.0.0",
     "description": "Add missing keys into plain objects, according to a reference object",
     "keywords": [
       "add",
@@ -4586,10 +4586,10 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "arrayiffy-if-string": "^5.2.3",
-      "codsen-utils": "^1.10.3",
-      "object-all-values-equal-to": "^4.2.5",
-      "object-merge-advanced": "^14.2.5"
+      "arrayiffy-if-string": "^6.0.0",
+      "codsen-utils": "^2.0.0",
+      "object-all-values-equal-to": "^5.0.0",
+      "object-merge-advanced": "^15.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -4600,7 +4600,7 @@ export const packageJSONData = {
   },
   "object-flatten-all-arrays": {
     "name": "object-flatten-all-arrays",
-    "version": "7.2.5",
+    "version": "8.0.0",
     "description": "Merge and flatten any arrays found in all values within plain objects",
     "keywords": [
       "arrays",
@@ -4673,7 +4673,7 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "codsen-utils": "^1.10.3"
+      "codsen-utils": "^2.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -4684,7 +4684,7 @@ export const packageJSONData = {
   },
   "object-flatten-referencing": {
     "name": "object-flatten-referencing",
-    "version": "7.2.6",
+    "version": "8.0.0",
     "description": "Flatten complex nested objects according to a reference objects",
     "keywords": [
       "advanced",
@@ -4756,9 +4756,9 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "arrayiffy-if-string": "^5.2.3",
-      "codsen-utils": "^1.10.3",
-      "str-indexes-of-plus": "^5.2.2"
+      "arrayiffy-if-string": "^6.0.0",
+      "codsen-utils": "^2.0.0",
+      "str-indexes-of-plus": "^6.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -4769,7 +4769,7 @@ export const packageJSONData = {
   },
   "object-merge-advanced": {
     "name": "object-merge-advanced",
-    "version": "14.2.5",
+    "version": "15.0.0",
     "description": "Deeply merge JSON-like data structures",
     "keywords": [
       "advanced",
@@ -4844,9 +4844,9 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "array-includes-with-glob": "^5.2.5",
-      "codsen-utils": "^1.10.3",
-      "util-nonempty": "^5.2.3"
+      "array-includes-with-glob": "^6.0.0",
+      "codsen-utils": "^2.0.0",
+      "util-nonempty": "^6.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -4857,7 +4857,7 @@ export const packageJSONData = {
   },
   "object-no-new-keys": {
     "name": "object-no-new-keys",
-    "version": "5.3.5",
+    "version": "6.0.0",
     "description": "Check, does a plain object (AST/JSON) has any unique keys, not present in a reference object (another AST/JSON)",
     "keywords": [
       "compare",
@@ -4931,7 +4931,7 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "codsen-utils": "^1.10.3"
+      "codsen-utils": "^2.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -4942,7 +4942,7 @@ export const packageJSONData = {
   },
   "object-set-all-values-to": {
     "name": "object-set-all-values-to",
-    "version": "6.2.6",
+    "version": "7.0.0",
     "description": "Recursively walk the input and set all found values in plain objects to something",
     "keywords": [
       "all",
@@ -5015,7 +5015,7 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "codsen-utils": "^1.10.3"
+      "codsen-utils": "^2.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -5026,7 +5026,7 @@ export const packageJSONData = {
   },
   "ranges-apply": {
     "name": "ranges-apply",
-    "version": "7.2.6",
+    "version": "8.0.0",
     "description": "Take an array of string index ranges, delete/replace the string according to them",
     "keywords": [
       "delete",
@@ -5101,8 +5101,8 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "codsen-utils": "^1.10.3",
-      "ranges-merge": "^9.2.6"
+      "codsen-utils": "^2.0.0",
+      "ranges-merge": "^10.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -5113,7 +5113,7 @@ export const packageJSONData = {
   },
   "ranges-crop": {
     "name": "ranges-crop",
-    "version": "6.2.6",
+    "version": "7.0.0",
     "description": "Crop array of ranges when they go beyond the reference string’s length",
     "keywords": [
       "array",
@@ -5184,11 +5184,11 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "codsen-utils": "^1.10.3",
-      "ranges-merge": "^9.2.6"
+      "codsen-utils": "^2.0.0",
+      "ranges-merge": "^10.0.0"
     },
     "devDependencies": {
-      "ranges-apply": "^7.2.6"
+      "ranges-apply": "^8.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -5199,7 +5199,7 @@ export const packageJSONData = {
   },
   "ranges-invert": {
     "name": "ranges-invert",
-    "version": "6.2.6",
+    "version": "7.0.0",
     "description": "Invert string index ranges",
     "keywords": [
       "array",
@@ -5266,9 +5266,9 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "codsen-utils": "^1.10.3",
-      "ranges-crop": "^6.2.6",
-      "ranges-merge": "^9.2.6"
+      "codsen-utils": "^2.0.0",
+      "ranges-crop": "^7.0.0",
+      "ranges-merge": "^10.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -5279,7 +5279,7 @@ export const packageJSONData = {
   },
   "ranges-is-index-within": {
     "name": "ranges-is-index-within",
-    "version": "4.2.1",
+    "version": "5.0.0",
     "description": "Checks if index is within any of the given string index ranges",
     "keywords": [
       "index",
@@ -5354,7 +5354,7 @@ export const packageJSONData = {
   },
   "ranges-merge": {
     "name": "ranges-merge",
-    "version": "9.2.6",
+    "version": "10.0.0",
     "description": "Merge and sort string index ranges",
     "keywords": [
       "index",
@@ -5429,8 +5429,8 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "codsen-utils": "^1.10.3",
-      "ranges-sort": "^6.2.5"
+      "codsen-utils": "^2.0.0",
+      "ranges-sort": "^7.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -5441,7 +5441,7 @@ export const packageJSONData = {
   },
   "ranges-process-outside": {
     "name": "ranges-process-outside",
-    "version": "6.2.6",
+    "version": "7.0.0",
     "description": "Iterate string considering ranges, as if they were already applied",
     "keywords": [
       "array",
@@ -5508,9 +5508,9 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "codsen-utils": "^1.10.3",
-      "ranges-crop": "^6.2.6",
-      "ranges-invert": "^6.2.6"
+      "codsen-utils": "^2.0.0",
+      "ranges-crop": "^7.0.0",
+      "ranges-invert": "^7.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -5521,7 +5521,7 @@ export const packageJSONData = {
   },
   "ranges-push": {
     "name": "ranges-push",
-    "version": "7.3.3",
+    "version": "8.0.0",
     "description": "Gather string index ranges",
     "keywords": [
       "delete",
@@ -5593,9 +5593,9 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "codsen-utils": "^1.10.3",
-      "ranges-sort": "^6.2.5",
-      "string-collapse-leading-whitespace": "^7.3.1"
+      "codsen-utils": "^2.0.0",
+      "ranges-sort": "^7.0.0",
+      "string-collapse-leading-whitespace": "^8.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -5606,7 +5606,7 @@ export const packageJSONData = {
   },
   "ranges-sort": {
     "name": "ranges-sort",
-    "version": "6.2.5",
+    "version": "7.0.0",
     "description": "Sort string index ranges",
     "keywords": [
       "array",
@@ -5676,7 +5676,7 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "codsen-utils": "^1.10.3"
+      "codsen-utils": "^2.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -5687,7 +5687,7 @@ export const packageJSONData = {
   },
   "regex-empty-conditional-comments": {
     "name": "regex-empty-conditional-comments",
-    "version": "3.2.3",
+    "version": "4.0.0",
     "description": "Regular expression for matching HTML empty conditional comments",
     "keywords": [
       "code",
@@ -5772,7 +5772,7 @@ export const packageJSONData = {
   },
   "rehype-responsive-tables": {
     "name": "rehype-responsive-tables",
-    "version": "2.2.3",
+    "version": "3.0.0",
     "description": "Rehype plugin to stack the first column cells above their rows.",
     "keywords": [
       "unified",
@@ -5858,7 +5858,7 @@ export const packageJSONData = {
   },
   "remark-conventional-commit-changelog-timeline": {
     "name": "remark-conventional-commit-changelog-timeline",
-    "version": "4.0.0",
+    "version": "5.0.0",
     "description": "Render Codsen Conventional Commits changelogs as timeline HTML.",
     "keywords": [
       "markdown",
@@ -5944,7 +5944,7 @@ export const packageJSONData = {
   },
   "remark-typography": {
     "name": "remark-typography",
-    "version": "0.8.11",
+    "version": "0.9.0",
     "description": "Remark plugin to fix typography: quotes, dashes and so on.",
     "keywords": [
       "unified",
@@ -6021,10 +6021,10 @@ export const packageJSONData = {
     },
     "dependencies": {
       "@types/mdast": "^4.0.4",
-      "codsen-utils": "^1.10.3",
-      "string-apostrophes": "^4.2.7",
-      "string-dashes": "^1.4.7",
-      "string-remove-widows": "^4.2.11",
+      "codsen-utils": "^2.0.0",
+      "string-apostrophes": "^5.0.0",
+      "string-dashes": "^2.0.0",
+      "string-remove-widows": "^5.0.0",
       "unified": "^11.0.5",
       "vfile": "^6.0.3"
     },
@@ -6037,7 +6037,7 @@ export const packageJSONData = {
   },
   "str-indexes-of-plus": {
     "name": "str-indexes-of-plus",
-    "version": "5.2.2",
+    "version": "6.0.0",
     "description": "Like indexOf but returns array and counts per-grapheme",
     "keywords": [
       "array",
@@ -6117,7 +6117,7 @@ export const packageJSONData = {
   },
   "string-apostrophes": {
     "name": "string-apostrophes",
-    "version": "4.2.7",
+    "version": "5.0.0",
     "description": "Comprehensive, HTML-entities-aware tool to typographically-correct the apostrophes and single/double quotes",
     "keywords": [
       "apostrophe",
@@ -6188,8 +6188,8 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "codsen-utils": "^1.10.3",
-      "ranges-apply": "^7.2.6"
+      "codsen-utils": "^2.0.0",
+      "ranges-apply": "^8.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -6200,7 +6200,7 @@ export const packageJSONData = {
   },
   "string-character-is-astral-surrogate": {
     "name": "string-character-is-astral-surrogate",
-    "version": "3.2.2",
+    "version": "4.0.0",
     "description": "Tells, is given character a part of astral character, specifically, a high and low surrogate",
     "keywords": [
       "astral",
@@ -6287,7 +6287,7 @@ export const packageJSONData = {
   },
   "string-collapse-leading-whitespace": {
     "name": "string-collapse-leading-whitespace",
-    "version": "7.3.1",
+    "version": "8.0.0",
     "description": "Collapse the leading and trailing whitespace of a string",
     "keywords": [
       "alt",
@@ -6374,7 +6374,7 @@ export const packageJSONData = {
   },
   "string-collapse-white-space": {
     "name": "string-collapse-white-space",
-    "version": "11.2.7",
+    "version": "12.0.0",
     "description": "Replace chunks of whitespace with a single spaces",
     "keywords": [
       "chunk",
@@ -6445,12 +6445,12 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "codsen-utils": "^1.10.3",
-      "ranges-apply": "^7.2.6",
-      "ranges-push": "^7.3.3"
+      "codsen-utils": "^2.0.0",
+      "ranges-apply": "^8.0.0",
+      "ranges-push": "^8.0.0"
     },
     "devDependencies": {
-      "test-mixer": "^4.4.3"
+      "test-mixer": "^5.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -6461,7 +6461,7 @@ export const packageJSONData = {
   },
   "string-dashes": {
     "name": "string-dashes",
-    "version": "1.4.7",
+    "version": "2.0.0",
     "description": "Comprehensive, HTML-entities-aware tool to typographically-correct the dashes and hyphens",
     "keywords": [
       "dash",
@@ -6534,12 +6534,12 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "codsen-utils": "^1.10.3",
-      "ranges-apply": "^7.2.6",
-      "string-left-right": "^6.2.5"
+      "codsen-utils": "^2.0.0",
+      "ranges-apply": "^8.0.0",
+      "string-left-right": "^7.0.0"
     },
     "devDependencies": {
-      "test-mixer": "^4.4.3"
+      "test-mixer": "^5.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -6550,7 +6550,7 @@ export const packageJSONData = {
   },
   "string-extract-class-names": {
     "name": "string-extract-class-names",
-    "version": "8.4.1",
+    "version": "9.0.0",
     "description": "Extracts class and ID names from isolated CSS selector fragments",
     "keywords": [
       "class",
@@ -6621,8 +6621,8 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "codsen-utils": "^1.10.3",
-      "string-left-right": "^6.2.5"
+      "codsen-utils": "^2.0.0",
+      "string-left-right": "^7.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -6633,7 +6633,7 @@ export const packageJSONData = {
   },
   "string-find-heads-tails": {
     "name": "string-find-heads-tails",
-    "version": "6.2.6",
+    "version": "7.0.0",
     "description": "Finds where are arbitrary templating marker heads and tails located",
     "keywords": [
       "array",
@@ -6706,9 +6706,9 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "arrayiffy-if-string": "^5.2.3",
-      "codsen-utils": "^1.10.3",
-      "string-match-left-right": "^9.2.6"
+      "arrayiffy-if-string": "^6.0.0",
+      "codsen-utils": "^2.0.0",
+      "string-match-left-right": "^10.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -6719,7 +6719,7 @@ export const packageJSONData = {
   },
   "string-find-malformed": {
     "name": "string-find-malformed",
-    "version": "4.2.6",
+    "version": "5.0.0",
     "description": "Search for a malformed string. Think of Levenshtein distance but in search.",
     "keywords": [
       "character",
@@ -6794,8 +6794,8 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "codsen-utils": "^1.10.3",
-      "string-left-right": "^6.2.5"
+      "codsen-utils": "^2.0.0",
+      "string-left-right": "^7.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -6806,7 +6806,7 @@ export const packageJSONData = {
   },
   "string-fix-broken-named-entities": {
     "name": "string-fix-broken-named-entities",
-    "version": "7.2.6",
+    "version": "8.0.0",
     "description": "Finds and fixes common and not so common broken named HTML entities, returns ranges array of fixes",
     "keywords": [
       "broken",
@@ -6883,10 +6883,10 @@ export const packageJSONData = {
       "various": {}
     },
     "dependencies": {
-      "all-named-html-entities": "^3.2.1",
-      "codsen-utils": "^1.10.3",
-      "string-left-right": "^6.2.5",
-      "string-typo-match": "^1.1.0"
+      "all-named-html-entities": "^4.0.0",
+      "codsen-utils": "^2.0.0",
+      "string-left-right": "^7.0.0",
+      "string-typo-match": "^2.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -6897,7 +6897,7 @@ export const packageJSONData = {
   },
   "string-left-right": {
     "name": "string-left-right",
-    "version": "6.2.5",
+    "version": "7.0.0",
     "description": "Looks up the first non-whitespace character to the left/right of a given index",
     "keywords": [
       "check",
@@ -6972,7 +6972,7 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "codsen-utils": "^1.10.3"
+      "codsen-utils": "^2.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -6983,7 +6983,7 @@ export const packageJSONData = {
   },
   "string-match-left-right": {
     "name": "string-match-left-right",
-    "version": "9.2.6",
+    "version": "10.0.0",
     "description": "Match substrings on the left or right of a given index, ignoring whitespace",
     "keywords": [
       "left",
@@ -7053,8 +7053,8 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "arrayiffy-if-string": "^5.2.3",
-      "codsen-utils": "^1.10.3"
+      "arrayiffy-if-string": "^6.0.0",
+      "codsen-utils": "^2.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -7065,7 +7065,7 @@ export const packageJSONData = {
   },
   "string-process-comma-separated": {
     "name": "string-process-comma-separated",
-    "version": "4.3.5",
+    "version": "5.0.0",
     "description": "Extracts chunks from possibly comma or whatever-separated string",
     "keywords": [
       "characters",
@@ -7137,7 +7137,7 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "codsen-utils": "^1.10.3"
+      "codsen-utils": "^2.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -7148,7 +7148,7 @@ export const packageJSONData = {
   },
   "string-range-expander": {
     "name": "string-range-expander",
-    "version": "4.2.6",
+    "version": "5.0.0",
     "description": "Expands string index ranges within whitespace boundaries until letters are met",
     "keywords": [
       "expand",
@@ -7222,7 +7222,7 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "codsen-utils": "^1.10.3"
+      "codsen-utils": "^2.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -7233,7 +7233,7 @@ export const packageJSONData = {
   },
   "string-remove-duplicate-heads-tails": {
     "name": "string-remove-duplicate-heads-tails",
-    "version": "7.2.6",
+    "version": "8.0.0",
     "description": "Detect and (recursively) remove head and tail wrappings around the input string",
     "keywords": [
       "alt",
@@ -7309,12 +7309,12 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "arrayiffy-if-string": "^5.2.3",
-      "codsen-utils": "^1.10.3",
-      "ranges-apply": "^7.2.6",
-      "ranges-push": "^7.3.3",
-      "string-match-left-right": "^9.2.6",
-      "string-trim-spaces-only": "^5.3.1"
+      "arrayiffy-if-string": "^6.0.0",
+      "codsen-utils": "^2.0.0",
+      "ranges-apply": "^8.0.0",
+      "ranges-push": "^8.0.0",
+      "string-match-left-right": "^10.0.0",
+      "string-trim-spaces-only": "^6.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -7325,7 +7325,7 @@ export const packageJSONData = {
   },
   "string-remove-thousand-separators": {
     "name": "string-remove-thousand-separators",
-    "version": "7.2.6",
+    "version": "8.0.0",
     "description": "Detects and removes thousand separators (dot/comma/quote/space) from string-type digits",
     "keywords": [
       "amount",
@@ -7398,9 +7398,9 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "codsen-utils": "^1.10.3",
-      "ranges-apply": "^7.2.6",
-      "ranges-push": "^7.3.3"
+      "codsen-utils": "^2.0.0",
+      "ranges-apply": "^8.0.0",
+      "ranges-push": "^8.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -7411,7 +7411,7 @@ export const packageJSONData = {
   },
   "string-remove-widows": {
     "name": "string-remove-widows",
-    "version": "4.2.11",
+    "version": "5.0.0",
     "description": "Helps to prevent widow words in a text",
     "keywords": [
       "against",
@@ -7488,13 +7488,13 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "codsen-utils": "^1.10.3",
-      "ranges-apply": "^7.2.6",
-      "ranges-push": "^7.3.3",
-      "string-left-right": "^6.2.5"
+      "codsen-utils": "^2.0.0",
+      "ranges-apply": "^8.0.0",
+      "ranges-push": "^8.0.0",
+      "string-left-right": "^7.0.0"
     },
     "devDependencies": {
-      "string-strip-html": "^13.7.8"
+      "string-strip-html": "^14.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -7505,7 +7505,7 @@ export const packageJSONData = {
   },
   "string-strip-html": {
     "name": "string-strip-html",
-    "version": "13.7.8",
+    "version": "14.0.0",
     "description": "Strip HTML tags from strings. No parser, accepts mixed sources.",
     "keywords": [
       "code",
@@ -7582,15 +7582,15 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "codsen-utils": "^1.10.3",
-      "html-entity-codec": "^1.1.0",
-      "ranges-apply": "^7.2.6",
-      "ranges-push": "^7.3.3",
-      "string-left-right": "^6.2.5"
+      "codsen-utils": "^2.0.0",
+      "html-entity-codec": "^2.0.0",
+      "ranges-apply": "^8.0.0",
+      "ranges-push": "^8.0.0",
+      "string-left-right": "^7.0.0"
     },
     "devDependencies": {
-      "ast-monkey": "^10.0.1",
-      "ranges-invert": "^6.2.6"
+      "ast-monkey": "^11.0.0",
+      "ranges-invert": "^7.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -7601,7 +7601,7 @@ export const packageJSONData = {
   },
   "string-trim-spaces-only": {
     "name": "string-trim-spaces-only",
-    "version": "5.3.1",
+    "version": "6.0.0",
     "description": "Like String.trim() but you can choose granularly what to trim",
     "keywords": [
       "characters",
@@ -7676,7 +7676,7 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "codsen-format-diagnostic-value": "^1.1.1"
+      "codsen-format-diagnostic-value": "^2.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -7687,7 +7687,7 @@ export const packageJSONData = {
   },
   "string-typo-match": {
     "name": "string-typo-match",
-    "version": "1.1.0",
+    "version": "2.0.0",
     "description": "Match typing errors against candidate strings with weighted omissions, swaps, and explainable ambiguity",
     "keywords": [
       "ambiguity",
@@ -7773,7 +7773,7 @@ export const packageJSONData = {
   },
   "string-uglify": {
     "name": "string-uglify",
-    "version": "3.2.2",
+    "version": "4.0.0",
     "description": "Shorten sets of strings deterministically",
     "keywords": [
       "class",
@@ -7860,7 +7860,7 @@ export const packageJSONData = {
   },
   "string-unfancy": {
     "name": "string-unfancy",
-    "version": "6.3.1",
+    "version": "7.0.0",
     "description": "Replace all n/m dashes, curly quotes with their simpler equivalents",
     "keywords": [
       "alt",
@@ -7936,8 +7936,8 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "codsen-utils": "^1.10.3",
-      "html-entity-codec": "^1.1.0"
+      "codsen-utils": "^2.0.0",
+      "html-entity-codec": "^2.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -7948,7 +7948,7 @@ export const packageJSONData = {
   },
   "test-mixer": {
     "name": "test-mixer",
-    "version": "4.4.3",
+    "version": "5.0.0",
     "description": "Test helper to generate function opts object variations",
     "keywords": [
       "combinations",
@@ -8021,7 +8021,7 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "codsen-utils": "^1.10.3"
+      "codsen-utils": "^2.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -8032,7 +8032,7 @@ export const packageJSONData = {
   },
   "tsd-extract": {
     "name": "tsd-extract",
-    "version": "0.10.7",
+    "version": "0.11.0",
     "description": "Extract any definition from TS definitions file string",
     "keywords": [
       "ts",
@@ -8109,8 +8109,8 @@ export const packageJSONData = {
       }
     },
     "dependencies": {
-      "codsen-utils": "^1.10.3",
-      "string-left-right": "^6.2.5"
+      "codsen-utils": "^2.0.0",
+      "string-left-right": "^7.0.0"
     },
     "engines": {
       "node": ">=20.19.4"
@@ -8121,7 +8121,7 @@ export const packageJSONData = {
   },
   "update-versions": {
     "name": "update-versions",
-    "version": "7.2.8",
+    "version": "8.0.0",
     "description": "Like npm-check-updates but supports Lerna monorepos and enforces strict semver values",
     "keywords": [
       "app",
@@ -8200,9 +8200,9 @@ export const packageJSONData = {
     },
     "dependencies": {
       "ansi-diff-stream": "^1.2.1",
-      "codsen-glob": "^1.1.2",
-      "codsen-utils": "^1.10.3",
-      "edit-package-json": "^0.10.8",
+      "codsen-glob": "^2.0.0",
+      "codsen-utils": "^2.0.0",
+      "edit-package-json": "^0.11.0",
       "object-path": "^0.11.8",
       "p-progress": "^1.0.0",
       "package-json": "^10.0.1"
@@ -8219,7 +8219,7 @@ export const packageJSONData = {
   },
   "util-array-object-or-both": {
     "name": "util-array-object-or-both",
-    "version": "5.2.2",
+    "version": "6.0.0",
     "description": "Validate and normalise user choice: array, object or both?",
     "keywords": [
       "array",
@@ -8302,7 +8302,7 @@ export const packageJSONData = {
   },
   "util-nonempty": {
     "name": "util-nonempty",
-    "version": "5.2.3",
+    "version": "6.0.0",
     "description": "Is the input (plain object, array, string or whatever) not empty?",
     "keywords": [
       "array",

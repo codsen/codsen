@@ -1,6 +1,6 @@
 {
   "name": "is-media-descriptor",
-  "version": "5.2.6",
+  "version": "6.0.0",
   "description": "Is given string a valid media descriptor (including media query)?",
   "keywords": [
     "attribute",
@@ -70,11 +70,11 @@
     }
   },
   "dependencies": {
-    "string-process-comma-separated": "^4.3.5",
-    "string-typo-match": "^1.1.0"
+    "string-process-comma-separated": "^5.0.0",
+    "string-typo-match": "^2.0.0"
   },
   "devDependencies": {
-    "ranges-apply": "^7.2.6"
+    "ranges-apply": "^8.0.0"
   },
   "engines": {
     "node": ">=20.19.4"

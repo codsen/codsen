@@ -1,6 +1,6 @@
 {
   "name": "ranges-invert",
-  "version": "6.2.6",
+  "version": "7.0.0",
   "description": "Invert string index ranges",
   "keywords": ["array", "indexes", "ranges", "sort", "string"],
   "homepage": "https://codsen.com/os/ranges-invert",
@@ -55,9 +55,9 @@
     }
   },
   "dependencies": {
-    "codsen-utils": "^1.10.3",
-    "ranges-crop": "^6.2.6",
-    "ranges-merge": "^9.2.6"
+    "codsen-utils": "^2.0.0",
+    "ranges-crop": "^7.0.0",
+    "ranges-merge": "^10.0.0"
   },
   "engines": {
     "node": ">=20.19.4"

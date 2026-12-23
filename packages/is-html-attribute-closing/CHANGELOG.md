@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## 5.0.0 (2026-12-23)
+
+- feat(is-html-attribute-closing)!: require Node.js 20.19.4 or newer ([adf06f8](https://github.com/codsen/codsen/commit/adf06f82e6e22d1b8bdb32c7898d31a833e7b6b6))
+
+### BREAKING CHANGES
+
+- Node.js 18 is no longer supported; the minimum is now Node.js 20.19.4.
+
 ## 4.2.5 (2026-09-09)
 
 ### Bug Fixes

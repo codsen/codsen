@@ -1,6 +1,6 @@
 {
   "name": "ast-monkey",
-  "version": "10.0.1",
+  "version": "11.0.0",
   "description": "Traverse and edit AST",
   "keywords": [
     "ast",
@@ -102,10 +102,10 @@
     }
   },
   "dependencies": {
-    "ast-compare": "^4.2.7",
-    "check-types-mini": "^8.2.5",
-    "codsen-utils": "^1.10.3",
-    "util-array-object-or-both": "^5.2.2"
+    "ast-compare": "^5.0.0",
+    "check-types-mini": "^9.0.0",
+    "codsen-utils": "^2.0.0",
+    "util-array-object-or-both": "^6.0.0"
   },
   "engines": {
     "node": ">=20.19.4"

@@ -1,6 +1,6 @@
 {
   "name": "object-merge-advanced",
-  "version": "14.2.5",
+  "version": "15.0.0",
   "description": "Deeply merge JSON-like data structures",
   "keywords": [
     "advanced",
@@ -69,9 +69,9 @@
     }
   },
   "dependencies": {
-    "array-includes-with-glob": "^5.2.5",
-    "codsen-utils": "^1.10.3",
-    "util-nonempty": "^5.2.3"
+    "array-includes-with-glob": "^6.0.0",
+    "codsen-utils": "^2.0.0",
+    "util-nonempty": "^6.0.0"
   },
   "engines": {
     "node": ">=20.19.4"

@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## 8.0.0 (2026-12-23)
+
+- feat(array-pull-all-with-glob)!: require Node.js 20.19.4 or newer ([ff4f790](https://github.com/codsen/codsen/commit/ff4f7907cbcd30b9ed22e206acbe634190f71146))
+
+### BREAKING CHANGES
+
+- Node.js 18 is no longer supported; the minimum is now Node.js 20.19.4.
+
 ## 7.2.2 (2026-09-01)
 
 ### Bug Fixes

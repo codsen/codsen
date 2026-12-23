@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## 6.0.0 (2026-12-23)
+
+- feat(color-shorthand-hex-to-six-digit)!: require Node.js 20.19.4 or newer ([d96d396](https://github.com/codsen/codsen/commit/d96d396490bd3a45b14d08424cdbf8ce33b169cf))
+
+### BREAKING CHANGES
+
+- Node.js 18 is no longer supported; the minimum is now Node.js 20.19.4.
+
 ## 5.2.3 (2026-09-06)
 
 ### Performance Improvements

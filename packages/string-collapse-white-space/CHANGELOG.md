@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## 12.0.0 (2026-12-23)
+
+- feat(string-collapse-white-space)!: require Node.js 20.19.4 or newer ([d8843c7](https://github.com/codsen/codsen/commit/d8843c7ef68f47659014516b969503fbd8600d5c))
+
+### BREAKING CHANGES
+
+- Node.js 18 is no longer supported; the minimum is now Node.js 20.19.4.
+
 ## 11.2.5 (2026-09-07)
 
 ### Bug Fixes

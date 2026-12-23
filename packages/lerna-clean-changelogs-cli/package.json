@@ -1,6 +1,6 @@
 {
   "name": "lerna-clean-changelogs-cli",
-  "version": "4.2.7",
+  "version": "5.0.0",
   "description": "CLI application to cleanse the lerna/commitizen-generated changelogs",
   "keywords": [
     "changelog",
@@ -69,9 +69,9 @@
     }
   },
   "dependencies": {
-    "codsen-glob": "^1.1.2",
-    "codsen-utils": "^1.10.3",
-    "lerna-clean-changelogs": "^5.2.6"
+    "codsen-glob": "^2.0.0",
+    "codsen-utils": "^2.0.0",
+    "lerna-clean-changelogs": "^6.0.0"
   },
   "devDependencies": {
     "p-map": "^7.1.2"

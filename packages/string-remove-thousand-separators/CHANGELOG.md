@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## 8.0.0 (2026-12-23)
+
+- feat(string-remove-thousand-separators)!: require Node.js 20.19.4 or newer ([8f6c9cb](https://github.com/codsen/codsen/commit/8f6c9cb7ecee656c909986862b33c073f87ea7ff))
+
+### BREAKING CHANGES
+
+- Node.js 18 is no longer supported; the minimum is now Node.js 20.19.4.
+
 ## 7.2.5 (2026-09-09)
 
 ### Bug Fixes

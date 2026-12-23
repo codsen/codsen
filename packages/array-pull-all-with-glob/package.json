@@ -1,6 +1,6 @@
 {
   "name": "array-pull-all-with-glob",
-  "version": "7.2.5",
+  "version": "8.0.0",
   "description": "Remove array entries using whole-string wildcard patterns",
   "keywords": [
     "array",
@@ -73,7 +73,7 @@
     }
   },
   "dependencies": {
-    "codsen-utils": "^1.10.3"
+    "codsen-utils": "^2.0.0"
   },
   "engines": {
     "node": ">=20.19.4"

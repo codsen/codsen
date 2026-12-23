@@ -1,6 +1,6 @@
 {
   "name": "ast-is-empty",
-  "version": "4.2.5",
+  "version": "5.0.0",
   "description": "Find out, is nested array/object/string/AST tree is empty",
   "keywords": [
     "array",
@@ -80,7 +80,7 @@
     }
   },
   "dependencies": {
-    "codsen-utils": "^1.10.3"
+    "codsen-utils": "^2.0.0"
   },
   "engines": {
     "node": ">=20.19.4"

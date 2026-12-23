@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## 0.11.0 (2026-12-23)
+
+- feat(html-entities-not-email-friendly)!: require Node.js 20.19.4 or newer ([94ce5ca](https://github.com/codsen/codsen/commit/94ce5cabf05facaf049140b8bf56c0cb32b99ca1))
+
+### BREAKING CHANGES
+
+- Node.js 18 is no longer supported; the minimum is now Node.js 20.19.4.
+
 ## 0.10.1 (2026-09-06)
 
 ### Bug Fixes
