@@ -73,7 +73,7 @@
     "ranges-sort": "^6.2.5"
   },
   "engines": {
-    "node": ">=18.20.8"
+    "node": ">=20.19.4"
   },
   "publishConfig": {
     "registry": "https://registry.npmjs.org/"
