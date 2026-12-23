@@ -66,7 +66,7 @@ finding disappears; an unused but unexpired waiver is reported as a warning.
 
 Dependency updates must preserve each published package's supported Node floor
 unless a human-reviewed change includes the compatibility evidence required by
-`AGENTS.md`. The exact Node 18, 20, 22, 24, and 26 packed-artifact matrix checks
+`AGENTS.md`. The exact Node 20, 22, 24, and 26 packed-artifact matrix checks
 the updated runtime dependency closure.
 
 The Dependabot engine guard remains in place while the bot is disabled. If the

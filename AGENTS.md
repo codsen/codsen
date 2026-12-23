@@ -276,23 +276,27 @@ legacy support.
 - Keep `package.json#engines.node` owned by each package manifest. `lect` must
   neither add, remove, default, normalise, nor otherwise manage it.
 - Use the exact lowest patch release actually exercised in compatibility tests,
-  such as `>=18.20.8`; do not broaden that evidence to a blanket `>=18`.
+  such as `>=20.19.4`; do not broaden that evidence to a blanket `>=20`.
 - Prefer retaining the existing low floor when changing code or dependencies.
   Audit the complete production dependency closure and use a compatible
   dependency release when that remains sound and maintainable. Do not raise the
   floor merely because the newest dependency major did so.
 - If the current floor genuinely fails, test the repository's exact configured
-  patch for the next even Node major, proceeding through 20, 22, 24, and 26 only
+  patch for the next even Node major, proceeding through 22, 24, and 26 only
   as needed. The canonical patches live in
   `ops/helpers/nodeCompatibility.js`. Record the concrete blocker when raising
   a package floor.
+- The repository-wide floor is Node 20.19.4. The maintainer dropped Node 18 in
+  December 2026, after its end of life and after Vite, Next.js, and ESLint had
+  dropped it. That was a deliberate decision about the baseline, not a precedent
+  for raising an individual package's floor without a concrete blocker.
 - Run every package's unit suite on every configured even Node major at or above
   its declared floor. Runtime tests and engine-strict installation checks are
   complementary; one does not replace the other.
-- Treat the runtime matrix as cumulative. A Node 18 package is tested on 18,
-  20, 22, 24, and 26; a Node 22 package is tested on 22, 24, and 26. Iterate all
+- Treat the runtime matrix as cumulative. A Node 20 package is tested on 20,
+  22, 24, and 26; a Node 22 package is tested on 22, 24, and 26. Iterate all
   configured even lanes, not only the distinct majors currently present in
-  package manifests, because a repository with only Node 18 floors still needs
+  package manifests, because a repository with only Node 20 floors still needs
   forward-compatibility coverage.
 - Build and pack once under the root-supported toolchain. In CI, fan the packed
   artifacts out to parallel exact-runtime workers. Locally, use `n which` or

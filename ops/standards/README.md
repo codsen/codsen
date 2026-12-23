@@ -161,7 +161,7 @@ reviewed semantic reason makes the case obsolete.
   functional selectors and nested style-rule groups. Those product policies are
   not browser DOM equivalence.
 - Input-language freshness and implementation-runtime floors are independent.
-  Modern JS inside a string can be preserved by code running on Node 18 or
+  Modern JS inside a string can be preserved by code running on Node 20 or
   Chromium 58 without executing that modern syntax.
 - Timing is observational. Assert deterministic results and source ranges;
   do not compare naturally measured durations exactly.

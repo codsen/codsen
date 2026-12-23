@@ -1,9 +1,8 @@
 import { lowestNodeMajor } from "./nodeEngine.js";
 
-const supportedNodeMajors = Object.freeze([18, 20, 22, 24, 26]);
+const supportedNodeMajors = Object.freeze([20, 22, 24, 26]);
 const supportedNodeEngines = Object.freeze(
   new Map([
-    [18, ">=18.20.8"],
     [20, ">=20.19.4"],
     [22, ">=22.21.1"],
     [24, ">=24.19.0"],

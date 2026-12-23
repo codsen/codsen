@@ -11,7 +11,7 @@ pattern runner_import($kind, $runner) {
     JsNamedImportSpecifier(name=$kind, local_name=$runner)
   } as $binding where {
     $binding <: not r"(?s)^type\b.*",
-    $binding <: within JsImportNamedClause(named_specifiers=$_, source=`"uvu"`) as $clause ,
+    $binding <: within JsImportNamedClause(named_specifiers=$_, source=`"uvu"`) as $clause,
     $clause <: not r"(?s)^type\b.*"
   }
 }
@@ -76,7 +76,7 @@ pattern runner_issues($kind, $runner, $items) {
     $_ where {
       $kind <: r"suite",
       $items <: contains JsCallExpression(callee=$runner) as $call where {
-        $call <: not within suite_binding(factory=$runner, runner=$_, items=$items, creation=$call) ,
+        $call <: not within suite_binding(factory=$runner, runner=$_, items=$items, creation=$call),
         register_diagnostic(span=$call, message="Unsupported uvu suite creation: assign the direct factory call to a module-level identifier.", severity="error")
       }
     }
@@ -86,11 +86,11 @@ pattern runner_issues($kind, $runner, $items) {
 or {
   JsModuleSource() as $source where {
     $source <: `"uvu"`,
-    $source <: within JsImport(import_clause=$clause) ,
-    $source <: within JsModule(items=$items) ,
+    $source <: within JsImport(import_clause=$clause),
+    $source <: within JsModule(items=$items),
     $clause <: not r"(?s)^type\b.*",
     $clause <: or {
-      // Empty import-clause node patterns share a Grit matcher in Biome 2.5.12.
+      // Empty import-clause node patterns share a Grit matcher in Biome 2.6.11.
       // A bounded clause-prefix check distinguishes named from other imports.
       $_ as $unsupported where {
         $unsupported <: not r"(?s)^\{.*",

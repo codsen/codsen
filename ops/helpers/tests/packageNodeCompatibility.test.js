@@ -14,12 +14,12 @@ import {
 function packageArtifact(name = "example", filename = `${name}-1.0.0.tgz`) {
   return {
     directory: `packages/${name}`,
-    engines: { node: ">=18.20.8" },
+    engines: { node: ">=20.19.4" },
     filename,
     hasUnitFiles: true,
     importable: true,
     name,
-    nodeFloor: 18,
+    nodeFloor: 20,
     sha256: "a".repeat(64),
     unitCommand: "uvu test",
     version: "1.0.0",
@@ -29,7 +29,7 @@ function packageArtifact(name = "example", filename = `${name}-1.0.0.tgz`) {
 function cli(name = "example", alias = name) {
   return {
     bins: { [alias]: "cli.js" },
-    engines: { node: ">=18.20.8" },
+    engines: { node: ">=20.19.4" },
     name,
     version: "1.0.0",
   };
@@ -91,7 +91,7 @@ test("02 - creates a sorted pure plan with exact Node floors and CLI metadata", 
         directory: "packages/alpha-cli",
         manifest: {
           bin: { alpha: "cli.js" },
-          engines: { node: ">=18.20.8" },
+          engines: { node: ">=20.19.4" },
           name: "alpha-cli",
           version: "1.0.0",
         },

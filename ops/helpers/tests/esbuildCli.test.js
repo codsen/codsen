@@ -35,7 +35,7 @@ function createFixture() {
         version: "1.0.0",
         description: "Exercise explicit esbuild modes",
         type: "module",
-        engines: { node: ">=18.20.8" },
+        engines: { node: ">=20.19.4" },
         exports: {
           types: "./types/index.d.ts",
           script: "./dist/browser.js",

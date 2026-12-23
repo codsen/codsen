@@ -75,11 +75,10 @@ function fixture() {
 test("01 - Lerna selects package READMEs while preserving explicit exclusions", () => {
   const { root, graph } = fixture();
   try {
-    const hasDiff = makeDiffPredicate(
-      "HEAD",
-      { cwd: root },
-      policy.ignoreChanges,
-    );
+    // Lerna caches the repository diff per predicate, so every edited state
+    // needs a new predicate.
+    const hasDiff = (pkg) =>
+      makeDiffPredicate("HEAD", { cwd: root }, policy.ignoreChanges)(pkg);
     const cases = [
       ["packages/example/README.md", true],
       ["packages/example/AGENTS.md", false],

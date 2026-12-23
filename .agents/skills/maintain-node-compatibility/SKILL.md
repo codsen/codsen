@@ -14,7 +14,7 @@ with best practice automatically.
 1. Record the working tree and active `node`/`npm` versions. Preserve unrelated
    changes and avoid concurrent global Node switches.
 2. Start with the package's declared floor. For a new audit, test exact Node
-   `18.20.8` first, then the canonical exact patches of 20, 22, 24, and 26 from
+   `20.19.4` first, then the canonical exact patches of 22, 24, and 26 from
    `ops/helpers/nodeCompatibility.js` only after a genuine failure.
 3. Run the package's direct `unit` script, bypassing root housekeeping, coverage,
    and build tools whose own engine floor is unrelated to the published runtime.
@@ -25,7 +25,7 @@ with best practice automatically.
    engine-strict consumer install fail. Prefer a sound compatible dependency
    release when its API and behavior fit the package.
 6. Set `package.json#engines.node` to the exact tested patch floor, for example
-   `>=18.20.8`, not `>=18`. Keep engines manifest-owned; never add engine policy
+   `>=20.19.4`, not `>=20`. Keep engines manifest-owned; never add engine policy
    to `lect`.
 7. Rebuild on the root-supported toolchain. Esbuild derives its Node target from
    the manifest, so compare artifacts when lowering could change emitted code.

@@ -1,5 +1,5 @@
 {
-  "$schema": "https://biomejs.dev/schemas/2.5.12/schema.json",
+  "$schema": "https://biomejs.dev/schemas/2.6.11/schema.json",
   "plugins": ["./ops/biome/require-uvu-test-run.grit"],
   "vcs": {
     "enabled": true,
@@ -57,6 +57,9 @@
     },
     "rules": {
       "preset": "recommended",
+      "complexity": {
+        "useMathMinMax": "off"
+      },
       "style": {
         "useConst": "off"
       },
@@ -300,6 +303,14 @@
       "indentScriptAndStyle": false,
       "selfCloseVoidElements": "always"
     }
+  },
+  "markdown": {
+    "formatter": { "enabled": false },
+    "linter": { "enabled": false }
+  },
+  "yaml": {
+    "formatter": { "enabled": false },
+    "linter": { "enabled": false }
   },
   "assist": {
     "enabled": true,
