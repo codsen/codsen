@@ -1,6 +1,6 @@
 {
   "name": "csv-sort-cli",
-  "version": "4.2.7",
+  "version": "5.0.0",
   "description": "Command line app to sort double-entry CSVs coming from internet banking statements",
   "keywords": [
     "accountancy",
@@ -71,9 +71,9 @@
   },
   "dependencies": {
     "@inquirer/prompts": "^8.8.2",
-    "codsen-glob": "^1.1.2",
-    "codsen-utils": "^1.10.3",
-    "csv-sort": "^7.2.6"
+    "codsen-glob": "^2.0.0",
+    "codsen-utils": "^2.0.0",
+    "csv-sort": "^8.0.0"
   },
   "engines": {
     "node": ">=20.19.4"

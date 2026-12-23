@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## 8.0.0 (2026-12-23)
+
+- feat(csv-split-easy)!: require Node.js 20.19.4 or newer ([6c71f94](https://github.com/codsen/codsen/commit/6c71f9475c669555be033088055aba21f0a1116d))
+
+### BREAKING CHANGES
+
+- Node.js 18 is no longer supported; the minimum is now Node.js 20.19.4.
+
 ## 7.2.5 (2026-09-09)
 
 ### Bug Fixes

@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## 5.0.0 (2026-12-23)
+
+- feat(is-html-tag-opening)!: require Node.js 20.19.4 or newer ([5074c92](https://github.com/codsen/codsen/commit/5074c92950c26f427034aba288c6c34c3841143d))
+
+### BREAKING CHANGES
+
+- Node.js 18 is no longer supported; the minimum is now Node.js 20.19.4.
+
 ## 4.2.7 (2026-11-04)
 
 ### Bug Fixes

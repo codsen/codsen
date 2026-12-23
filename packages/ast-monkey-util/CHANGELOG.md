@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## 4.0.0 (2026-12-23)
+
+- feat(ast-monkey-util)!: require Node.js 20.19.4 or newer ([f636afe](https://github.com/codsen/codsen/commit/f636afea8d2d81314e619533f51d9b4ed224bfa2))
+
+### BREAKING CHANGES
+
+- Node.js 18 is no longer supported; the minimum is now Node.js 20.19.4.
+
 ## 3.3.0 (2026-09-01)
 
 ### Bug Fixes

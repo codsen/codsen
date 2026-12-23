@@ -1,6 +1,6 @@
 {
   "name": "string-remove-thousand-separators",
-  "version": "7.2.6",
+  "version": "8.0.0",
   "description": "Detects and removes thousand separators (dot/comma/quote/space) from string-type digits",
   "keywords": [
     "amount",
@@ -67,9 +67,9 @@
     }
   },
   "dependencies": {
-    "codsen-utils": "^1.10.3",
-    "ranges-apply": "^7.2.6",
-    "ranges-push": "^7.3.3"
+    "codsen-utils": "^2.0.0",
+    "ranges-apply": "^8.0.0",
+    "ranges-push": "^8.0.0"
   },
   "engines": {
     "node": ">=20.19.4"

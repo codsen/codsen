@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## 8.0.0 (2026-12-23)
+
+- feat(object-flatten-all-arrays)!: require Node.js 20.19.4 or newer ([ac152e6](https://github.com/codsen/codsen/commit/ac152e694a22a2dbefafbc395089ef2ff4b90751))
+
+### BREAKING CHANGES
+
+- Node.js 18 is no longer supported; the minimum is now Node.js 20.19.4.
+
 ## 7.2.3 (2026-09-06)
 
 ### Performance Improvements

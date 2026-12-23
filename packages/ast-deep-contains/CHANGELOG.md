@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## 6.0.0 (2026-12-23)
+
+- feat(ast-deep-contains)!: require Node.js 20.19.4 or newer ([ad91dc4](https://github.com/codsen/codsen/commit/ad91dc442e69c43a4fd3dee4518e5c5f5be98e76))
+
+### BREAKING CHANGES
+
+- Node.js 18 is no longer supported; the minimum is now Node.js 20.19.4.
+
 ## 5.2.5 (2026-09-19)
 
 ### Bug Fixes

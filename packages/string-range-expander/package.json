@@ -1,6 +1,6 @@
 {
   "name": "string-range-expander",
-  "version": "4.2.6",
+  "version": "5.0.0",
   "description": "Expands string index ranges within whitespace boundaries until letters are met",
   "keywords": [
     "expand",
@@ -68,7 +68,7 @@
     }
   },
   "dependencies": {
-    "codsen-utils": "^1.10.3"
+    "codsen-utils": "^2.0.0"
   },
   "engines": {
     "node": ">=20.19.4"

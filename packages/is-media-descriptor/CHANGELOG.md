@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## 6.0.0 (2026-12-23)
+
+- feat(is-media-descriptor)!: require Node.js 20.19.4 or newer ([5e64219](https://github.com/codsen/codsen/commit/5e6421937826c40911d41edaaff8666a4e4d6674))
+
+### BREAKING CHANGES
+
+- Node.js 18 is no longer supported; the minimum is now Node.js 20.19.4.
+
 ## 5.2.4 (2026-09-06)
 
 ### Bug Fixes

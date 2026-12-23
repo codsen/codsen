@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## 11.0.0 (2026-12-23)
+
+- feat(ast-monkey)!: require Node.js 20.19.4 or newer ([f4c9aa9](https://github.com/codsen/codsen/commit/f4c9aa9b3fbbffc449b087e499d2b5790d710c5b))
+
+### BREAKING CHANGES
+
+- Node.js 18 is no longer supported; the minimum is now Node.js 20.19.4.
+
 ## 10.0.0 (2026-09-19)
 
 - feat(ast-monkey)!: consolidate traversal APIs and lightweight entries ([f8b7330](https://github.com/codsen/codsen/commit/f8b73303c6360d0001752b04354da9483b99dc30))

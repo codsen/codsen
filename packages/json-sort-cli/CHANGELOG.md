@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## 5.0.0 (2026-12-23)
+
+- feat(json-sort-cli)!: require Node.js 20.19.4 or newer ([92ce57c](https://github.com/codsen/codsen/commit/92ce57cad35a12fbf2a735aa5160a60044bc9012))
+
+### BREAKING CHANGES
+
+- Node.js 18 is no longer supported; the minimum is now Node.js 20.19.4.
+
 ## 4.3.1 (2026-09-06)
 
 ### Bug Fixes

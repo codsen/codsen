@@ -1,6 +1,6 @@
 {
   "name": "string-dashes",
-  "version": "1.4.7",
+  "version": "2.0.0",
   "description": "Comprehensive, HTML-entities-aware tool to typographically-correct the dashes and hyphens",
   "keywords": [
     "dash",
@@ -67,12 +67,12 @@
     }
   },
   "dependencies": {
-    "codsen-utils": "^1.10.3",
-    "ranges-apply": "^7.2.6",
-    "string-left-right": "^6.2.5"
+    "codsen-utils": "^2.0.0",
+    "ranges-apply": "^8.0.0",
+    "string-left-right": "^7.0.0"
   },
   "devDependencies": {
-    "test-mixer": "^4.4.3"
+    "test-mixer": "^5.0.0"
   },
   "engines": {
     "node": ">=20.19.4"

@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## 8.0.0 (2026-12-23)
+
+- feat(string-fix-broken-named-entities)!: require Node.js 20.19.4 or newer ([2604d1f](https://github.com/codsen/codsen/commit/2604d1f14a77797806950ea414ea6ef40049cc21))
+
+### BREAKING CHANGES
+
+- Node.js 18 is no longer supported; the minimum is now Node.js 20.19.4.
+
 ## 7.2.4 (2026-09-07)
 
 ### Bug Fixes

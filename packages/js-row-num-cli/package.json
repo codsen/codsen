@@ -1,6 +1,6 @@
 {
   "name": "js-row-num-cli",
-  "version": "4.2.7",
+  "version": "5.0.0",
   "description": "Update all row numbers in all console.logs in given files",
   "keywords": [
     "automated",
@@ -70,10 +70,10 @@
     }
   },
   "dependencies": {
-    "arrayiffy-if-string": "^5.2.3",
-    "codsen-glob": "^1.1.2",
-    "codsen-utils": "^1.10.3",
-    "js-row-num": "^7.2.6"
+    "arrayiffy-if-string": "^6.0.0",
+    "codsen-glob": "^2.0.0",
+    "codsen-utils": "^2.0.0",
+    "js-row-num": "^8.0.0"
   },
   "engines": {
     "node": ">=20.19.4"

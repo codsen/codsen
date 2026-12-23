@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## 2.0.0 (2026-12-23)
+
+- feat(codsen-glob)!: require Node.js 20.19.4 or newer ([28d8b4b](https://github.com/codsen/codsen/commit/28d8b4b8f3ce848cfd6aa55e55faeca12785576b))
+
+### BREAKING CHANGES
+
+- Node.js 18 is no longer supported; the minimum is now Node.js 20.19.4.
+
 ## 1.1.2 (2026-09-06)
 
 ### Performance Improvements

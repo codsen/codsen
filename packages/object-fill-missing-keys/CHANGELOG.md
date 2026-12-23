@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## 12.0.0 (2026-12-23)
+
+- feat(object-fill-missing-keys)!: require Node.js 20.19.4 or newer ([bb5b44f](https://github.com/codsen/codsen/commit/bb5b44f8a5cc1704fb154841bdea3521b2e8fd79))
+
+### BREAKING CHANGES
+
+- Node.js 18 is no longer supported; the minimum is now Node.js 20.19.4.
+
 ## 11.2.2 (2026-08-22)
 
 ### Performance Improvements

@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## 8.0.0 (2026-12-23)
+
+- feat(object-flatten-referencing)!: require Node.js 20.19.4 or newer ([edeb122](https://github.com/codsen/codsen/commit/edeb1220aef814d8ad1e26138daa5dd294662cd6))
+
+### BREAKING CHANGES
+
+- Node.js 18 is no longer supported; the minimum is now Node.js 20.19.4.
+
 ## 7.2.4 (2026-09-06)
 
 ### Performance Improvements

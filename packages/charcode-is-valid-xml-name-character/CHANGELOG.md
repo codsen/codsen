@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## 4.0.0 (2026-12-23)
+
+- feat(charcode-is-valid-xml-name-character)!: require Node.js 20.19.4 or newer ([da2a1f8](https://github.com/codsen/codsen/commit/da2a1f8f39de5016ba04da40d19a9f05e4f7efc0))
+
+### BREAKING CHANGES
+
+- Node.js 18 is no longer supported; the minimum is now Node.js 20.19.4.
+
 ## 3.2.2 (2026-09-06)
 
 ### Performance Improvements

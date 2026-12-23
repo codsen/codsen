@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## 14.0.0 (2026-12-23)
+
+- feat(string-strip-html)!: require Node.js 20.19.4 or newer ([4ad9cea](https://github.com/codsen/codsen/commit/4ad9cea329b461d24a93cafd265915073dffc4c1))
+
+### BREAKING CHANGES
+
+- Node.js 18 is no longer supported; the minimum is now Node.js 20.19.4.
+
 ## 13.7.8 (2026-11-04)
 
 ### Bug Fixes

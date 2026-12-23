@@ -1,6 +1,6 @@
 {
   "name": "check-types-mini",
-  "version": "8.2.5",
+  "version": "9.0.0",
   "description": "Validate options object",
   "keywords": [
     "compare",
@@ -68,7 +68,7 @@
     }
   },
   "dependencies": {
-    "codsen-utils": "^1.10.3"
+    "codsen-utils": "^2.0.0"
   },
   "engines": {
     "node": ">=20.19.4"

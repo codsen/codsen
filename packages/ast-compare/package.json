@@ -1,6 +1,6 @@
 {
   "name": "ast-compare",
-  "version": "4.2.7",
+  "version": "5.0.0",
   "description": "Compare anything: AST, objects, arrays, strings and nested thereof",
   "keywords": [
     "array",
@@ -76,7 +76,7 @@
     }
   },
   "dependencies": {
-    "codsen-utils": "^1.10.3"
+    "codsen-utils": "^2.0.0"
   },
   "engines": {
     "node": ">=20.19.4"

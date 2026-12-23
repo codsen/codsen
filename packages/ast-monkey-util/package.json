@@ -1,6 +1,6 @@
 {
   "name": "ast-monkey-util",
-  "version": "3.3.1",
+  "version": "4.0.0",
   "description": "Utility library of AST helper functions",
   "keywords": [
     "ast",

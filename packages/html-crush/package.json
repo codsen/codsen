@@ -1,6 +1,6 @@
 {
   "name": "html-crush",
-  "version": "6.3.6",
+  "version": "7.0.0",
   "description": "Minify email templates",
   "keywords": [
     "breaks",
@@ -78,16 +78,16 @@
     }
   },
   "dependencies": {
-    "codsen-utils": "^1.10.3",
-    "html-entity-codec": "^1.1.0",
-    "ranges-push": "^7.3.3",
-    "string-extract-class-names": "^8.4.1",
-    "string-left-right": "^6.2.5",
-    "string-match-left-right": "^9.2.6",
-    "string-range-expander": "^4.2.6"
+    "codsen-utils": "^2.0.0",
+    "html-entity-codec": "^2.0.0",
+    "ranges-push": "^8.0.0",
+    "string-extract-class-names": "^9.0.0",
+    "string-left-right": "^7.0.0",
+    "string-match-left-right": "^10.0.0",
+    "string-range-expander": "^5.0.0"
   },
   "devDependencies": {
-    "test-mixer": "^4.4.3"
+    "test-mixer": "^5.0.0"
   },
   "engines": {
     "node": ">=20.19.4"

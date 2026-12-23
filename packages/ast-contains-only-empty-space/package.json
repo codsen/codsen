@@ -1,6 +1,6 @@
 {
   "name": "ast-contains-only-empty-space",
-  "version": "4.2.2",
+  "version": "5.0.0",
   "description": "Does AST contain only empty space?",
   "keywords": [
     "ast",

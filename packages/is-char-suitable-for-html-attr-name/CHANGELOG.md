@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## 5.0.0 (2026-12-23)
+
+- feat(is-char-suitable-for-html-attr-name)!: require Node.js 20.19.4 or newer ([cb8edd0](https://github.com/codsen/codsen/commit/cb8edd0f794b1c5968f2b2a85d18f2fa3c3e9e53))
+
+### BREAKING CHANGES
+
+- Node.js 18 is no longer supported; the minimum is now Node.js 20.19.4.
+
 ## 4.2.3 (2026-09-09)
 
 ### Bug Fixes

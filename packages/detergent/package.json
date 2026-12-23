@@ -1,6 +1,6 @@
 {
   "name": "detergent",
-  "version": "9.4.13",
+  "version": "10.0.0",
   "description": "Extract, clean, encode text and fix English style",
   "keywords": [
     "brief",
@@ -70,26 +70,26 @@
     }
   },
   "dependencies": {
-    "all-named-html-entities": "^3.2.1",
+    "all-named-html-entities": "^4.0.0",
     "ansi-regex": "^6.6.0",
-    "codsen-utils": "^1.10.3",
-    "html-entities-not-email-friendly": "^0.10.1",
-    "html-entity-codec": "^1.1.0",
-    "ranges-apply": "^7.2.6",
-    "ranges-invert": "^6.2.6",
-    "ranges-process-outside": "^6.2.6",
-    "ranges-push": "^7.3.3",
-    "string-apostrophes": "^4.2.7",
-    "string-collapse-white-space": "^11.2.7",
-    "string-dashes": "^1.4.7",
-    "string-fix-broken-named-entities": "^7.2.6",
-    "string-left-right": "^6.2.5",
-    "string-range-expander": "^4.2.6",
-    "string-remove-widows": "^4.2.11",
-    "string-strip-html": "^13.7.8"
+    "codsen-utils": "^2.0.0",
+    "html-entities-not-email-friendly": "^0.11.0",
+    "html-entity-codec": "^2.0.0",
+    "ranges-apply": "^8.0.0",
+    "ranges-invert": "^7.0.0",
+    "ranges-process-outside": "^7.0.0",
+    "ranges-push": "^8.0.0",
+    "string-apostrophes": "^5.0.0",
+    "string-collapse-white-space": "^12.0.0",
+    "string-dashes": "^2.0.0",
+    "string-fix-broken-named-entities": "^8.0.0",
+    "string-left-right": "^7.0.0",
+    "string-range-expander": "^5.0.0",
+    "string-remove-widows": "^5.0.0",
+    "string-strip-html": "^14.0.0"
   },
   "devDependencies": {
-    "test-mixer": "^4.4.3"
+    "test-mixer": "^5.0.0"
   },
   "engines": {
     "node": ">=20.19.4"
