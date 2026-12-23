@@ -64,14 +64,14 @@
     }
   },
   "dependencies": {
-    "@inquirer/prompts": "^7.10.1",
+    "@inquirer/prompts": "^8.8.2",
     "codsen-glob": "^1.1.2",
     "codsen-utils": "^1.10.3",
     "email-all-chars-within-ascii": "^5.2.6",
     "string-left-right": "^6.2.5"
   },
   "engines": {
-    "node": ">=18.20.8"
+    "node": ">=20.19.4"
   },
   "publishConfig": {
     "registry": "https://registry.npmjs.org/"
