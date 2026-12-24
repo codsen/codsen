@@ -138,9 +138,9 @@ summary, and this README from its own origin. Chart assets remain outside
 `@codsen/data`, and syncing them does not update the website's npm dependencies.
 
 Release preparation regenerates charts after dependency data and package
-versions are current. Repository verification checks chart freshness. After a
-successful release, a separate workflow requests a Vercel build; see
-[website chart setup](../../.github/NPM_RELEASES.md#website-charts). A
+versions are current. Repository verification checks chart freshness. The
+website rebuilds daily and picks up the latest successful release; see
+[website charts](../../.github/NPM_RELEASES.md#website-charts). A
 statistics-only update can be selected with the website's revision override.
 The default source continues to follow successful npm releases.
 
