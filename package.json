@@ -94,9 +94,9 @@
     "wipe": "rm package-lock.json || true && rm -rf node_modules && git clean -fXd && npm i"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.11",
-    "@lerna-lite/cli": "^5.9.2",
-    "@lerna-lite/version": "^5.9.2",
+    "@biomejs/biome": "2.6.12",
+    "@lerna-lite/cli": "^5.10.0",
+    "@lerna-lite/version": "^5.10.0",
     "@octokit/plugin-enterprise-rest": "file:./ops/stubs/octokit-plugin-enterprise-rest",
     "@rollup/plugin-json": "^6.2.0",
     "@types/hast": "^3.0.5",
