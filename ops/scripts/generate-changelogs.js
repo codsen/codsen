@@ -5,6 +5,7 @@ import remarkGfm from "remark-gfm";
 import { cleanChangelogs } from "../../packages/lerna-clean-changelogs/dist/lerna-clean-changelogs.esm.js";
 import changelogTimeline from "../../packages/remark-conventional-commit-changelog-timeline/dist/remark-conventional-commit-changelog-timeline.esm.js";
 import remarkTypography from "../../packages/remark-typography/dist/remark-typography.esm.js";
+import { findLocalReferences } from "../helpers/changelogLocalReferences.js";
 import { writeGeneratedFile } from "../helpers/generatedFiles.js";
 
 const arguments_ = process.argv.slice(2);
@@ -25,6 +26,7 @@ const packageNames = readdirSync(path.resolve("packages"))
 
 const gatheredChangelogs = {};
 const pendingFiles = [];
+const localReferences = [];
 // Typography remains a separate editorial step. The timeline renderer itself
 // reads Markdown directly and has no Unified or HTML-parser dependency.
 const typography = remark().use(remarkGfm).use(remarkTypography);
@@ -32,6 +34,9 @@ const typography = remark().use(remarkGfm).use(remarkTypography);
 function cleanSourceChangelog(filename, label) {
   try {
     const original = readFileSync(filename, "utf8");
+    for (const { line, reference } of findLocalReferences(original)) {
+      localReferences.push(`${filename}:${line} ${reference}`);
+    }
     const cleaned = cleanChangelogs(original, { extras: true }).res;
     if (!cleaned.trim()) {
       throw new Error("cleaned changelog is empty");
@@ -78,6 +83,12 @@ for (let packageName of packageNames) {
       { cause: error },
     );
   }
+}
+
+if (localReferences.length) {
+  throw new Error(
+    `Changelogs must not reference local files. Link to a published address, such as a GitHub URL, or name the repository-relative path as inline code:\n${localReferences.join("\n")}`,
+  );
 }
 
 const gatheredNames = Object.keys(gatheredChangelogs).sort();

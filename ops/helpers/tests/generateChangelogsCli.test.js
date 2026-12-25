@@ -176,4 +176,30 @@ test("06 - stale check mode reports its repair command without changing files", 
   }
 });
 
+test("07 - local file references are all reported before writing", () => {
+  const local = `${source}- See [a](/Users/someone/a.js:1)\n`;
+  const root = fixture({ data: local, last: local });
+  try {
+    const before = snapshot(root);
+    for (const args of [[], ["--check"]]) {
+      const result = run(root, ...args);
+      equal(result.status, 1, "07.01");
+      match(result.stderr, /must not reference local files/, "07.02");
+      match(
+        result.stderr,
+        /data[\\/]CHANGELOG\.md:7 \/Users\/someone\/a\.js:1/,
+        "07.03",
+      );
+      match(
+        result.stderr,
+        /z-last[\\/]CHANGELOG\.md:7 \/Users\/someone\/a\.js:1/,
+        "07.04",
+      );
+      equal(snapshot(root), before, "07.05");
+    }
+  } finally {
+    rmSync(root, { force: true, recursive: true });
+  }
+});
+
 test.run();
