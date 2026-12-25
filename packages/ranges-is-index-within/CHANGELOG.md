@@ -106,14 +106,14 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ### Features
 
-- add safeguards against wrong input types ([2949e4d](https://gitlab.com/codsen/codsen/commit/2949e4dbad8cac2c97996401b21fafffc83aff6e))
+- add safeguards against wrong input types (2949e4d)
 
 ## 1.14.0 (2019-06-01)
 
 ### Features
 
-- Add benchmark ([e8ad5d6](https://gitlab.com/codsen/codsen/commit/e8ad5d6))
-- Rebase removing all dependencies, simplifying algorithm and making it around 85x faster ([a6fb39f](https://gitlab.com/codsen/codsen/commit/a6fb39f))
+- Add benchmark (e8ad5d6)
+- Rebase removing all dependencies, simplifying algorithm and making it around 85x faster (a6fb39f)
 
 ## 1.14.0 (2019-05-11)
 
@@ -135,8 +135,8 @@ Rebased the program to be around 84 times faster - from around 4,443 ops/sec to 
 
 ## 1.9.0 (2018-12-26)
 
-- Now we allow null as ranges array value (2nd arg.) ([4c57155](https://gitlab.com/codsen/codsen/tree/master/packages/ranges-is-index-within/commits/4c57155))
-- Setup refresh and tiny rebasing ([4e5cb2c](https://gitlab.com/codsen/codsen/tree/master/packages/ranges-is-index-within/commits/4e5cb2c))
+- Now we allow null as ranges array value (2nd arg.) (4c57155)
+- Setup refresh and tiny rebasing (4e5cb2c)
 
 ## 1.8.0 (2018-10-25)
 

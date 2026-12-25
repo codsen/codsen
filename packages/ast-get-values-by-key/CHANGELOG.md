@@ -135,13 +135,13 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ### Features
 
-- some rebasing and examples ([7fc5cf5](https://gitlab.com/codsen/codsen/commit/7fc5cf5885d32f1d289ec13ace27c313f9e203ae))
+- some rebasing and examples (7fc5cf5)
 
 ## 2.2.0 (2018-12-26)
 
 ### Features
 
-- Supplement the getter's result with path ([1594a36](https://gitlab.com/codsen/codsen/tree/master/packages/ast-get-values-by-key/commits/1594a36))
+- Supplement the getter's result with path ([1594a36](https://github.com/codsen/codsen/commit/1594a36))
 
 ## 2.1.0 (2018-10-13)
 

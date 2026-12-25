@@ -95,7 +95,7 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ### Features
 
-- Add perf measurement, recording and historical comparison ([1e70e2a](https://gitlab.com/codsen/codsen/commit/1e70e2a))
+- Add perf measurement, recording and historical comparison (1e70e2a)
 
 ## 3.10.0 (2019-01-20)
 

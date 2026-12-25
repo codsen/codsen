@@ -99,14 +99,14 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ### Features
 
-- support for emoji ([825fae5](https://gitlab.com/codsen/codsen/commit/825fae5))
+- support for emoji (825fae5)
 
 ## 2.1.0 (2019-06-01)
 
 ### Features
 
-- Change of the API - ranges are inverted and each character called via cb() ([cd2e2be](https://gitlab.com/codsen/codsen/commit/cd2e2be))
-- Offsets ([7ae4a8c](https://gitlab.com/codsen/codsen/commit/7ae4a8c))
+- Change of the API - ranges are inverted and each character called via cb() (cd2e2be)
+- Offsets (7ae4a8c)
 
 ## 1.0.0 (2018-01-23)
 

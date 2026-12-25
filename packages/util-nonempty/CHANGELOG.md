@@ -99,7 +99,7 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ### Performance Improvements
 
-- tap `Array.isArray` directly, speed improvements ([83cd308](https://gitlab.com/codsen/codsen/commit/83cd308))
+- tap `Array.isArray` directly, speed improvements (83cd308)
 
 ## 2.9.0 (2019-01-20)
 

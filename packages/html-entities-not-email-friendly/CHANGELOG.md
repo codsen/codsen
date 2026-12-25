@@ -119,10 +119,10 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ### Features
 
-- add `notEmailFriendlySetOnly` and `notEmailFriendlyLowercaseSetOnly`. 288% perf gain ([22b4e9b](https://gitlab.com/codsen/codsen/commit/22b4e9b5dbe02a27c513f0a02d52fe54c496c0a0))
+- add `notEmailFriendlySetOnly` and `notEmailFriendlyLowercaseSetOnly`. 288% perf gain (22b4e9b)
 
 ## 0.1.0 (2019-08-26)
 
 ### Features
 
-- initial release ([8186969](https://gitlab.com/codsen/codsen/commit/8186969))
+- initial release (8186969)

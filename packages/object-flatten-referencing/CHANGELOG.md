@@ -154,7 +154,7 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ### Features
 
-- remove check-types-mini options validation to make operation 148 times faster ([adbfa37](https://gitlab.com/codsen/codsen/commit/adbfa37))
+- remove check-types-mini options validation to make operation 148 times faster (adbfa37)
 
 ## 4.10.0 (2019-01-20)
 
@@ -187,7 +187,7 @@ GitHub sold us out. In the meantime, we:
 
 ## 4.2.0 (2017-10-05)
 
-- `opts.enforceStrictKeyset`. Default is `true`, but if it is set to `false`, you are allowed to pass in unrecognised keys within an options object. It's handy when reusing options objects across multiple libraries, where API is similar but not exactly the same. As a drawback, you won't be alerted if you guess the API wrongly, pass in an option that doesn't exist in particular library (but you think it does) and `check-types-mini` ([npm](https://www.npmjs.com/package/check-types-mini), [GitLab](https://gitlab.com/codsen/codsen/tree/master/packages/check-types-mini)) detects it and throws an error.
+- `opts.enforceStrictKeyset`. Default is `true`, but if it is set to `false`, you are allowed to pass in unrecognised keys within an options object. It's handy when reusing options objects across multiple libraries, where API is similar but not exactly the same. As a drawback, you won't be alerted if you guess the API wrongly, pass in an option that doesn't exist in particular library (but you think it does) and `check-types-mini` ([npm](https://www.npmjs.com/package/check-types-mini), [GitHub](https://github.com/codsen/codsen/tree/main/packages/check-types-mini)) detects it and throws an error.
 
 ## 4.1.0 (2017-10-05)
 

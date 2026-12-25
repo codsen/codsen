@@ -116,7 +116,7 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ### Features
 
-- init ([00776db](https://gitlab.com/codsen/codsen/commit/00776db3a81ecd9a683580fd459a756c462338f5))
+- init (00776db)
 
 ### BREAKING CHANGES
 

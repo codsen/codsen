@@ -97,11 +97,11 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ### Fixed
 
-- fix algorithm when input is an empty string ([99b046a](https://gitlab.com/codsen/codsen/commit/99b046a1ce96b2719f83595f7981e74081565531))
+- fix algorithm when input is an empty string (99b046a)
 
 ### Features
 
-- removed one dependency and sped up the program by 200% ([d1053cc](https://gitlab.com/codsen/codsen/commit/d1053cc48db252c87ca0731813958da42757e07c))
+- removed one dependency and sped up the program by 200% (d1053cc)
 
 ## 1.8.0 (2019-01-20)
 

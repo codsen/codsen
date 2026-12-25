@@ -131,47 +131,47 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ### Features
 
-- remove couple dependencies and rebase a little bit ([616b47d](https://gitlab.com/codsen/codsen/commit/616b47df0ef6a5a72f766d690b0169608e39a4d9))
+- remove couple dependencies and rebase a little bit (616b47d)
 
 ## 3.6.0 (2019-09-14)
 
 ### Features
 
-- non-breaking spaces are now retained when pushing with whitespace limiter option on ([2de001d](https://gitlab.com/codsen/codsen/commit/2de001d))
+- non-breaking spaces are now retained when pushing with whitespace limiter option on (2de001d)
 
 ## 3.5.0 (2019-09-11)
 
 ### Features
 
-- improved whitespace insertion algorithm ([b8c4463](https://gitlab.com/codsen/codsen/commit/b8c4463))
+- improved whitespace insertion algorithm (b8c4463)
 
 ### Reverts
 
-- restores back as it was before, no changes to `opts.limitToBeAddedWhitespace` ([f0b36f3](https://gitlab.com/codsen/codsen/commit/f0b36f3))
+- restores back as it was before, no changes to `opts.limitToBeAddedWhitespace` (f0b36f3)
 
 ## 3.4.0 (2019-09-04)
 
 ### Features
 
-- accept nulls among pushed values, do not throw, just do nothing ([4badda3](https://gitlab.com/codsen/codsen/commit/4badda3))
+- accept nulls among pushed values, do not throw, just do nothing (4badda3)
 
 ## 3.3.0 (2019-08-08)
 
 ### Features
 
-- `opts.mergeType` ([7efa4db](https://gitlab.com/codsen/codsen/commit/7efa4db))
+- `opts.mergeType` (7efa4db)
 
 ## 3.2.0 (2019-06-18)
 
 ### Features
 
-- Remove `check-types-mini` for perf reasons and also to reduce Lerna `ECYCLE` warnings ([50be5d8](https://gitlab.com/codsen/codsen/commit/50be5d8))
+- Remove `check-types-mini` for perf reasons and also to reduce Lerna `ECYCLE` warnings (50be5d8)
 
 ## 3.1.0 (2019-06-01)
 
 ### Features
 
-- `ranges.replace()` ([f0a2de0](https://gitlab.com/codsen/codsen/commit/f0a2de0))
+- `ranges.replace()` (f0a2de0)
 
 ## 2.16.0 (2019-01-20)
 
@@ -180,10 +180,10 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ## 2.13.0 (2018-12-26)
 
-- Harden the type checks just in case ([106ae7a](https://gitlab.com/codsen/codsen/tree/master/packages/ranges-push/commits/106ae7a))
-- Implement throw pinning in unit tests ([6b8c789](https://gitlab.com/codsen/codsen/tree/master/packages/ranges-push/commits/6b8c789))
-- Omit the 3rd argument when it's equal to an empty string ([343c153](https://gitlab.com/codsen/codsen/tree/master/packages/ranges-push/commits/343c153))
-- Add `opts.limitLinebreaksCount` ([55eedfa](https://gitlab.com/codsen/codsen/tree/master/packages/ranges-push/commits/55eedfa))
+- Harden the type checks just in case (106ae7a)
+- Implement throw pinning in unit tests (6b8c789)
+- Omit the 3rd argument when it's equal to an empty string (343c153)
+- Add `opts.limitLinebreaksCount` (55eedfa)
 
 ## 2.12.0 (2018-10-25)
 

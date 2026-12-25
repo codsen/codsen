@@ -106,11 +106,11 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ### Fixed
 
-- update to the latest meow v4 API ([ca7c1f9](https://gitlab.com/codsen/codsen/commit/ca7c1f9b1e28dd7540442fa19f9ca4b7855b9e34))
+- update to the latest meow v4 API (ca7c1f9)
 
 ## 0.2.0 (2019-06-01)
 
 ### Features
 
-- Initial commit ([b7911b7](https://gitlab.com/codsen/codsen/commit/b7911b7))
-- Normalisation will fail if a set of only one file is given ([963c3db](https://gitlab.com/codsen/codsen/commit/963c3db))
+- Initial commit (b7911b7)
+- Normalisation will fail if a set of only one file is given (963c3db)

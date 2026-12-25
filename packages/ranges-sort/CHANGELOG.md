@@ -104,25 +104,25 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ### Features
 
-- discard any nulls among the ranges ([5f86fbc](https://gitlab.com/codsen/codsen/commit/5f86fbcb0989fe3e2f7b19ffd9665b2725266e89))
+- discard any nulls among the ranges (5f86fbc)
 
 ## 3.12.0 (2020-05-24)
 
 ### Features
 
-- don't throw error if input is not array or it's empty - just quickly return it ([e169a87](https://gitlab.com/codsen/codsen/commit/e169a8747c3a98411d8e7923af334ddc1c6b1fe1))
+- don't throw error if input is not array or it's empty - just quickly return it (e169a87)
 
 ## 3.11.0 (2020-02-01)
 
 ### Features
 
-- remove all dependencies ([3c8fda8](https://gitlab.com/codsen/codsen/commit/3c8fda875584044b54a3f27e7406b71881f3b6a6))
+- remove all dependencies (3c8fda8)
 
 ## 3.10.39 (2019-10-02)
 
 ### Performance Improvements
 
-- remove orginal number package and check-types-mini, make 165 times faster ([6e995c5](https://gitlab.com/codsen/codsen/commit/6e995c5))
+- remove orginal number package and check-types-mini, make 165 times faster (6e995c5)
 
 ## 3.10.0 (2019-01-20)
 
@@ -131,7 +131,7 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ## 3.6.0 (2018-12-26)
 
-- Add `opts.progressFn` ([09de99c](https://gitlab.com/codsen/codsen/tree/master/packages/ranges-sort/commits/09de99c))
+- Add `opts.progressFn` (09de99c)
 
 ## 3.5.0 (2018-11-29)
 

@@ -136,7 +136,7 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ### Features
 
-- remove option checking to make things run faster ([296989f](https://gitlab.com/codsen/codsen/commit/296989f))
+- remove option checking to make things run faster (296989f)
 
 ## 1.7.0 (2019-01-20)
 

@@ -126,13 +126,13 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ### Fixed
 
-- don't return null when going up from root, return `"0"` ([7743d87](https://gitlab.com/codsen/codsen/commit/7743d877a357afa1ec0452e83b2c507cd927fcfe))
+- don't return null when going up from root, return `"0"` (7743d87)
 
 ## 1.1.0 (2020-03-16)
 
 ### Features
 
-- initial release ([2a59f29](https://gitlab.com/codsen/codsen/commit/2a59f29c3fb4c02d6fd1a439dc6d879b4de6e972))
+- initial release (2a59f29)
 
 ## 1.0.0 (2020-03-15)
 

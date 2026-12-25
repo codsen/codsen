@@ -160,21 +160,21 @@ See [Conventional Commits](https://conventionalcommits.org) for commit guideline
 
 ### Fixed
 
-- fix the regression of letters in front of digits not causing a bailout ([d141967](https://gitlab.com/codsen/codsen/commit/d14196750fa3b83d049bbd573fe0851ef150120f))
-- set up Tap as a test runner, write many more unit tests and fix all remaining issues ([58e1471](https://gitlab.com/codsen/codsen/commit/58e147195282077df7ad20efb00dac95976ac24d))
+- fix the regression of letters in front of digits not causing a bailout (d141967)
+- set up Tap as a test runner, write many more unit tests and fix all remaining issues (58e1471)
 
 ### Features
 
-- fix the digit recognition when they're given in quotes only or as num only ([b787c1e](https://gitlab.com/codsen/codsen/commit/b787c1ed86671311a21f842e42f2305e5914b15b))
+- fix the digit recognition when they're given in quotes only or as num only (b787c1e)
 
 ## 2.6.0 (2019-12-09)
 
 ### Features
 
-- expand the spectrum of patterns recognised under `opts.extractedLogContentsWereGiven` ([5fc1fe3](https://gitlab.com/codsen/codsen/commit/5fc1fe3e9fece9cbf99a013b9c911768366d80e7))
-- `opts.extractedLogContentsWereGiven` ([de3a781](https://gitlab.com/codsen/codsen/commit/de3a781cd78ca0d4c276d4f0a177a4da1f4237c2))
-- `opts.overrideRowNum` ([a81cc76](https://gitlab.com/codsen/codsen/commit/a81cc768f317f54d4456c4891c31ebedf5282b88))
-- `opts.returnRangesOnly` ([c874453](https://gitlab.com/codsen/codsen/commit/c87445382d887631de6ba048a2e54bb0c65c8f9f))
+- expand the spectrum of patterns recognised under `opts.extractedLogContentsWereGiven` (5fc1fe3)
+- `opts.extractedLogContentsWereGiven` (de3a781)
+- `opts.overrideRowNum` (a81cc76)
+- `opts.returnRangesOnly` (c874453)
 
 ## 2.6.0 (2019-11-30)
 
@@ -184,32 +184,32 @@ See [Conventional Commits](https://conventionalcommits.org) for commit guideline
 
 ### Features
 
-- ignore new lines in front of a row numbers ([e6d78d6](https://gitlab.com/codsen/codsen/commit/e6d78d6a830f06e5a7910ea266367b0d16dc3fd1))
+- ignore new lines in front of a row numbers (e6d78d6)
 
 ## 2.4.0 (2019-10-05)
 
 ### Features
 
-- `opts.triggerKeywords` ([d76cf72](https://gitlab.com/codsen/codsen/commit/d76cf72))
-- `opts.triggerKeywords` ([8ef01ae](https://gitlab.com/codsen/codsen/commit/8ef01ae))
+- `opts.triggerKeywords` (d76cf72)
+- `opts.triggerKeywords` (8ef01ae)
 
 ## 2.3.0 (2019-06-18)
 
 ### Features
 
-- Remove `check-types-mini` dependency to make it more efficient ([c36ce2f](https://gitlab.com/codsen/codsen/commit/c36ce2f))
+- Remove `check-types-mini` dependency to make it more efficient (c36ce2f)
 
 ## 2.2.0 (2019-06-01)
 
 ### Features
 
-- Lower the 4 digit padding threshold to 45K characters ([e5f8ec7](https://gitlab.com/codsen/codsen/commit/e5f8ec7))
+- Lower the 4 digit padding threshold to 45K characters (e5f8ec7)
 
 ## 2.1.0 (2019-04-06)
 
 ### Features
 
-- Bump padding to four if input is longer than 50K characters ([6855b53](https://gitlab.com/codsen/codsen/commit/6855b53))
+- Bump padding to four if input is longer than 50K characters (6855b53)
 
 ## 1.3.0 (2019-01-20)
 
@@ -218,7 +218,7 @@ See [Conventional Commits](https://conventionalcommits.org) for commit guideline
 
 ## 1.1.0 (2018-12-26)
 
-- `String.padStart` is ECMAScript 2017 which limits the Node versions we can support, so we replaced it ([5a49a2e](https://gitlab.com/codsen/codsen/tree/master/packages/js-row-num/commits/5a49a2e))
+- `String.padStart` is ECMAScript 2017 which limits the Node versions we can support, so we replaced it (5a49a2e)
 
 ## 1.0.0 (2017-07-11)
 

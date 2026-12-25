@@ -111,31 +111,31 @@ See [Conventional Commits](https://conventionalcommits.org) for commit guideline
 
 ### Features
 
-- two new methods: rightStopAtNewLines() and leftStopAtNewLines() ([cfb7557](https://gitlab.com/codsen/codsen/commit/cfb7557))
+- two new methods: rightStopAtNewLines() and leftStopAtNewLines() (cfb7557)
 
 ## 2.2.0 (2019-04-06)
 
 ### Features
 
-- Case insensitive opts to seqLeft and seqRight ([fafbf19](https://gitlab.com/codsen/codsen/commit/fafbf19))
-- Hungry chomp ([fd07afd](https://gitlab.com/codsen/codsen/commit/fd07afd))
+- Case insensitive opts to seqLeft and seqRight (fafbf19)
+- Hungry chomp (fd07afd)
 
 ## 2.1.5 (2019-03-22)
 
 ### Fixed
 
-- Tweak the algorithm and add more unit tests ([1008482](https://gitlab.com/codsen/codsen/commit/1008482))
-- Tweak the chompRight algorithm to match two characters repeated vs more ([8403566](https://gitlab.com/codsen/codsen/commit/8403566))
+- Tweak the algorithm and add more unit tests (1008482)
+- Tweak the chompRight algorithm to match two characters repeated vs more (8403566)
 
 ## 2.1.0 (2019-03-17)
 
 ### Features
 
-- API tweaks ([2ce37c3](https://gitlab.com/codsen/codsen/commit/2ce37c3))
-- chompLeft() ([81e44f0](https://gitlab.com/codsen/codsen/commit/81e44f0))
-- chompRight() ([e02a16f](https://gitlab.com/codsen/codsen/commit/e02a16f))
-- leftSeq and rightSeq ([f5e075e](https://gitlab.com/codsen/codsen/commit/f5e075e))
-- Optional arguments via appended ? character ([90efa04](https://gitlab.com/codsen/codsen/commit/90efa04))
+- API tweaks (2ce37c3)
+- chompLeft() (81e44f0)
+- chompRight() (e02a16f)
+- leftSeq and rightSeq (f5e075e)
+- Optional arguments via appended ? character (90efa04)
 
 ## 1.10.0 (2019-01-20)
 
@@ -144,7 +144,7 @@ See [Conventional Commits](https://conventionalcommits.org) for commit guideline
 
 ## 1.6.0 (2018-12-26)
 
-- Added `opts.addSingleSpaceToPreventAccidentalConcatenation` ([19b1390](https://gitlab.com/codsen/codsen/tree/master/packages/string-left-right/commits/19b1390))
+- Added `opts.addSingleSpaceToPreventAccidentalConcatenation` (19b1390)
 
 ## 1.5.0 (2018-10-26)
 

@@ -183,11 +183,11 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ### Features
 
-- remove options checking to make program run around 128 times faster ([9ce7714](https://gitlab.com/codsen/codsen/commit/9ce7714))
+- remove options checking to make program run around 128 times faster (9ce7714)
 
 ### Performance Improvements
 
-- tap `Array.isArray` directly, gaining around 124 times more speed ([13cd986](https://gitlab.com/codsen/codsen/commit/13cd986))
+- tap `Array.isArray` directly, gaining around 124 times more speed (13cd986)
 
 ## 10.10.0 (2019-01-20)
 
@@ -196,7 +196,7 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ## 10.6.0 (2018-12-26)
 
-- Added the fourth argument in the callback ([306e3da](https://gitlab.com/codsen/codsen/tree/master/packages/object-merge-advanced/commits/306e3da))
+- Added the fourth argument in the callback (306e3da)
 
 ## 10.5.0 (2018-10-24)
 

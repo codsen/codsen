@@ -129,26 +129,26 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ### Features
 
-- implement custom sorting, considering tap and lect custom keys ([10a1647](https://gitlab.com/codsen/codsen/commit/10a1647322331caeea9b861f5bef773ac4034d09))
-- swap a dependency, format-package with sort-package-json ([ba5c390](https://gitlab.com/codsen/codsen/commit/ba5c3902eb130abe2d17023a7b89dce0aeccba1d))
+- implement custom sorting, considering tap and lect custom keys (10a1647)
+- swap a dependency, format-package with sort-package-json (ba5c390)
 
 ## 1.15.3 (2019-12-09)
 
 ### Fixed
 
-- update to the latest meow api, no more short aliases ([412bdd4](https://gitlab.com/codsen/codsen/commit/412bdd432dbcc9e23a585132f8d24d2e95efa08e))
+- update to the latest meow api, no more short aliases (412bdd4)
 
 ## 1.15.1 (2019-11-20)
 
 ### Fixed
 
-- update to the v4 meow api, aliases were broken until now ([5c80a05](https://gitlab.com/codsen/codsen/commit/5c80a05ad29bd0a3d489ecaaee5c9ab39db1eaaa))
+- update to the v4 meow api, aliases were broken until now (5c80a05)
 
 ## 1.15.0 (2019-11-18)
 
 ### Features
 
-- cI mode - fixes [#21](https://gitlab.com/codsen/codsen/issues/21) - plus few more tweaks ([bc93a0f](https://gitlab.com/codsen/codsen/commit/bc93a0fd011073db2da87744b219e24983d9fa8d))
+- cI mode - fixes #21 - plus few more tweaks (bc93a0f)
 
 ## 1.15.0 (2019-11-15)
 
@@ -165,20 +165,20 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ### Features
 
-- skip all package.json files if -p/--pack flag is given ([0e7d5e1](https://gitlab.com/codsen/codsen/commit/0e7d5e1)), closes [#13](https://gitlab.com/codsen/codsen/issues/13)
+- skip all package.json files if -p/--pack flag is given (0e7d5e1), closes #13
 
 ## 1.13.0 (2019-06-18)
 
 ### Features
 
-- Sorts package.json keeping recommended key order ([edb7f1d](https://gitlab.com/codsen/codsen/commit/edb7f1d))
+- Sorts package.json keeping recommended key order (edb7f1d)
 
 ## 1.12.0 (2019-04-10)
 
 ### Features
 
-- Allow JSON files to contain topmost element as array not just plain object ([09e066f](https://gitlab.com/codsen/codsen/commit/09e066f))
-- Flag -a instructs to sort all arrays which contain only string elements ([7fb34ac](https://gitlab.com/codsen/codsen/commit/7fb34ac))
+- Allow JSON files to contain topmost element as array not just plain object (09e066f)
+- Flag -a instructs to sort all arrays which contain only string elements (7fb34ac)
 
 ## 1.11.0 (2019-01-20)
 
@@ -187,12 +187,12 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ## 1.10.0 (2018-12-26)
 
-- Added `-s` (`--silent`) flag ([294dc8b](https://gitlab.com/codsen/codsen/tree/master/packages/json-sort-cli/commits/294dc8b))
-- Address single/plural cases in unsortable files ([345d3d1](https://gitlab.com/codsen/codsen/tree/master/packages/json-sort-cli/commits/345d3d1))
-- Exclude DS_Store and other system files by default ([02f0b31](https://gitlab.com/codsen/codsen/tree/master/packages/json-sort-cli/commits/02f0b31))
-- Labeling improvement ([f81653d](https://gitlab.com/codsen/codsen/tree/master/packages/json-sort-cli/commits/f81653d))
-- Setup improvements, unit tests and deep sort ([5dff488](https://gitlab.com/codsen/codsen/tree/master/packages/json-sort-cli/commits/5dff488))
-- Silent mode, more unit tests and improved reporting ([f43fcca](https://gitlab.com/codsen/codsen/tree/master/packages/json-sort-cli/commits/f43fcca))
+- Added `-s` (`--silent`) flag (294dc8b)
+- Address single/plural cases in unsortable files (345d3d1)
+- Exclude DS_Store and other system files by default (02f0b31)
+- Labeling improvement (f81653d)
+- Setup improvements, unit tests and deep sort (5dff488)
+- Silent mode, more unit tests and improved reporting (f43fcca)
 
 ## 1.9.0 (2018-08-19)
 

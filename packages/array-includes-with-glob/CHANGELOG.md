@@ -93,7 +93,7 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ### Features
 
-- Add perf measurement, tracking and historical comparison ([b7f73ad](https://gitlab.com/codsen/codsen/commit/b7f73ad))
+- Add perf measurement, tracking and historical comparison (b7f73ad)
 
 ## 2.11.0 (2019-01-20)
 

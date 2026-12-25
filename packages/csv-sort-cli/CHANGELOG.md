@@ -105,19 +105,19 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ### Fixed
 
-- update the api to follow meow v4 - fixes aliases ([a878008](https://gitlab.com/codsen/codsen/commit/a878008cbb291466382d8a9256fde189b11bef6c))
+- update the api to follow meow v4 - fixes aliases (a878008)
 
 ## 1.9.37 (2019-08-15)
 
 ### Fixed
 
-- fix failing unit test ([c46da2e](https://gitlab.com/codsen/codsen/commit/c46da2e))
+- fix failing unit test (c46da2e)
 
 ## 1.9.29 (2019-07-15)
 
 ### Fixed
 
-- Fix one of logical clauses ([961a972](https://gitlab.com/codsen/codsen/commit/961a972))
+- Fix one of logical clauses (961a972)
 
 ## 1.9.0 (2019-01-20)
 
@@ -126,7 +126,7 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ## 1.7.0 (2018-12-26)
 
-- Add unit tests for CLI operations ([3676894](https://gitlab.com/codsen/codsen/tree/master/packages/csv-sort-cli/commits/3676894))
+- Add unit tests for CLI operations (3676894)
 
 ## 1.6.0 (2018-06-25)
 

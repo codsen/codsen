@@ -183,28 +183,28 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ### Fixed
 
-- fix `opts.firstMustMatch` ([195350b](https://gitlab.com/codsen/codsen/commit/195350b56c26d3e856b5cd3d1a2abb947c9ada3d))
+- fix `opts.firstMustMatch` (195350b)
 
 ## 4.0.0 (2020-03-16)
 
 ### Fixed
 
-- `opts.maxMismatches` higher than one ([c0a416a](https://gitlab.com/codsen/codsen/commit/c0a416afd32aa39698703437aed36b81cb04abd6))
-- add insurance against the variable being not string ([e53f435](https://gitlab.com/codsen/codsen/commit/e53f435206b1b2daf1e7d9c45c8373933d09eca9))
-- fix `opts.matchRight` ([ba40509](https://gitlab.com/codsen/codsen/commit/ba40509c63463e2579efd9ebfdd21b97e6faa665))
-- fix `maxMismatches` ([be34351](https://gitlab.com/codsen/codsen/commit/be34351d02b683b191af669a33e896c04f49aacf))
-- fix the excessive skipping ([e97899d](https://gitlab.com/codsen/codsen/commit/e97899d92ff5794e817ff2b24ece83e1b4d3b327))
-- insurance against undefined value ([a0d5193](https://gitlab.com/codsen/codsen/commit/a0d519349b1b53852b1e6ce1948c24eb1f855667))
+- `opts.maxMismatches` higher than one (c0a416a)
+- add insurance against the variable being not string (e53f435)
+- fix `opts.matchRight` (ba40509)
+- fix `maxMismatches` (be34351)
+- fix the excessive skipping (e97899d)
+- insurance against undefined value (a0d5193)
 
 ### Features
 
-- `opts.maxMismatches` ([5288fe9](https://gitlab.com/codsen/codsen/commit/5288fe9667a34a3f447c3c13a63629bc9132b4ff))
-- case when character is omitted from the source and maxMismatches allows that ([1b47eba](https://gitlab.com/codsen/codsen/commit/1b47eba3683b77511c45d02b4f2553db729ff401))
-- merge marchForward and marchBackward into one, simplify the API ([e873ee6](https://gitlab.com/codsen/codsen/commit/e873ee652da54e352c52419042e0327b3a49cdd5))
-- `opts.lastMustMatch` ([12ad597](https://gitlab.com/codsen/codsen/commit/12ad597c9b84d34208be620f1a8ef605b62beceb))
-- `opts.skipWhitespace` ([6d9c847](https://gitlab.com/codsen/codsen/commit/6d9c8479f090b22bee4d70230d2d069f198e7e81))
-- rebase to make twice as fast ([4530b9f](https://gitlab.com/codsen/codsen/commit/4530b9f98357654f1a35552b80810ce158dce3bd))
-- remove `opts.skipInnerWhitespace` ([541c1c5](https://gitlab.com/codsen/codsen/commit/541c1c5b47e1667e77328ba586e1e5cc725fcad9))
+- `opts.maxMismatches` (5288fe9)
+- case when character is omitted from the source and maxMismatches allows that (1b47eba)
+- merge marchForward and marchBackward into one, simplify the API (e873ee6)
+- `opts.lastMustMatch` (12ad597)
+- `opts.skipWhitespace` (6d9c847)
+- rebase to make twice as fast (4530b9f)
+- remove `opts.skipInnerWhitespace` (541c1c5)
 
 ### BREAKING CHANGES
 
@@ -220,7 +220,7 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ### Features
 
-- second callback's argument returns empty string when EOL is reached (previously - undefined) ([b480821](https://gitlab.com/codsen/codsen/commit/b480821))
+- second callback's argument returns empty string when EOL is reached (previously - undefined) (b480821)
 
 ## 3.10.0 (2019-01-20)
 
@@ -229,8 +229,8 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ## 3.6.0 (2018-12-26)
 
-- Add `EOL` matching and code refresh ([ca834a7](https://gitlab.com/codsen/codsen/tree/master/packages/string-match-left-right/commits/ca834a7))
-- Add `opts.relaxedApi` ([f30626c](https://gitlab.com/codsen/codsen/tree/master/packages/string-match-left-right/commits/f30626c))
+- Add `EOL` matching and code refresh (ca834a7)
+- Add `opts.relaxedApi` (f30626c)
 
 ## 3.5.0 (2018-12-04)
 

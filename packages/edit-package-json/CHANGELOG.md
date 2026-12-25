@@ -161,41 +161,41 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ### Fixed
 
-- harden the eslint rules set, make all tests pass and rebase a tad ([e3bee37](https://gitlab.com/codsen/codsen/commit/e3bee37319d31f480a7d25e74c0168dacb64addd))
+- harden the eslint rules set, make all tests pass and rebase a tad (e3bee37)
 
 ## 0.1.5 (2019-10-23)
 
 ### Fixed
 
-- fix the missing tests and enable all synthetic tests on all package.json's in monorepo ([b08c76a](https://gitlab.com/codsen/codsen/commit/b08c76a51546f9e02450e9bbd8eb3e52be1ecfe4))
+- fix the missing tests and enable all synthetic tests on all package.json's in monorepo (b08c76a)
 
 ## 0.1.4 (2019-10-21)
 
 ### Fixed
 
-- algorithm improvements, many cases fixed ([30a6cf8](https://gitlab.com/codsen/codsen/commit/30a6cf8ff639059507935ff348d4d9700ca8fec7))
+- algorithm improvements, many cases fixed (30a6cf8)
 
 ## 0.1.3 (2019-10-09)
 
 ### Fixed
 
-- few bug fixes involving arrays, comments and quoted chunks ([337c7ca](https://gitlab.com/codsen/codsen/commit/337c7cad0935d7b1b2449d6b69175f5a3c02b8c4))
+- few bug fixes involving arrays, comments and quoted chunks (337c7ca)
 
 ## 0.1.2 (2019-10-05)
 
 ### Fixed
 
-- fix array element deletion ([49e2124](https://gitlab.com/codsen/codsen/commit/49e2124))
-- fix certain nested combinations + set up real-file based fixtures on a separate test file ([456a7f6](https://gitlab.com/codsen/codsen/commit/456a7f6))
+- fix array element deletion (49e2124)
+- fix certain nested combinations + set up real-file based fixtures on a separate test file (456a7f6)
 
 ## 0.1.0 (2019-09-23)
 
 ### Features
 
-- complete the set() method, can't write new paths yet, only amend existing-ones ([2c6a430](https://gitlab.com/codsen/codsen/commit/2c6a430))
-- del method to delete existing paths in JSON ([e29eae1](https://gitlab.com/codsen/codsen/commit/e29eae1))
-- escaping of JSON-illegal strings like quotes ([dde3c5e](https://gitlab.com/codsen/codsen/commit/dde3c5e))
-- make nested array/plain object state recognition reliable and precise ([9d51916](https://gitlab.com/codsen/codsen/commit/9d51916))
+- complete the set() method, can't write new paths yet, only amend existing-ones (2c6a430)
+- del method to delete existing paths in JSON (e29eae1)
+- escaping of JSON-illegal strings like quotes (dde3c5e)
+- make nested array/plain object state recognition reliable and precise (9d51916)
 
 ## 1.0.0 (2019-09-21)
 

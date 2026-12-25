@@ -144,7 +144,7 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ### Features
 
-- extract class and id names from bracket notation ([11032db](https://gitlab.com/codsen/codsen/commit/11032db))
+- extract class and id names from bracket notation (11032db)
 
 ## 5.8.0 (2019-01-20)
 
@@ -153,7 +153,7 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ## 5.2.0 (2018-12-26)
 
-- Complete rewrite, now allowing to request array of ranges as well. Removed all deps. ([4d888dc](https://gitlab.com/codsen/codsen/tree/master/packages/string-extract-class-names/commits/4d888dc))
+- Complete rewrite, now allowing to request array of ranges as well. Removed all deps. (4d888dc)
 
 ## 5.1.0 (2018-10-25)
 

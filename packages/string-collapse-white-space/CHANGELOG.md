@@ -155,7 +155,7 @@ See [Conventional Commits](https://conventionalcommits.org) for commit guideline
 
 **A major rewrite.**
 
-- complete rewrite ([0040bc5](https://gitlab.com/codsen/codsen/commit/0040bc502a7714010cc0ef3aef978e326998482e))
+- complete rewrite (0040bc5)
 
 Each whitespace chunk is needed is passed through a callback (even when there is no action needed). This allows you to granularly control the collapsing. For example, you can delete the single spaces between two characters under certain circumstances (a thing not available by existing options' settings) - for example, minify css selectors:
 
@@ -203,13 +203,13 @@ Also, properly tested and fixed `opts.enforceSpacesOnly`. It now works as intend
 
 ### Features
 
-- `opts.enforceSpacesOnly` ([154de62](https://gitlab.com/codsen/codsen/commit/154de623241cdced9d418f2815ae3befe9684534))
+- `opts.enforceSpacesOnly` (154de62)
 
 ## 6.0.0 (2020-10-12)
 
 ### Features
 
-- returns a plain object with both string and ranges ([275b940](https://gitlab.com/codsen/codsen/commit/275b940178b35f20c421c5461e5379961b95d4f3))
+- returns a plain object with both string and ranges (275b940)
 
 ### BREAKING CHANGES
 
@@ -219,7 +219,7 @@ Also, properly tested and fixed `opts.enforceSpacesOnly`. It now works as intend
 
 ### Features
 
-- proper support for all possible kinds of line end symbols ([5a49049](https://gitlab.com/codsen/codsen/commit/5a49049212afe0d9585f9592701e1d88a89c88e1))
+- proper support for all possible kinds of line end symbols (5a49049)
 
 ## 5.2.0
 
@@ -230,13 +230,13 @@ Also, properly tested and fixed `opts.enforceSpacesOnly`. It now works as intend
 
 ### Fixed
 
-- string boundary won't throw now, sorry about that ([94639dd](https://gitlab.com/codsen/codsen/commit/94639dd))
+- string boundary won't throw now, sorry about that (94639dd)
 
 ## 5.1.0 (2019-09-11)
 
 ### Features
 
-- `opts.limitConsecutiveEmptyLinesTo` ([ece9334](https://gitlab.com/codsen/codsen/commit/ece9334))
+- `opts.limitConsecutiveEmptyLinesTo` (ece9334)
 
 ## 4.5.0 (2019-01-20)
 
@@ -245,8 +245,8 @@ Also, properly tested and fixed `opts.enforceSpacesOnly`. It now works as intend
 
 ## 4.3.0 (2018-12-26)
 
-- Add dynamically generated tests - 10,000 random strings are checked to catch any false-positives ([43d7dc4](https://gitlab.com/codsen/codsen/tree/master/packages/string-collapse-white-space/commits/43d7dc4))
-- Add `opts.removeEmptyLines` ([75e0671](https://gitlab.com/codsen/codsen/tree/master/packages/string-collapse-white-space/commits/75e0671))
+- Add dynamically generated tests - 10,000 random strings are checked to catch any false-positives (43d7dc4)
+- Add `opts.removeEmptyLines` (75e0671)
 
 ## 4.2.0 (2018-10-25)
 

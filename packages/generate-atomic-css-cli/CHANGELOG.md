@@ -98,7 +98,7 @@ See [Conventional Commits](https://conventionalcommits.org) for commit guideline
 
 ### Features
 
-- Initial release ([d4b824b](https://gitlab.com/codsen/codsen/commit/d4b824b))
+- Initial release (d4b824b)
 
 ## 1.0.0 (2019-07-17)
 

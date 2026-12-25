@@ -120,14 +120,14 @@ See [Conventional Commits](https://conventionalcommits.org) for commit guideline
 
 ### Features
 
-- don't convert single apostrophe or double apostrophe if there's nothing around it ([5d940b3](https://gitlab.com/codsen/codsen/commit/5d940b3))
-- explicit settings which decode if options are off ([4f1117a](https://gitlab.com/codsen/codsen/commit/4f1117a))
+- don't convert single apostrophe or double apostrophe if there's nothing around it (5d940b3)
+- explicit settings which decode if options are off (4f1117a)
 
 ## 1.1.0 (2019-09-11)
 
 ### Features
 
-- initial release ([04861c2](https://gitlab.com/codsen/codsen/commit/04861c2))
+- initial release (04861c2)
 
 ## 1.0.0 (2019-09-06)
 

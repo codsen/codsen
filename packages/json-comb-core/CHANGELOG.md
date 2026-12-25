@@ -150,13 +150,13 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ### Fixed
 
-- fix the semver key comparison, regex was off ([6335dc9](https://gitlab.com/codsen/codsen/commit/6335dc9))
+- fix the semver key comparison, regex was off (6335dc9)
 
 ## 6.6.0 (2019-09-23)
 
 ### Features
 
-- sort keys with semver values by comparing semver, not by alphabettical sort ([a5896fa](https://gitlab.com/codsen/codsen/commit/a5896fa))
+- sort keys with semver values by comparing semver, not by alphabettical sort (a5896fa)
 
 ## 6.5.0 (2019-01-20)
 
@@ -165,11 +165,11 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ## 6.4.0 (2019-01-11)
 
-- Add one more tag before which there will be a line break ([4f00871](https://gitlab.com/codsen/codsen/tree/master/packages/json-comb-core/commits/4f00871))
+- Add one more tag before which there will be a line break (4f00871)
 
 ## 6.3.0 (2019-01-08)
 
-- Add one more tag before which there will be a line break ([4f00871](https://gitlab.com/codsen/codsen/tree/master/packages/json-comb-core/commits/4f00871))
+- Add one more tag before which there will be a line break (4f00871)
 
 ## 6.2.0 (2018-06-11)
 

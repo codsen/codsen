@@ -122,13 +122,13 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ### Features
 
-- refactor, remove all dependencies (there was only one) ([6e49b8b](https://gitlab.com/codsen/codsen/commit/6e49b8b7c5a031f650f779d68480d91891aea66d))
+- refactor, remove all dependencies (there was only one) (6e49b8b)
 
 ## 1.10.45 (2019-10-02)
 
 ### Performance Improvements
 
-- remove check-types-mini to improve speed by around 500x ([5e219a8](https://gitlab.com/codsen/codsen/commit/5e219a8))
+- remove check-types-mini to improve speed by around 500x (5e219a8)
 
 ## 1.10.0 (2019-01-20)
 
@@ -139,9 +139,9 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ### Features
 
-- improvements to `opts.addSingleSpaceToPreventAccidentalConcatenation` ([8bb929a](https://gitlab.com/codsen/codsen/tree/master/packages/string-range-expander/commits/8bb929a))
-- `opts.addSingleSpaceToPreventAccidentalConcatenation` ([19b1390](https://gitlab.com/codsen/codsen/tree/master/packages/string-range-expander/commits/19b1390))
-- `opts.addSingleSpaceToPreventAccidentalConcatenation` improvements ([47df5be](https://gitlab.com/codsen/codsen/tree/master/packages/string-range-expander/commits/47df5be))
+- improvements to `opts.addSingleSpaceToPreventAccidentalConcatenation` (8bb929a)
+- `opts.addSingleSpaceToPreventAccidentalConcatenation` (19b1390)
+- `opts.addSingleSpaceToPreventAccidentalConcatenation` improvements (47df5be)
 
 ## 1.5.0 (2018-10-26)
 

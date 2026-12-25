@@ -118,12 +118,12 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ### Fixed
 
-- add requirement for loose array contents object matching - there must be more than 1 obj ([e90ee45](https://gitlab.com/codsen/codsen/commit/e90ee453df8c3924dbaa6401a70824ba9ab03600))
-- fix score calculation ([3601ce2](https://gitlab.com/codsen/codsen/commit/3601ce282fb3f186531198ffb61ad41c1bb3e31b))
+- add requirement for loose array contents object matching - there must be more than 1 obj (e90ee45)
+- fix score calculation (3601ce2)
 
 ### Features
 
-- `opts.arrayStrictComparison` (set to false by default) ([ef8fcdd](https://gitlab.com/codsen/codsen/commit/ef8fcdd63ec2e31a8ed673e56e64f88171ffe275))
+- `opts.arrayStrictComparison` (set to false by default) (ef8fcdd)
 
 ## 1.0.0 (2019-11-11)
 

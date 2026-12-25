@@ -133,19 +133,19 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ### Features
 
-- fixture mangling prevention using SHA hashes, 100% cov and some rebase ([0973579](https://gitlab.com/codsen/codsen/commit/0973579ca57df0d2f641ff4a4fea2f6951b4f6fe))
+- fixture mangling prevention using SHA hashes, 100% cov and some rebase (0973579)
 
 ## 3.0.37 (2019-10-05)
 
 ### Performance Improvements
 
-- removal dependency ordinal ([e8cd758](https://gitlab.com/codsen/codsen/commit/e8cd758))
+- removal dependency ordinal (e8cd758)
 
 ## 2.7.0 (2019-02-26)
 
 ### Features
 
-- Switch to currency.js ([0c2521b](https://gitlab.com/codsen/codsen/commit/0c2521b))
+- Switch to currency.js (0c2521b)
 
 ## 2.6.0 (2019-01-20)
 
@@ -154,7 +154,7 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ## 2.4.0 (2018-12-26)
 
-- Rebase to point to es modules builds ([8d4635e](https://gitlab.com/codsen/codsen/tree/master/packages/csv-sort/commits/8d4635e))
+- Rebase to point to es modules builds (8d4635e)
 
 ## 2.3.0 (2018-10-17)
 

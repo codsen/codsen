@@ -114,13 +114,13 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ### Fixed
 
-- update to the latest meow v4 api - fixes aliases ([5a0a098](https://gitlab.com/codsen/codsen/commit/5a0a098a3dd372f6147750d161f4fea7f1f81ef4))
+- update to the latest meow v4 api - fixes aliases (5a0a098)
 
 ## 1.6.0 (2019-10-05)
 
 ### Features
 
-- -t flag ([a9432cf](https://gitlab.com/codsen/codsen/commit/a9432cf))
+- -t flag (a9432cf)
 
 ## 1.5.0 (2019-01-20)
 
@@ -129,8 +129,8 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ## 1.3.0 (2018-12-26)
 
-- Implement **atomic file write** ([b9a3c2b](https://gitlab.com/codsen/codsen/tree/master/packages/js-row-num-cli/commits/b9a3c2b))
-- Improved messages when zero files found + promisified write function ([83d2bee](https://gitlab.com/codsen/codsen/tree/master/packages/js-row-num-cli/commits/83d2bee))
+- Implement **atomic file write** (b9a3c2b)
+- Improved messages when zero files found + promisified write function (83d2bee)
 
 ## 1.2.0 (2018-09-20)
 

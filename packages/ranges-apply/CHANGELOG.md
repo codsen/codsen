@@ -158,23 +158,23 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ### Fixed
 
-- make all tests pass ([d86cf1b](https://gitlab.com/codsen/codsen/commit/d86cf1bca9b0ac38e5bf141ed4ffd44c935ef51c))
+- make all tests pass (d86cf1b)
 
 ### Features
 
-- discard any nulls among ranges ([2a09e88](https://gitlab.com/codsen/codsen/commit/2a09e88fb3a7b50be255b4cfb265bf0b8542e4ee))
+- discard any nulls among ranges (2a09e88)
 
 ## 3.1.5 (2020-04-26)
 
 ### Fixed
 
-- harden the eslint rules set and make all tests pass ([3b593b4](https://gitlab.com/codsen/codsen/commit/3b593b495f645005780a26ab8d719aa7d1846dd0))
+- harden the eslint rules set and make all tests pass (3b593b4)
 
 ## 3.1.0 (2020-01-26)
 
 ### Features
 
-- remove a dependency, speed up the program by 130% ([b787194](https://gitlab.com/codsen/codsen/commit/b787194c39e2e688fc50d63795412ba5339692fd))
+- remove a dependency, speed up the program by 130% (b787194)
 
 ## 2.12.0 (2019-01-20)
 
@@ -183,9 +183,9 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ## 2.9.0 (2018-12-26)
 
-- Add 3rd input arg - progressFn ([f6735e2](https://gitlab.com/codsen/codsen/tree/master/packages/ranges-apply/commits/f6735e2))
-- Accept `null` as second input argument, instead of ranges ([0c59484](https://gitlab.com/codsen/codsen/tree/master/packages/ranges-apply/commits/0c59484))
-- [`ranges-merge`](https://www.npmjs.com/package/ranges-merge) (sort + merge) is applied by default now to prevent errors on unsorted ranges ([35e3c4b](https://gitlab.com/codsen/codsen/tree/master/packages/ranges-apply/commits/35e3c4b))
+- Add 3rd input arg - progressFn (f6735e2)
+- Accept `null` as second input argument, instead of ranges (0c59484)
+- [`ranges-merge`](https://www.npmjs.com/package/ranges-merge) (sort + merge) is applied by default now to prevent errors on unsorted ranges (35e3c4b)
 
 ## 2.8.0 (2018-11-29)
 

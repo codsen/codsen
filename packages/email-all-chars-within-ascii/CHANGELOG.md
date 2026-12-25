@@ -148,7 +148,7 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ### Performance Improvements
 
-- remove check-types-mini ([a76b12d](https://gitlab.com/codsen/codsen/commit/a76b12d))
+- remove check-types-mini (a76b12d)
 
 ## 2.9.0 (2019-01-20)
 
@@ -157,7 +157,7 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ## 2.5.0 (2018-12-26)
 
-- Added `opts.messageOnly` ([d20b191](https://gitlab.com/codsen/codsen/tree/master/packages/email-all-chars-within-ascii/commits/d20b191))
+- Added `opts.messageOnly` (d20b191)
 
 ## 2.4.0 (2018-10-17)
 
@@ -203,7 +203,7 @@ GitHub sold us out. In the meantime, we:
 
 ## 1.1.0 (2017-08-27)
 
-- `opts.messageOnly` throws only a message. Used in CLI ([npm](https://www.npmjs.com/package/email-all-chars-within-ascii-cli), [GitLab](https://gitlab.com/codsen/codsen/tree/master/packages/email-all-chars-within-ascii-cli)) version of this lib.
+- `opts.messageOnly` throws only a message. Used in CLI ([npm](https://www.npmjs.com/package/email-all-chars-within-ascii-cli), [GitHub](https://github.com/codsen/codsen/tree/main/packages/email-all-chars-within-ascii-cli)) version of this lib.
 
 ## 1.0.0 (2017-08-24)
 

@@ -172,7 +172,7 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ### Features
 
-- make program run faster by removing options validation ([9d8cef6](https://gitlab.com/codsen/codsen/commit/9d8cef6))
+- make program run faster by removing options validation (9d8cef6)
 
 ## 1.8.0 (2019-01-20)
 
@@ -202,11 +202,11 @@ GitHub sold us out. In the meantime, we:
 ## 1.2.0 (2018-03-11)
 
 - Updated all dependencies
-- Switched from deprecated `posthtml-ast-is-empty` to `ast-is-empty` ([npm](https://www.npmjs.com/package/ast-is-empty), [GitLab](https://gitlab.com/codsen/codsen/tree/master/packages/ast-is-empty))
+- Switched from deprecated `posthtml-ast-is-empty` to `ast-is-empty` ([npm](https://www.npmjs.com/package/ast-is-empty), [GitHub](https://github.com/codsen/codsen/tree/main/packages/ast-is-empty))
 
 ## 1.1.0 (2017-10-30)
 
-- Now accepts globs everywhere, see [matcher](https://github.com/sindresorhus/matcher)'s API which is driving the globbing. This comes from `ast-monkey` ([npm](https://www.npmjs.com/package/ast-monkey), [GitLab](https://gitlab.com/codsen/codsen/tree/master/packages/ast-monkey)) tapping `matcher`.
+- Now accepts globs everywhere, see [matcher](https://github.com/sindresorhus/matcher)'s API which is driving the globbing. This comes from `ast-monkey` ([npm](https://www.npmjs.com/package/ast-monkey), [GitHub](https://github.com/codsen/codsen/tree/main/packages/ast-monkey)) tapping `matcher`.
 
 ## 1.0.0 (2017-10-23)
 

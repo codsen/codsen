@@ -195,20 +195,20 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ### Features
 
-- `opts.allowUnresolved` can be supplied as string ([ada2a42](https://gitlab.com/codsen/codsen/commit/ada2a42031a8cd2aa0fdf11c6e1a62812e0e5b74)) - thanks to **Thomas Ivall**
+- `opts.allowUnresolved` can be supplied as string (ada2a42) - thanks to **Thomas Ivall**
 
 ## 8.1.0 (2020-04-18)
 
 ### Features
 
 - `opts.allowUnresolved` - boolean flag allows to resolve to optionally empty string instead of `throw`ing - thanks to **Thomas Ivall**
-- some rebasing, two dependencies removed ([05e9346](https://gitlab.com/codsen/codsen/commit/05e93460cee8a02ab80bbd94f0bfa174ca785142))
+- some rebasing, two dependencies removed (05e9346)
 
 ## 8.0.37 (2019-10-02)
 
 ### Performance Improvements
 
-- remove check-types-mini which gaves 6x times speed gain ([21a1cb0](https://gitlab.com/codsen/codsen/commit/21a1cb0))
+- remove check-types-mini which gaves 6x times speed gain (21a1cb0)
 
 ## 7.7.0 (2019-01-20)
 

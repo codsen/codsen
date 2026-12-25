@@ -164,19 +164,19 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ### Features
 
-- add examples ([803507b](https://gitlab.com/codsen/codsen/commit/803507b6e1057cab0d19aad26d0757487801d89f))
+- add examples (803507b)
 
 ## 5.7.42 (2019-10-05)
 
 ### Performance Improvements
 
-- remove dependency cardinal ([ed20231](https://gitlab.com/codsen/codsen/commit/ed20231))
+- remove dependency cardinal (ed20231)
 
 ## 5.7.0 (2019-01-31)
 
 ### Features
 
-- Correctly behave if object has a key which has a value equal to literal undefined ([5c28021](https://gitlab.com/codsen/codsen/commit/5c28021))
+- Correctly behave if object has a key which has a value equal to literal undefined (5c28021)
 
 ## 5.6.0 (2019-01-20)
 
@@ -187,14 +187,14 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ### Fixed
 
-- 🐛 Pull pullAllWithGlob inline because it was causing circular dependency clashes ([2948a28](https://gitlab.com/codsen/codsen/tree/master/packages/check-types-mini/commits/2948a28))
+- 🐛 Pull pullAllWithGlob inline because it was causing circular dependency clashes (2948a28)
 
 ### Features
 
-- Matcher under `opts.ignorePaths` and `opts.ignoreKeys` ([4648ad5](https://gitlab.com/codsen/codsen/tree/master/packages/check-types-mini/commits/4648ad5))
-- `opts.ignorePaths` and nested opts support ([c1128d6](https://gitlab.com/codsen/codsen/tree/master/packages/check-types-mini/commits/c1128d6))
-- `opts.schema` can now be given in nested formatting too ([d102784](https://gitlab.com/codsen/codsen/tree/master/packages/check-types-mini/commits/d102784))
-- schema ignores with types 'any' and 'whatever' now apply to all children nodes of that path ([568eb33](https://gitlab.com/codsen/codsen/tree/master/packages/check-types-mini/commits/568eb33))
+- Matcher under `opts.ignorePaths` and `opts.ignoreKeys` (4648ad5)
+- `opts.ignorePaths` and nested opts support (c1128d6)
+- `opts.schema` can now be given in nested formatting too (d102784)
+- schema ignores with types 'any' and 'whatever' now apply to all children nodes of that path (568eb33)
 
 ## 5.1.0 (2018-10-15)
 
@@ -352,7 +352,7 @@ checkTypes(opts, defaults <...>)
 - Now `opts.schema` understands `opts.acceptArrays` setting: if the latter is `true`, that array will be traversed and each key will be matched against the types supplied in `opts.schema`. No more errors telling that array does not match the required type when `opts.acceptArrays` is on and all types inside that array match the types required by `opts.schema`.
 - More unit tests. Coverage is still solid 100%.
 
-Funny, I discovered this issue when I tried to set up `check-types-mini` on `easy-replace` ([npm](https://www.npmjs.com/package/easy-replace), [GitLab](https://gitlab.com/codsen/codsen/tree/master/packages/easy-replace)). Like they say, eat what you cook - the easiest way to discover issues is to use your own software. Especially, in production.
+Funny, I discovered this issue when I tried to set up `check-types-mini` on `easy-replace` ([npm](https://www.npmjs.com/package/easy-replace), [codsen.com](https://codsen.com/os/easy-replace)). Like they say, eat what you cook - the easiest way to discover issues is to use your own software. Especially, in production.
 
 ## 2.1.0 (2017-06-18)
 

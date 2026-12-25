@@ -158,13 +158,13 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ### Features
 
-- rebase, split tests into separate files and add examples ([18e0373](https://gitlab.com/codsen/codsen/commit/18e0373c01f4e2cd4af2ceaf1b4719954b054291))
+- rebase, split tests into separate files and add examples (18e0373)
 
 ## 3.0.37 (2019-10-05)
 
 ### Performance Improvements
 
-- remove check-types-mini ([4eae010](https://gitlab.com/codsen/codsen/commit/4eae010))
+- remove check-types-mini (4eae010)
 
 ## 2.6.0 (2019-01-20)
 
@@ -204,7 +204,7 @@ GitHub sold us out. In the meantime, we:
 
 ## 1.3.0 (2017-08-16)
 
-- `opts.removeThousandSeparatorsFromNumbers`. On by default. That's `string-remove-thousand-separators` ([npm](https://www.npmjs.com/package/string-remove-thousand-separators), [GitLab](https://gitlab.com/codsen/codsen/tree/master/packages/string-remove-thousand-separators)) internally doing it.
+- `opts.removeThousandSeparatorsFromNumbers`. On by default. That's `string-remove-thousand-separators` ([npm](https://www.npmjs.com/package/string-remove-thousand-separators), [GitHub](https://github.com/codsen/codsen/tree/main/packages/string-remove-thousand-separators)) internally doing it.
 - `opts.padSingleDecimalPlaceNumbers`. On by default. `10.2` → `10.20`.
 - `opts.forceUKStyle`. Off by default. `10,15` → `10.15`.
 

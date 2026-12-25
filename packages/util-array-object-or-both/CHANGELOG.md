@@ -131,13 +131,13 @@ See [Conventional Commits](https://conventionalcommits.org) for commit guideline
 
 ### Fixed
 
-- harden the eslint rules set and make all unit tests pass ([8821ee5](https://gitlab.com/codsen/codsen/commit/8821ee5ecbe697217133c7dce03f5dc119770591))
+- harden the eslint rules set and make all unit tests pass (8821ee5)
 
 ## 2.7.44 (2019-10-02)
 
 ### Performance Improvements
 
-- remove check-types-mini for around 500x speed improvement ([4f69441](https://gitlab.com/codsen/codsen/commit/4f69441))
+- remove check-types-mini for around 500x speed improvement (4f69441)
 
 ## 2.7.0 (2019-01-20)
 

@@ -120,7 +120,7 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ### Features
 
-- remove the last dependency ([d2e66d1](https://gitlab.com/codsen/codsen/commit/d2e66d1c7c82bbf18cf2d4e4c01d4299f75092ce))
+- remove the last dependency (d2e66d1)
 
 ## 2.9.0 (2019-01-20)
 

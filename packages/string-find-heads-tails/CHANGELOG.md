@@ -138,13 +138,13 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ### Features
 
-- rewrite a little bit, make program run three times faster ([87a8689](https://gitlab.com/codsen/codsen/commit/87a868904995ff78eacce870433b9f266f61e501))
+- rewrite a little bit, make program run three times faster (87a8689)
 
 ## 3.15.0 (2019-10-02)
 
 ### Features
 
-- remove option checking and ordinals dep; now ~176 times faster ([a827baa](https://gitlab.com/codsen/codsen/commit/a827baa))
+- remove option checking and ordinals dep; now ~176 times faster (a827baa)
 
 ## 3.15.0 (2019-09-26)
 

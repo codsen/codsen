@@ -158,13 +158,13 @@ See [Conventional Commits](https://conventionalcommits.org) for commit guideline
 
 ### Features
 
-- simplify with unary plus operator ([39a9f57](https://git.sr.ht/~royston/codsen/commit/39a9f57fd3f8387bec2db70b7e514581184f7803))
+- simplify with unary plus operator (39a9f57)
 
 ## 6.1.0 (2020-11-29)
 
 ### Features
 
-- simplify with unary plus operator ([39a9f57](https://git.sr.ht/~royston/codsen/commit/39a9f57fd3f8387bec2db70b7e514581184f7803))
+- simplify with unary plus operator (39a9f57)
 
 ## 6.0.0 (2020-11-28)
 
@@ -174,8 +174,8 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ### Features
 
-- discard any null ranges when merging ([ae51bce](https://gitlab.com/codsen/codsen/commit/ae51bce0bcbdb4012548887a31633eaafda5dfdc))
-- return null instead of empty array ([27fa708](https://gitlab.com/codsen/codsen/commit/27fa70879ef0fb65594ffa55de17a26d64353186))
+- discard any null ranges when merging (ae51bce)
+- return null instead of empty array (27fa708)
 
 ### BREAKING CHANGES
 
@@ -185,19 +185,19 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ### Features
 
-- remove a dependency, rebase a little ([625ba18](https://gitlab.com/codsen/codsen/commit/625ba1871fe12efe1f36fbbb4f67b7025d5905a9))
+- remove a dependency, rebase a little (625ba18)
 
 ## 4.2.0 (2019-06-01)
 
 ### Features
 
-- Tweak API to correctly interpret `opts.processFn` given as an empty plain object ([bcedd6e](https://gitlab.com/codsen/codsen/commit/bcedd6e))
+- Tweak API to correctly interpret `opts.processFn` given as an empty plain object (bcedd6e)
 
 ## 4.1.0 (2019-03-17)
 
 ### Features
 
-- `opts.joinRangesThatTouchEdges` ([40cf7e6](https://gitlab.com/codsen/codsen/commit/40cf7e6))
+- `opts.joinRangesThatTouchEdges` (40cf7e6)
 
 ## 3.12.0 (2019-01-20)
 
@@ -206,8 +206,8 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ## 3.8.0 (2018-12-26)
 
-- Improvements against input argument mutation ([924c7ae](https://gitlab.com/codsen/codsen/tree/master/packages/ranges-merge/commits/924c7ae))
-- Removes ranges with no third arg with identical start and end points ([707553b](https://gitlab.com/codsen/codsen/tree/master/packages/ranges-merge/commits/707553b))
+- Improvements against input argument mutation (924c7ae)
+- Removes ranges with no third arg with identical start and end points (707553b)
 
 ## 3.7.0 (2018-11-29)
 

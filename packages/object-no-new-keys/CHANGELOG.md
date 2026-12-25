@@ -156,11 +156,11 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ### Features
 
-- rebase a little bit, remove a dependency, improve the input arg validation ([7718957](https://gitlab.com/codsen/codsen/commit/77189572e18e032c74c95a909144636c9a9f96af))
+- rebase a little bit, remove a dependency, improve the input arg validation (7718957)
 
 ## 2.8.0 (2019-10-02)
 
-- Remove option type checking to make program run around 54 times faster ([5acc5f6](https://gitlab.com/codsen/codsen/commit/5acc5f6))
+- Remove option type checking to make program run around 54 times faster (5acc5f6)
 
 ## 2.7.0 (2019-01-20)
 

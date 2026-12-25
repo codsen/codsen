@@ -150,14 +150,14 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ### Performance Improvements
 
-- remove unused `check-types-mini` from deps list ([53f78a6](https://gitlab.com/codsen/codsen/commit/53f78a6))
+- remove unused `check-types-mini` from deps list (53f78a6)
 
 ## 4.8.0 (2019-10-02)
 
 ### Features
 
 - remove `check-types-mini` to make things run faster. 76 times to be precise.
-- replace `type-detect` with `lodash.isplainobject` ([31936bf](https://gitlab.com/codsen/codsen/commit/31936bf))
+- replace `type-detect` with `lodash.isplainobject` (31936bf)
 
 ## 4.7.0 (2019-01-20)
 

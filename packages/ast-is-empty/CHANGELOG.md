@@ -99,7 +99,7 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ### Features
 
-- remove the last and only dependency ([e06e6ae](https://gitlab.com/codsen/codsen/commit/e06e6ae009de22a1a37830c8d14dfdf5686a0834))
+- remove the last and only dependency (e06e6ae)
 
 ## 1.9.0 (2019-01-20)
 

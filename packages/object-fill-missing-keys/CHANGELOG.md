@@ -156,11 +156,11 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ### Features
 
-- remove options validation, to make operation 540% faster ([dab767a](https://gitlab.com/codsen/codsen/commit/dab767a))
+- remove options validation, to make operation 540% faster (dab767a)
 
 ### Performance Improvements
 
-- tap native `Array.isArray` to gain around 140 times more speed ([35af347](https://gitlab.com/codsen/codsen/commit/35af347))
+- tap native `Array.isArray` to gain around 140 times more speed (35af347)
 
 ## 7.9.0 (2019-01-20)
 
@@ -169,7 +169,7 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ## 7.5.0 (2018-12-26)
 
-- Added `opts.doNotFillThesePathsIfTheyContainPlaceholders` ([8c6080e](https://gitlab.com/codsen/codsen/tree/master/packages/object-fill-missing-keys/commits/8c6080e))
+- Added `opts.doNotFillThesePathsIfTheyContainPlaceholders` (8c6080e)
 
 ## 7.4.0 (2018-10-24)
 
@@ -240,7 +240,7 @@ Since it's on by default, and it behaves differently to if it were off, it's a b
 ### Features
 
 - Dropped JS Standard and moved to raw ESLint on `airbnb-base` preset with semicolons off. JS Standard does not have many important rules on, beware.
-- Options - third input argument, with all validation (driven by `check-types-mini` [on npm](https://www.npmjs.com/package/check-types-mini), [on GitLab](https://gitlab.com/codsen/codsen/tree/master/packages/check-types-mini))
+- Options - third input argument, with all validation (driven by `check-types-mini` [on npm](https://www.npmjs.com/package/check-types-mini), [on GitHub](https://github.com/codsen/codsen/tree/main/packages/check-types-mini))
 
 ## 2.2.0 (2017-05-20)
 

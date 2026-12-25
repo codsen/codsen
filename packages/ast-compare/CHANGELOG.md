@@ -129,19 +129,19 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ### Features
 
-- make the run 11 times faster ([a9ea3f0](https://gitlab.com/codsen/codsen/commit/a9ea3f0da6aa752dac9987aef81cbd047d965ced))
+- make the run 11 times faster (a9ea3f0)
 
 ## 1.12.19 (2019-10-07)
 
 ### Performance Improvements
 
-- remove `check-types-mini` ([0503752](https://gitlab.com/codsen/codsen/commit/0503752))
+- remove `check-types-mini` (0503752)
 
 ## 1.12.0 (2019-06-29)
 
 ### Features
 
-- add perf measurement, recording and historical comparison ([8266d21](https://gitlab.com/codsen/codsen/commit/8266d21))
+- add perf measurement, recording and historical comparison (8266d21)
 
 ## 1.11.0 (2019-01-20)
 
@@ -150,7 +150,7 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ## 1.7.0 (2018-12-26)
 
-- `opts.useWildcards` ([d541cab](https://gitlab.com/codsen/codsen/tree/master/packages/ast-compare/commits/d541cab))
+- `opts.useWildcards` ([d541cab](https://github.com/codsen/codsen/commit/d541cab))
 
 ## 1.6.0 (2018-10-12)
 

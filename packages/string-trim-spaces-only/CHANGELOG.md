@@ -150,7 +150,7 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ### Features
 
-- add granular options to trim (or not) each whitespace type ([c12e5b3](https://gitlab.com/codsen/codsen/commit/c12e5b3))
+- add granular options to trim (or not) each whitespace type (c12e5b3)
 
 ## 2.7.0 (2019-01-20)
 

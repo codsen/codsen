@@ -129,13 +129,13 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ### Features
 
-- discard any nulls among arrays ([d984ac0](https://gitlab.com/codsen/codsen/commit/d984ac0b05e9f16ed8d29c12d0b8650e0ddd473c))
+- discard any nulls among arrays (d984ac0)
 
 ## 2.0.35 (2019-10-02)
 
 ### Performance Improvements
 
-- remove ordinal number package ([8129ceb](https://gitlab.com/codsen/codsen/commit/8129ceb))
+- remove ordinal number package (8129ceb)
 
 ## 1.3.0 (2019-01-20)
 

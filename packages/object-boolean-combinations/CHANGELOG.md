@@ -145,7 +145,7 @@ See [Conventional Commits](https://conventionalcommits.org) for commit guideline
 
 ### BREAKING CHANGES
 
-- now all combinations' values are booleans, no more digits `0` or `1` ([dbb2f05](https://git.sr.ht/~royston/codsen/commit/dbb2f05129e0e8b7b95593c6cc19b8ebd859ecad)). Type safety, you know.
+- now all combinations' values are booleans, no more digits `0` or `1` (dbb2f05). Type safety, you know.
 
 ## 2.12.0 (2020-11-28)
 
@@ -158,7 +158,7 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ## 2.5.0 (2018-12-26)
 
-- Allow any types in override object key values ([af4f99d](https://gitlab.com/codsen/codsen/tree/master/packages/object-boolean-combinations/commits/af4f99d))
+- Allow any types in override object key values (af4f99d)
 
 ## 2.4.0 (2018-10-24)
 

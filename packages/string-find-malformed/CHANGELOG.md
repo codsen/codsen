@@ -113,18 +113,18 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ### Fixed
 
-- harden the eslint rules set and make all unit tests pass again and rebase a little ([52328ea](https://gitlab.com/codsen/codsen/commit/52328ea1f1a691513676d5bac259705ed61444d4))
+- harden the eslint rules set and make all unit tests pass again and rebase a little (52328ea)
 
 ## 1.1.0 (2020-03-16)
 
 ### Fixed
 
-- correction to the algorithm ([f1f4a00](https://gitlab.com/codsen/codsen/commit/f1f4a00c2a7dc43fbb13c1eff209beb12dfb0bd9))
+- correction to the algorithm (f1f4a00)
 
 ### Features
 
-- init ([8199031](https://gitlab.com/codsen/codsen/commit/81990319e699bfc0e3ecf8a7ee38ca8ce46c46a9))
-- tweak the matching algorithm to jump to next character if not matched ([f4b0e40](https://gitlab.com/codsen/codsen/commit/f4b0e40729390b950adf7ebc45e01f0d75a34a4a))
+- init (8199031)
+- tweak the matching algorithm to jump to next character if not matched (f4b0e40)
 
 ## 1.0.0 (2020-03-01)
 

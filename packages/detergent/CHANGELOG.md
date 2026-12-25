@@ -199,7 +199,7 @@ See [Conventional Commits](https://conventionalcommits.org) for commit guideline
 
 ### Features
 
-- separate mixer test util into standalone lib and tap it, some more tweaks ([3021a6f](https://git.sr.ht/~royston/codsen/commit/3021a6f24dbc5b0d0ae910700324fdd06515b763))
+- separate mixer test util into standalone lib and tap it, some more tweaks (3021a6f)
 
 ## 6.0.0 (2020-11-28)
 
@@ -211,51 +211,51 @@ See [Conventional Commits](https://conventionalcommits.org) for commit guideline
 
 ### Features
 
-- update to the latest string-strip-html v.5 ([230e35b](https://gitlab.com/codsen/codsen/commit/230e35b557f112eeb07c4ee9825da909163fcbbc))
+- update to the latest string-strip-html v.5 (230e35b)
 
 ## 5.10.0 (2020-05-06)
 
 ### Features
 
-- update to the latest deps ([bfd94e8](https://gitlab.com/codsen/codsen/commit/bfd94e88adbd9c3258c4a8f730f84f5a3ebd4882))
+- update to the latest deps (bfd94e8)
 
 ## 5.9.0 (2020-04-26)
 
 ### Features
 
-- harden the eslint rules set and rebase a little ([5f5e0a8](https://gitlab.com/codsen/codsen/commit/5f5e0a877cadc370baa8d415fac3174476bb1248))
+- harden the eslint rules set and rebase a little (5f5e0a8)
 
 ## 5.8.1 (2019-11-27)
 
 ### Fixed
 
-- apostrophes algorithm improvements ([3415b17](https://gitlab.com/codsen/codsen/commit/3415b1704b9b9e1b33d8ec234ba6ea20cd57d1ba))
-- characters are index zero were not included in the clause ([6ad8f5f](https://gitlab.com/codsen/codsen/commit/6ad8f5f7e4d84dd8205392c1882e9b007501d81f))
-- remove cb from reported applicable opts ([f79c469](https://gitlab.com/codsen/codsen/commit/f79c4694580fbd0020a4013bfe403b459745688f))
+- apostrophes algorithm improvements (3415b17)
+- characters are index zero were not included in the clause (6ad8f5f)
+- remove cb from reported applicable opts (f79c469)
 
 ## 5.8.0 (2019-11-21)
 
 ### Features
 
-- opts.cb ([17f232d](https://gitlab.com/codsen/codsen/commit/17f232df0ed6b05803a4da1da3cfd5278a5e6cab))
+- opts.cb (17f232d)
 
 ## 5.7.1 (2019-11-11)
 
 ### Fixed
 
-- fix the html tag skipping during widow removal ([2fd262b](https://gitlab.com/codsen/codsen/commit/2fd262bc8fecdaa376406f42fc750571af8379c8))
+- fix the html tag skipping during widow removal (2fd262b)
 
 ## 5.7.0 (2019-11-05)
 
 ### Features
 
-- make known html tag ranges to be ignored during the widow removal ([f7992a7](https://gitlab.com/codsen/codsen/commit/f7992a7a86b0420dfbeaae8008df16b3245d3b1a))
+- make known html tag ranges to be ignored during the widow removal (f7992a7)
 
 ## 5.6.0 (2019-11-04)
 
 ### Features
 
-- add few previously missing invisible space-like characters ([33ee0ed](https://gitlab.com/codsen/codsen/commit/33ee0ed1dc151cd03e4d52ff1f99037eed3ad82b))
+- add few previously missing invisible space-like characters (33ee0ed)
 
 - Besides U+200A HAIR SPACE, now we detect and turn into normal space all other fancy space characters:
   - U+1680 OGHAM SPACE MARK
@@ -279,17 +279,17 @@ Reference: <https://www.fileformat.info/info/unicode/category/Zs/list.htm>
 
 ### Features
 
-- remove few dependencies to reduce the build size, add more unit tests ([5e836c8](https://gitlab.com/codsen/codsen/commit/5e836c85bb7037a96a4f7ebe73c66dae3a462666))
+- remove few dependencies to reduce the build size, add more unit tests (5e836c8)
 
 ## 5.4.0 (2019-10-26)
 
 ### Fixed
 
-- making all tests pass ([e1f332b](https://gitlab.com/codsen/codsen/commit/e1f332bd61714cac672f1ec3cadb32fbadde06bd))
+- making all tests pass (e1f332b)
 
 ### Features
 
-- algorithm improvements around empty whitespace blocks ([0dcb178](https://gitlab.com/codsen/codsen/commit/0dcb178760e561aa66606bdb304f07d8eab06c73))
+- algorithm improvements around empty whitespace blocks (0dcb178)
 
 ## 5.3.0 (2019-10-25)
 
@@ -301,17 +301,17 @@ Reference: <https://www.fileformat.info/info/unicode/category/Zs/list.htm>
 
 ### Features
 
-- opts.eol ([3ee6701](https://gitlab.com/codsen/codsen/commit/3ee670145b0f18b01e798932d33e0e750507fdc9))
+- opts.eol (3ee6701)
 
 ## 5.1.0 (2019-10-02)
 
 ### Features
 
-- report applicableOpts ([a03644a](https://gitlab.com/codsen/codsen/commit/a03644a))
+- report applicableOpts (a03644a)
 
 ## 5.0.0 (2019-09-17)
 
-Let's migrate Detergent onto a monorepo, split some of its functionality into standalone packages (`html-entities-not-email-friendly` ([npm](https://www.npmjs.com/package/html-entities-not-email-friendly), [gitlab monorepo](https://gitlab.com/codsen/codsen/tree/master/packages/html-entities-not-email-friendly/)), `string-apostrophes` ([npm](https://www.npmjs.com/package/string-apostrophes), [gitlab monorepo](https://gitlab.com/codsen/codsen/tree/master/packages/string-apostrophes/)) and `string-remove-widows` ([npm](https://www.npmjs.com/package/string-remove-widows), [gitlab monorepo](https://gitlab.com/codsen/codsen/tree/master/packages/string-remove-widows/)), for starters).
+Let's migrate Detergent onto a monorepo, split some of its functionality into standalone packages (`html-entities-not-email-friendly` ([npm](https://www.npmjs.com/package/html-entities-not-email-friendly), [GitHub monorepo](https://github.com/codsen/codsen/tree/main/packages/html-entities-not-email-friendly)), `string-apostrophes` ([npm](https://www.npmjs.com/package/string-apostrophes), [GitHub monorepo](https://github.com/codsen/codsen/tree/main/packages/string-apostrophes)) and `string-remove-widows` ([npm](https://www.npmjs.com/package/string-remove-widows), [GitHub monorepo](https://github.com/codsen/codsen/tree/main/packages/string-remove-widows)), for starters).
 
 ### BREAKING CHANGES
 
@@ -347,14 +347,14 @@ Here are other notable features:
 
 ### Separating functionality into standalone packages
 
-- **Widow word** removal is now a separate package, `string-remove-widows` ([npm](https://www.npmjs.com/package/string-remove-widows), [gitlab monorepo](https://gitlab.com/codsen/codsen/tree/master/packages/string-remove-widows/))
-- Typographically correct **apostrophes** and quotes conversion is now a separate package, `string-apostrophes` ([npm](https://www.npmjs.com/package/string-apostrophes), [gitlab monorepo](https://gitlab.com/codsen/codsen/tree/master/packages/string-apostrophes/))
-- **Broken named HTML entity** fixing library is now a separate package, `string-fix-broken-named-entities` ([npm](https://www.npmjs.com/package/string-fix-broken-named-entities), [gitlab monorepo](https://gitlab.com/codsen/codsen/tree/master/packages/string-fix-broken-named-entities/))
-- The list of named HTML entities which are not email-friendly is now a separate package, `html-entities-not-email-friendly` ([npm](https://www.npmjs.com/package/html-entities-not-email-friendly), [gitlab monorepo](https://gitlab.com/codsen/codsen/tree/master/packages/html-entities-not-email-friendly/))
+- **Widow word** removal is now a separate package, `string-remove-widows` ([npm](https://www.npmjs.com/package/string-remove-widows), [GitHub monorepo](https://github.com/codsen/codsen/tree/main/packages/string-remove-widows))
+- Typographically correct **apostrophes** and quotes conversion is now a separate package, `string-apostrophes` ([npm](https://www.npmjs.com/package/string-apostrophes), [GitHub monorepo](https://github.com/codsen/codsen/tree/main/packages/string-apostrophes))
+- **Broken named HTML entity** fixing library is now a separate package, `string-fix-broken-named-entities` ([npm](https://www.npmjs.com/package/string-fix-broken-named-entities), [GitHub monorepo](https://github.com/codsen/codsen/tree/main/packages/string-fix-broken-named-entities))
+- The list of named HTML entities which are not email-friendly is now a separate package, `html-entities-not-email-friendly` ([npm](https://www.npmjs.com/package/html-entities-not-email-friendly), [GitHub monorepo](https://github.com/codsen/codsen/tree/main/packages/html-entities-not-email-friendly))
 
 ### Detergent is now HTML-aware
 
-Now you have full control over HTML-stripping, thanks to `string-strip-html` ([npm](https://www.npmjs.com/package/string-strip-html), [gitlab monorepo](https://gitlab.com/codsen/codsen/tree/master/packages/string-strip-html/)).
+Now you have full control over HTML-stripping, thanks to `string-strip-html` ([npm](https://www.npmjs.com/package/string-strip-html), [GitHub monorepo](https://github.com/codsen/codsen/tree/main/packages/string-strip-html)).
 
 It's controlled by a new options keys `opts.stripHtml` and `opts.stripHtmlButIgnoreTags`.
 

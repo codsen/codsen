@@ -358,29 +358,29 @@ Accidental version bump during migration to SourceHut. Sorry about that.
 
 ### Features
 
-- algorithm improvements ([5c2a45f](https://gitlab.com/codsen/codsen/commit/5c2a45f176cbb3ff200668ab2357571ccec4ba09))
+- algorithm improvements (5c2a45f)
 
 ## 6.2.0 (2020-10-26)
 
 ### Features
 
-- better recognise some JSON patterns ([450d30a](https://gitlab.com/codsen/codsen/commit/450d30a9a662ab9097da9661c515979ae35651a7))
+- better recognise some JSON patterns (450d30a)
 
 ## 6.1.0 (2020-10-13)
 
 ### Fixed
 
-- fix filteredTagLocations closing location on paired tags ([43ce393](https://gitlab.com/codsen/codsen/commit/43ce393391f81dcc8de4e3de70e463356f4d0af5))
+- fix filteredTagLocations closing location on paired tags (43ce393)
 
 ### Features
 
-- wildcard ALL option for `opts.stripTogetherWithTheirContents` ([d2031ab](https://gitlab.com/codsen/codsen/commit/d2031ab11260a24f436cef64ca5d8d43b9ae10e1))
+- wildcard ALL option for `opts.stripTogetherWithTheirContents` (d2031ab)
 
 ## 6.0.0 (2020-09-15)
 
 ### Fixed
 
-- correct `filteredTagLocations` for pair tags which are stripped with content ([6bd6f4c](https://gitlab.com/codsen/codsen/commit/6bd6f4c8639571089bb3baa3b8146045ca891375))
+- correct `filteredTagLocations` for pair tags which are stripped with content (6bd6f4c)
 
 ### BREAKING CHANGES
 
@@ -442,27 +442,27 @@ That's different from _ranges_ output, because _ranges_ are instructions: what t
 
 ### Features
 
-- harden the linting rules and make them all pass ([812d17e](https://gitlab.com/codsen/codsen/commit/812d17e02f2d2e1d45e05e94c64ef28a4b3eb017))
+- harden the linting rules and make them all pass (812d17e)
 
 ## 4.3.0 (2019-09-23)
 
 ### Features
 
-- respect double line breaks ([2c09d59](https://gitlab.com/codsen/codsen/commit/2c09d59)), closes [#15](https://gitlab.com/codsen/codsen/issues/15)
+- respect double line breaks (2c09d59), closes #15
 
 ## 4.2.0 (2019-09-04)
 
 ### Features
 
-- add previously missing `tag.lastClosingBracketAt` on ignored tags ([f35e595](https://gitlab.com/codsen/codsen/commit/f35e595))
-- make the callback (`opts.cb`) ping the ignored tags too ([d9302e7](https://gitlab.com/codsen/codsen/commit/d9302e7))
-- report `tag.slashPresent` as index of the slash, not as a boolean ([96ce6c8](https://gitlab.com/codsen/codsen/commit/96ce6c8))
+- add previously missing `tag.lastClosingBracketAt` on ignored tags (f35e595)
+- make the callback (`opts.cb`) ping the ignored tags too (d9302e7)
+- report `tag.slashPresent` as index of the slash, not as a boolean (96ce6c8)
 
 ## 4.1.0 (2019-08-24)
 
 ### Features
 
-- implement callback interface, `opts.cb` ([79bc8dc](https://gitlab.com/codsen/codsen/commit/79bc8dc))
+- implement callback interface, `opts.cb` (79bc8dc)
 
 ## 3.5.0 (2019-01-20)
 
@@ -473,16 +473,16 @@ That's different from _ranges_ output, because _ranges_ are instructions: what t
 
 ### Fixed
 
-- 🐛 Throwing case when tag is the last in string and has closing bracket missing ([ef44f63](https://gitlab.com/codsen/codsen/tree/master/packages/string-strip-html/commits/ef44f63))
+- 🐛 Throwing case when tag is the last in string and has closing bracket missing (ef44f63)
 
 ### Features
 
-- Algorithm improvements ([8a82b8e](https://gitlab.com/codsen/codsen/tree/master/packages/string-strip-html/commits/8a82b8e))
-- Delete trailing whitespace after dirty code chunk: tag + missing opening bracket tag ([71f720c](https://gitlab.com/codsen/codsen/tree/master/packages/string-strip-html/commits/71f720c))
-- Improvements to exclamation mark punctuation ([e31fd3b](https://gitlab.com/codsen/codsen/tree/master/packages/string-strip-html/commits/e31fd3b))
-- `opts.dumpLinkHrefsNearby` and algorithm improvements ([777407e](https://gitlab.com/codsen/codsen/tree/master/packages/string-strip-html/commits/777407e))
-- Add `opts.onlyStripTags` ([7bb49c8](https://gitlab.com/codsen/codsen/tree/master/packages/string-strip-html/commits/7bb49c8))
-- Add `opts.trimOnlySpaces` ([b8c6f29](https://gitlab.com/codsen/codsen/tree/master/packages/string-strip-html/commits/b8c6f29))
+- Algorithm improvements (8a82b8e)
+- Delete trailing whitespace after dirty code chunk: tag + missing opening bracket tag (71f720c)
+- Improvements to exclamation mark punctuation (e31fd3b)
+- `opts.dumpLinkHrefsNearby` and algorithm improvements (777407e)
+- Add `opts.onlyStripTags` (7bb49c8)
+- Add `opts.trimOnlySpaces` (b8c6f29)
 
 ## 3.2.0 (2018-07-22)
 
