@@ -1,52 +1,52 @@
 export const interdeps = [
   {
     "name": "all-named-html-entities",
-    "tarballSizeBytes": 83163,
-    "unpackedSizeBytes": 372547,
+    "tarballSizeBytes": 83072,
+    "unpackedSizeBytes": 371851,
     "imports": []
   },
   {
     "name": "array-includes-with-glob",
-    "tarballSizeBytes": 13350,
-    "unpackedSizeBytes": 35793,
+    "tarballSizeBytes": 13339,
+    "unpackedSizeBytes": 35742,
     "imports": [
       "codsen-utils"
     ]
   },
   {
     "name": "array-pull-all-with-glob",
-    "tarballSizeBytes": 11726,
-    "unpackedSizeBytes": 28389,
+    "tarballSizeBytes": 11708,
+    "unpackedSizeBytes": 28387,
     "imports": [
       "codsen-utils"
     ]
   },
   {
     "name": "arrayiffy-if-string",
-    "tarballSizeBytes": 5320,
-    "unpackedSizeBytes": 12488,
+    "tarballSizeBytes": 5308,
+    "unpackedSizeBytes": 12437,
     "imports": []
   },
   {
     "name": "ast-compare",
-    "tarballSizeBytes": 16876,
-    "unpackedSizeBytes": 52508,
+    "tarballSizeBytes": 16822,
+    "unpackedSizeBytes": 52288,
     "imports": [
       "codsen-utils"
     ]
   },
   {
     "name": "ast-deep-contains",
-    "tarballSizeBytes": 10348,
-    "unpackedSizeBytes": 27197,
+    "tarballSizeBytes": 10250,
+    "unpackedSizeBytes": 26945,
     "imports": [
       "ast-monkey"
     ]
   },
   {
     "name": "ast-get-values-by-key",
-    "tarballSizeBytes": 13205,
-    "unpackedSizeBytes": 33810,
+    "tarballSizeBytes": 13165,
+    "unpackedSizeBytes": 33682,
     "imports": [
       "ast-monkey",
       "codsen-utils"
@@ -54,16 +54,16 @@ export const interdeps = [
   },
   {
     "name": "ast-is-empty",
-    "tarballSizeBytes": 10607,
-    "unpackedSizeBytes": 28676,
+    "tarballSizeBytes": 10573,
+    "unpackedSizeBytes": 28592,
     "imports": [
       "codsen-utils"
     ]
   },
   {
     "name": "ast-monkey",
-    "tarballSizeBytes": 41612,
-    "unpackedSizeBytes": 132537,
+    "tarballSizeBytes": 41554,
+    "unpackedSizeBytes": 132380,
     "imports": [
       "ast-compare",
       "check-types-mini",
@@ -73,16 +73,16 @@ export const interdeps = [
   },
   {
     "name": "charcode-is-valid-xml-name-character",
-    "tarballSizeBytes": 6067,
-    "unpackedSizeBytes": 15691,
+    "tarballSizeBytes": 6041,
+    "unpackedSizeBytes": 15579,
     "imports": [
       "ranges-is-index-within"
     ]
   },
   {
     "name": "check-types-mini",
-    "tarballSizeBytes": 29242,
-    "unpackedSizeBytes": 81406,
+    "tarballSizeBytes": 29155,
+    "unpackedSizeBytes": 80742,
     "imports": [
       "codsen-utils"
     ]
@@ -125,8 +125,8 @@ export const interdeps = [
   },
   {
     "name": "csv-sort",
-    "tarballSizeBytes": 20713,
-    "unpackedSizeBytes": 58647,
+    "tarballSizeBytes": 20649,
+    "unpackedSizeBytes": 58379,
     "imports": [
       "codsen-utils",
       "csv-split-easy"
@@ -134,8 +134,8 @@ export const interdeps = [
   },
   {
     "name": "csv-sort-cli",
-    "tarballSizeBytes": 12867,
-    "unpackedSizeBytes": 40576,
+    "tarballSizeBytes": 12800,
+    "unpackedSizeBytes": 40304,
     "imports": [
       "codsen-glob",
       "codsen-utils",
@@ -144,8 +144,8 @@ export const interdeps = [
   },
   {
     "name": "csv-split-easy",
-    "tarballSizeBytes": 16844,
-    "unpackedSizeBytes": 50097,
+    "tarballSizeBytes": 16792,
+    "unpackedSizeBytes": 49960,
     "imports": [
       "codsen-utils",
       "string-remove-thousand-separators"
@@ -153,8 +153,8 @@ export const interdeps = [
   },
   {
     "name": "detergent",
-    "tarballSizeBytes": 137355,
-    "unpackedSizeBytes": 461241,
+    "tarballSizeBytes": 136818,
+    "unpackedSizeBytes": 459905,
     "imports": [
       "all-named-html-entities",
       "codsen-utils",
@@ -176,8 +176,8 @@ export const interdeps = [
   },
   {
     "name": "edit-package-json",
-    "tarballSizeBytes": 19334,
-    "unpackedSizeBytes": 59575,
+    "tarballSizeBytes": 19170,
+    "unpackedSizeBytes": 58933,
     "imports": [
       "codsen-utils",
       "ranges-apply",
@@ -186,16 +186,16 @@ export const interdeps = [
   },
   {
     "name": "email-all-chars-within-ascii",
-    "tarballSizeBytes": 10214,
-    "unpackedSizeBytes": 25015,
+    "tarballSizeBytes": 10179,
+    "unpackedSizeBytes": 24860,
     "imports": [
       "codsen-utils"
     ]
   },
   {
     "name": "email-all-chars-within-ascii-cli",
-    "tarballSizeBytes": 12327,
-    "unpackedSizeBytes": 40585,
+    "tarballSizeBytes": 12307,
+    "unpackedSizeBytes": 40479,
     "imports": [
       "codsen-glob",
       "codsen-utils",
@@ -205,8 +205,8 @@ export const interdeps = [
   },
   {
     "name": "email-comb",
-    "tarballSizeBytes": 83120,
-    "unpackedSizeBytes": 257432,
+    "tarballSizeBytes": 82777,
+    "unpackedSizeBytes": 255740,
     "imports": [
       "array-pull-all-with-glob",
       "codsen-utils",
@@ -235,8 +235,8 @@ export const interdeps = [
   },
   {
     "name": "generate-atomic-css",
-    "tarballSizeBytes": 14831,
-    "unpackedSizeBytes": 41780,
+    "tarballSizeBytes": 14737,
+    "unpackedSizeBytes": 40913,
     "imports": [
       "codsen-utils",
       "string-left-right"
@@ -244,8 +244,8 @@ export const interdeps = [
   },
   {
     "name": "generate-atomic-css-cli",
-    "tarballSizeBytes": 10805,
-    "unpackedSizeBytes": 34854,
+    "tarballSizeBytes": 10797,
+    "unpackedSizeBytes": 34803,
     "imports": [
       "codsen-glob",
       "codsen-utils",
@@ -254,14 +254,14 @@ export const interdeps = [
   },
   {
     "name": "html-all-known-attributes",
-    "tarballSizeBytes": 8357,
-    "unpackedSizeBytes": 37043,
+    "tarballSizeBytes": 8224,
+    "unpackedSizeBytes": 36707,
     "imports": []
   },
   {
     "name": "html-crush",
-    "tarballSizeBytes": 54783,
-    "unpackedSizeBytes": 164739,
+    "tarballSizeBytes": 54413,
+    "unpackedSizeBytes": 162436,
     "imports": [
       "codsen-utils",
       "html-entity-codec",
@@ -274,8 +274,8 @@ export const interdeps = [
   },
   {
     "name": "html-entities-not-email-friendly",
-    "tarballSizeBytes": 42960,
-    "unpackedSizeBytes": 148342,
+    "tarballSizeBytes": 42918,
+    "unpackedSizeBytes": 148207,
     "imports": []
   },
   {
@@ -286,14 +286,14 @@ export const interdeps = [
   },
   {
     "name": "is-char-suitable-for-html-attr-name",
-    "tarballSizeBytes": 4976,
-    "unpackedSizeBytes": 12586,
+    "tarballSizeBytes": 4942,
+    "unpackedSizeBytes": 12502,
     "imports": []
   },
   {
     "name": "is-html-attribute-closing",
-    "tarballSizeBytes": 19318,
-    "unpackedSizeBytes": 54121,
+    "tarballSizeBytes": 18956,
+    "unpackedSizeBytes": 53195,
     "imports": [
       "html-all-known-attributes",
       "is-char-suitable-for-html-attr-name",
@@ -303,8 +303,8 @@ export const interdeps = [
   },
   {
     "name": "is-html-tag-opening",
-    "tarballSizeBytes": 14368,
-    "unpackedSizeBytes": 38775,
+    "tarballSizeBytes": 13812,
+    "unpackedSizeBytes": 37299,
     "imports": [
       "codsen-utils",
       "string-left-right",
@@ -313,8 +313,8 @@ export const interdeps = [
   },
   {
     "name": "is-media-descriptor",
-    "tarballSizeBytes": 16447,
-    "unpackedSizeBytes": 46606,
+    "tarballSizeBytes": 16226,
+    "unpackedSizeBytes": 46018,
     "imports": [
       "string-process-comma-separated",
       "string-typo-match"
@@ -322,8 +322,8 @@ export const interdeps = [
   },
   {
     "name": "js-row-num",
-    "tarballSizeBytes": 16580,
-    "unpackedSizeBytes": 47812,
+    "tarballSizeBytes": 16280,
+    "unpackedSizeBytes": 46801,
     "imports": [
       "codsen-utils",
       "ranges-apply",
@@ -332,8 +332,8 @@ export const interdeps = [
   },
   {
     "name": "js-row-num-cli",
-    "tarballSizeBytes": 11873,
-    "unpackedSizeBytes": 37537,
+    "tarballSizeBytes": 11798,
+    "unpackedSizeBytes": 37226,
     "imports": [
       "arrayiffy-if-string",
       "codsen-glob",
@@ -343,8 +343,8 @@ export const interdeps = [
   },
   {
     "name": "json-comb",
-    "tarballSizeBytes": 11570,
-    "unpackedSizeBytes": 36931,
+    "tarballSizeBytes": 11524,
+    "unpackedSizeBytes": 36745,
     "imports": [
       "codsen-glob",
       "codsen-utils",
@@ -353,8 +353,8 @@ export const interdeps = [
   },
   {
     "name": "json-comb-core",
-    "tarballSizeBytes": 22993,
-    "unpackedSizeBytes": 72477,
+    "tarballSizeBytes": 22956,
+    "unpackedSizeBytes": 72199,
     "imports": [
       "codsen-utils",
       "object-fill-missing-keys",
@@ -366,16 +366,16 @@ export const interdeps = [
   },
   {
     "name": "json-sort-cli",
-    "tarballSizeBytes": 21682,
-    "unpackedSizeBytes": 73176,
+    "tarballSizeBytes": 21433,
+    "unpackedSizeBytes": 71938,
     "imports": [
       "codsen-glob"
     ]
   },
   {
     "name": "json-variables",
-    "tarballSizeBytes": 33780,
-    "unpackedSizeBytes": 106928,
+    "tarballSizeBytes": 33705,
+    "unpackedSizeBytes": 106709,
     "imports": [
       "arrayiffy-if-string",
       "ast-get-values-by-key",
@@ -390,16 +390,16 @@ export const interdeps = [
   },
   {
     "name": "lerna-clean-changelogs",
-    "tarballSizeBytes": 15333,
-    "unpackedSizeBytes": 42273,
+    "tarballSizeBytes": 15240,
+    "unpackedSizeBytes": 42002,
     "imports": [
       "codsen-utils"
     ]
   },
   {
     "name": "lerna-clean-changelogs-cli",
-    "tarballSizeBytes": 11740,
-    "unpackedSizeBytes": 37786,
+    "tarballSizeBytes": 11726,
+    "unpackedSizeBytes": 37684,
     "imports": [
       "codsen-glob",
       "codsen-utils",
@@ -408,24 +408,24 @@ export const interdeps = [
   },
   {
     "name": "object-all-values-equal-to",
-    "tarballSizeBytes": 9858,
-    "unpackedSizeBytes": 25251,
+    "tarballSizeBytes": 9850,
+    "unpackedSizeBytes": 25200,
     "imports": [
       "codsen-utils"
     ]
   },
   {
     "name": "object-boolean-combinations",
-    "tarballSizeBytes": 10515,
-    "unpackedSizeBytes": 27373,
+    "tarballSizeBytes": 10442,
+    "unpackedSizeBytes": 27187,
     "imports": [
       "codsen-utils"
     ]
   },
   {
     "name": "object-delete-key",
-    "tarballSizeBytes": 21813,
-    "unpackedSizeBytes": 65614,
+    "tarballSizeBytes": 21791,
+    "unpackedSizeBytes": 65559,
     "imports": [
       "ast-compare",
       "codsen-utils"
@@ -433,8 +433,8 @@ export const interdeps = [
   },
   {
     "name": "object-fill-missing-keys",
-    "tarballSizeBytes": 18747,
-    "unpackedSizeBytes": 55214,
+    "tarballSizeBytes": 18707,
+    "unpackedSizeBytes": 55012,
     "imports": [
       "arrayiffy-if-string",
       "codsen-utils",
@@ -444,16 +444,16 @@ export const interdeps = [
   },
   {
     "name": "object-flatten-all-arrays",
-    "tarballSizeBytes": 9130,
-    "unpackedSizeBytes": 22339,
+    "tarballSizeBytes": 9118,
+    "unpackedSizeBytes": 22237,
     "imports": [
       "codsen-utils"
     ]
   },
   {
     "name": "object-flatten-referencing",
-    "tarballSizeBytes": 17529,
-    "unpackedSizeBytes": 48201,
+    "tarballSizeBytes": 17502,
+    "unpackedSizeBytes": 48148,
     "imports": [
       "arrayiffy-if-string",
       "codsen-utils",
@@ -462,8 +462,8 @@ export const interdeps = [
   },
   {
     "name": "object-merge-advanced",
-    "tarballSizeBytes": 20963,
-    "unpackedSizeBytes": 63803,
+    "tarballSizeBytes": 20932,
+    "unpackedSizeBytes": 63606,
     "imports": [
       "array-includes-with-glob",
       "codsen-utils",
@@ -472,8 +472,8 @@ export const interdeps = [
   },
   {
     "name": "object-no-new-keys",
-    "tarballSizeBytes": 10214,
-    "unpackedSizeBytes": 24922,
+    "tarballSizeBytes": 10172,
+    "unpackedSizeBytes": 24787,
     "imports": [
       "codsen-utils"
     ]
@@ -488,8 +488,8 @@ export const interdeps = [
   },
   {
     "name": "ranges-apply",
-    "tarballSizeBytes": 13992,
-    "unpackedSizeBytes": 37271,
+    "tarballSizeBytes": 13836,
+    "unpackedSizeBytes": 36677,
     "imports": [
       "codsen-utils",
       "ranges-merge"
@@ -497,8 +497,8 @@ export const interdeps = [
   },
   {
     "name": "ranges-crop",
-    "tarballSizeBytes": 10623,
-    "unpackedSizeBytes": 28079,
+    "tarballSizeBytes": 10583,
+    "unpackedSizeBytes": 27944,
     "imports": [
       "codsen-utils",
       "ranges-merge"
@@ -506,8 +506,8 @@ export const interdeps = [
   },
   {
     "name": "ranges-invert",
-    "tarballSizeBytes": 11484,
-    "unpackedSizeBytes": 31606,
+    "tarballSizeBytes": 11459,
+    "unpackedSizeBytes": 31402,
     "imports": [
       "codsen-utils",
       "ranges-crop",
@@ -516,14 +516,14 @@ export const interdeps = [
   },
   {
     "name": "ranges-is-index-within",
-    "tarballSizeBytes": 6356,
-    "unpackedSizeBytes": 15207,
+    "tarballSizeBytes": 6285,
+    "unpackedSizeBytes": 14829,
     "imports": []
   },
   {
     "name": "ranges-merge",
-    "tarballSizeBytes": 12583,
-    "unpackedSizeBytes": 32410,
+    "tarballSizeBytes": 12404,
+    "unpackedSizeBytes": 31714,
     "imports": [
       "codsen-utils",
       "ranges-sort"
@@ -531,8 +531,8 @@ export const interdeps = [
   },
   {
     "name": "ranges-process-outside",
-    "tarballSizeBytes": 11360,
-    "unpackedSizeBytes": 31047,
+    "tarballSizeBytes": 11336,
+    "unpackedSizeBytes": 30894,
     "imports": [
       "codsen-utils",
       "ranges-crop",
@@ -541,8 +541,8 @@ export const interdeps = [
   },
   {
     "name": "ranges-push",
-    "tarballSizeBytes": 18457,
-    "unpackedSizeBytes": 54211,
+    "tarballSizeBytes": 18342,
+    "unpackedSizeBytes": 53430,
     "imports": [
       "codsen-utils",
       "ranges-sort",
@@ -551,8 +551,8 @@ export const interdeps = [
   },
   {
     "name": "ranges-sort",
-    "tarballSizeBytes": 10872,
-    "unpackedSizeBytes": 27420,
+    "tarballSizeBytes": 10750,
+    "unpackedSizeBytes": 27032,
     "imports": [
       "codsen-utils"
     ]
@@ -576,14 +576,14 @@ export const interdeps = [
   },
   {
     "name": "str-indexes-of-plus",
-    "tarballSizeBytes": 5825,
-    "unpackedSizeBytes": 14243,
+    "tarballSizeBytes": 5791,
+    "unpackedSizeBytes": 14159,
     "imports": []
   },
   {
     "name": "string-apostrophes",
-    "tarballSizeBytes": 14451,
-    "unpackedSizeBytes": 45189,
+    "tarballSizeBytes": 14424,
+    "unpackedSizeBytes": 45036,
     "imports": [
       "codsen-utils",
       "ranges-apply"
@@ -591,14 +591,14 @@ export const interdeps = [
   },
   {
     "name": "string-collapse-leading-whitespace",
-    "tarballSizeBytes": 6412,
-    "unpackedSizeBytes": 15346,
+    "tarballSizeBytes": 6355,
+    "unpackedSizeBytes": 15103,
     "imports": []
   },
   {
     "name": "string-collapse-white-space",
-    "tarballSizeBytes": 19439,
-    "unpackedSizeBytes": 55559,
+    "tarballSizeBytes": 19266,
+    "unpackedSizeBytes": 54919,
     "imports": [
       "codsen-utils",
       "ranges-apply",
@@ -617,8 +617,8 @@ export const interdeps = [
   },
   {
     "name": "string-extract-class-names",
-    "tarballSizeBytes": 15916,
-    "unpackedSizeBytes": 43990,
+    "tarballSizeBytes": 15890,
+    "unpackedSizeBytes": 43839,
     "imports": [
       "codsen-utils",
       "string-left-right"
@@ -626,8 +626,8 @@ export const interdeps = [
   },
   {
     "name": "string-find-heads-tails",
-    "tarballSizeBytes": 15514,
-    "unpackedSizeBytes": 47478,
+    "tarballSizeBytes": 15477,
+    "unpackedSizeBytes": 47343,
     "imports": [
       "arrayiffy-if-string",
       "codsen-utils",
@@ -636,8 +636,8 @@ export const interdeps = [
   },
   {
     "name": "string-find-malformed",
-    "tarballSizeBytes": 8992,
-    "unpackedSizeBytes": 23248,
+    "tarballSizeBytes": 8866,
+    "unpackedSizeBytes": 22912,
     "imports": [
       "codsen-utils",
       "string-left-right"
@@ -645,8 +645,8 @@ export const interdeps = [
   },
   {
     "name": "string-fix-broken-named-entities",
-    "tarballSizeBytes": 57286,
-    "unpackedSizeBytes": 206523,
+    "tarballSizeBytes": 57001,
+    "unpackedSizeBytes": 204653,
     "imports": [
       "all-named-html-entities",
       "codsen-utils",
@@ -656,16 +656,16 @@ export const interdeps = [
   },
   {
     "name": "string-left-right",
-    "tarballSizeBytes": 11386,
-    "unpackedSizeBytes": 32841,
+    "tarballSizeBytes": 11315,
+    "unpackedSizeBytes": 32240,
     "imports": [
       "codsen-utils"
     ]
   },
   {
     "name": "string-match-left-right",
-    "tarballSizeBytes": 16828,
-    "unpackedSizeBytes": 46160,
+    "tarballSizeBytes": 16349,
+    "unpackedSizeBytes": 44739,
     "imports": [
       "arrayiffy-if-string",
       "codsen-utils"
@@ -673,24 +673,24 @@ export const interdeps = [
   },
   {
     "name": "string-process-comma-separated",
-    "tarballSizeBytes": 9892,
-    "unpackedSizeBytes": 25157,
+    "tarballSizeBytes": 9684,
+    "unpackedSizeBytes": 24569,
     "imports": [
       "codsen-utils"
     ]
   },
   {
     "name": "string-range-expander",
-    "tarballSizeBytes": 13335,
-    "unpackedSizeBytes": 47869,
+    "tarballSizeBytes": 13263,
+    "unpackedSizeBytes": 47449,
     "imports": [
       "codsen-utils"
     ]
   },
   {
     "name": "string-remove-duplicate-heads-tails",
-    "tarballSizeBytes": 18625,
-    "unpackedSizeBytes": 54964,
+    "tarballSizeBytes": 18602,
+    "unpackedSizeBytes": 54804,
     "imports": [
       "arrayiffy-if-string",
       "codsen-utils",
@@ -712,8 +712,8 @@ export const interdeps = [
   },
   {
     "name": "string-remove-widows",
-    "tarballSizeBytes": 29913,
-    "unpackedSizeBytes": 86166,
+    "tarballSizeBytes": 29799,
+    "unpackedSizeBytes": 85437,
     "imports": [
       "codsen-utils",
       "ranges-apply",
@@ -723,8 +723,8 @@ export const interdeps = [
   },
   {
     "name": "string-strip-html",
-    "tarballSizeBytes": 58342,
-    "unpackedSizeBytes": 177730,
+    "tarballSizeBytes": 58073,
+    "unpackedSizeBytes": 176288,
     "imports": [
       "codsen-utils",
       "html-entity-codec",
@@ -735,8 +735,8 @@ export const interdeps = [
   },
   {
     "name": "string-trim-spaces-only",
-    "tarballSizeBytes": 8067,
-    "unpackedSizeBytes": 19843,
+    "tarballSizeBytes": 8058,
+    "unpackedSizeBytes": 19792,
     "imports": [
       "codsen-format-diagnostic-value"
     ]
@@ -749,8 +749,8 @@ export const interdeps = [
   },
   {
     "name": "string-uglify",
-    "tarballSizeBytes": 6802,
-    "unpackedSizeBytes": 18239,
+    "tarballSizeBytes": 6789,
+    "unpackedSizeBytes": 18137,
     "imports": []
   },
   {
@@ -781,8 +781,8 @@ export const interdeps = [
   },
   {
     "name": "update-versions",
-    "tarballSizeBytes": 16451,
-    "unpackedSizeBytes": 60294,
+    "tarballSizeBytes": 16279,
+    "unpackedSizeBytes": 59534,
     "imports": [
       "codsen-glob",
       "codsen-utils",
@@ -791,14 +791,14 @@ export const interdeps = [
   },
   {
     "name": "util-array-object-or-both",
-    "tarballSizeBytes": 6100,
-    "unpackedSizeBytes": 15184,
+    "tarballSizeBytes": 6062,
+    "unpackedSizeBytes": 15049,
     "imports": []
   },
   {
     "name": "util-nonempty",
-    "tarballSizeBytes": 5669,
-    "unpackedSizeBytes": 13238,
+    "tarballSizeBytes": 5658,
+    "unpackedSizeBytes": 13187,
     "imports": []
   }
 ];
