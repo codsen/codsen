@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "registry": "https://registry.npmjs.org",
-  "checkedAt": "2026-12-23T20:50:19.149Z",
+  "checkedAt": "2026-12-25T23:20:10.555Z",
   "packages": {
     "all-named-html-entities": {
       "status": "available",
-      "version": "3.2.1",
+      "version": "4.0.0",
       "deprecated": null
     },
     "array-group-str-omit-num-char": {
@@ -15,7 +15,7 @@
     },
     "array-includes-with-glob": {
       "status": "available",
-      "version": "5.2.5",
+      "version": "6.0.0",
       "deprecated": null
     },
     "array-of-arrays-into-ast": {
@@ -30,27 +30,27 @@
     },
     "array-pull-all-with-glob": {
       "status": "available",
-      "version": "7.2.5",
+      "version": "8.0.0",
       "deprecated": null
     },
     "arrayiffy-if-string": {
       "status": "available",
-      "version": "5.2.3",
+      "version": "6.0.0",
       "deprecated": null
     },
     "ast-compare": {
       "status": "available",
-      "version": "4.2.7",
+      "version": "5.0.0",
       "deprecated": null
     },
     "ast-contains-only-empty-space": {
       "status": "available",
-      "version": "4.2.2",
+      "version": "5.0.0",
       "deprecated": null
     },
     "ast-deep-contains": {
       "status": "available",
-      "version": "5.2.6",
+      "version": "6.0.0",
       "deprecated": null
     },
     "ast-delete-object": {
@@ -65,12 +65,12 @@
     },
     "ast-get-values-by-key": {
       "status": "available",
-      "version": "5.2.7",
+      "version": "6.0.0",
       "deprecated": null
     },
     "ast-is-empty": {
       "status": "available",
-      "version": "4.2.5",
+      "version": "5.0.0",
       "deprecated": null
     },
     "ast-loose-compare": {
@@ -80,7 +80,7 @@
     },
     "ast-monkey": {
       "status": "available",
-      "version": "10.0.1",
+      "version": "11.0.0",
       "deprecated": null
     },
     "ast-monkey-traverse": {
@@ -95,7 +95,7 @@
     },
     "ast-monkey-util": {
       "status": "available",
-      "version": "3.3.1",
+      "version": "4.0.0",
       "deprecated": null
     },
     "bitbucket-slug": {
@@ -110,12 +110,12 @@
     },
     "charcode-is-valid-xml-name-character": {
       "status": "available",
-      "version": "3.2.2",
+      "version": "4.0.0",
       "deprecated": null
     },
     "check-types-mini": {
       "status": "available",
-      "version": "8.2.5",
+      "version": "9.0.0",
       "deprecated": null
     },
     "chlu": {
@@ -130,17 +130,17 @@
     },
     "codsen": {
       "status": "available",
-      "version": "0.5.5",
+      "version": "0.6.0",
       "deprecated": null
     },
     "codsen-format-diagnostic-value": {
       "status": "available",
-      "version": "1.1.1",
+      "version": "2.0.0",
       "deprecated": null
     },
     "codsen-glob": {
       "status": "available",
-      "version": "1.1.2",
+      "version": "2.0.0",
       "deprecated": null
     },
     "codsen-parser": {
@@ -155,27 +155,27 @@
     },
     "codsen-utils": {
       "status": "available",
-      "version": "1.10.3",
+      "version": "2.0.0",
       "deprecated": null
     },
     "color-shorthand-hex-to-six-digit": {
       "status": "available",
-      "version": "5.2.5",
+      "version": "6.0.0",
       "deprecated": null
     },
     "csv-sort": {
       "status": "available",
-      "version": "7.2.6",
+      "version": "8.0.0",
       "deprecated": null
     },
     "csv-sort-cli": {
       "status": "available",
-      "version": "4.2.7",
+      "version": "5.0.0",
       "deprecated": null
     },
     "csv-split-easy": {
       "status": "available",
-      "version": "7.2.6",
+      "version": "8.0.0",
       "deprecated": null
     },
     "detect-is-it-html-or-xhtml": {
@@ -190,7 +190,7 @@
     },
     "detergent": {
       "status": "available",
-      "version": "9.4.13",
+      "version": "10.0.0",
       "deprecated": null
     },
     "easy-replace": {
@@ -200,22 +200,22 @@
     },
     "edit-package-json": {
       "status": "available",
-      "version": "0.10.8",
+      "version": "0.11.0",
       "deprecated": null
     },
     "email-all-chars-within-ascii": {
       "status": "available",
-      "version": "5.2.6",
+      "version": "6.0.0",
       "deprecated": null
     },
     "email-all-chars-within-ascii-cli": {
       "status": "available",
-      "version": "4.2.7",
+      "version": "5.0.0",
       "deprecated": null
     },
     "email-comb": {
       "status": "available",
-      "version": "7.4.6",
+      "version": "8.0.0",
       "deprecated": null
     },
     "email-homey": {
@@ -249,7 +249,7 @@
     },
     "extract-search-index": {
       "status": "available",
-      "version": "2.2.11",
+      "version": "3.0.0",
       "deprecated": null
     },
     "fol": {
@@ -259,12 +259,12 @@
     },
     "generate-atomic-css": {
       "status": "available",
-      "version": "3.2.5",
+      "version": "4.0.0",
       "deprecated": null
     },
     "generate-atomic-css-cli": {
       "status": "available",
-      "version": "4.2.7",
+      "version": "5.0.0",
       "deprecated": null
     },
     "gulp-email-remove-unused-css": {
@@ -279,22 +279,22 @@
     },
     "html-all-known-attributes": {
       "status": "available",
-      "version": "6.2.1",
+      "version": "7.0.0",
       "deprecated": null
     },
     "html-crush": {
       "status": "available",
-      "version": "6.3.6",
+      "version": "7.0.0",
       "deprecated": null
     },
     "html-entities-not-email-friendly": {
       "status": "available",
-      "version": "0.10.1",
+      "version": "0.11.0",
       "deprecated": null
     },
     "html-entity-codec": {
       "status": "available",
-      "version": "1.1.0",
+      "version": "2.0.0",
       "deprecated": null
     },
     "html-img-alt": {
@@ -309,62 +309,62 @@
     },
     "is-char-suitable-for-html-attr-name": {
       "status": "available",
-      "version": "4.2.3",
+      "version": "5.0.0",
       "deprecated": null
     },
     "is-html-attribute-closing": {
       "status": "available",
-      "version": "4.2.6",
+      "version": "5.0.0",
       "deprecated": null
     },
     "is-html-tag-opening": {
       "status": "available",
-      "version": "4.2.7",
+      "version": "5.0.0",
       "deprecated": null
     },
     "is-language-code": {
       "status": "available",
-      "version": "5.2.2",
+      "version": "6.0.0",
       "deprecated": null
     },
     "is-media-descriptor": {
       "status": "available",
-      "version": "5.2.6",
+      "version": "6.0.0",
       "deprecated": null
     },
     "is-relative-uri": {
       "status": "available",
-      "version": "5.2.1",
+      "version": "6.0.0",
       "deprecated": null
     },
     "js-row-num": {
       "status": "available",
-      "version": "7.2.6",
+      "version": "8.0.0",
       "deprecated": null
     },
     "js-row-num-cli": {
       "status": "available",
-      "version": "4.2.7",
+      "version": "5.0.0",
       "deprecated": null
     },
     "json-comb": {
       "status": "available",
-      "version": "0.11.7",
+      "version": "0.12.0",
       "deprecated": null
     },
     "json-comb-core": {
       "status": "available",
-      "version": "8.2.7",
+      "version": "9.0.0",
       "deprecated": null
     },
     "json-sort-cli": {
       "status": "available",
-      "version": "4.3.1",
+      "version": "5.0.0",
       "deprecated": null
     },
     "json-variables": {
       "status": "available",
-      "version": "12.2.7",
+      "version": "13.0.0",
       "deprecated": null
     },
     "lect": {
@@ -374,12 +374,12 @@
     },
     "lerna-clean-changelogs": {
       "status": "available",
-      "version": "5.2.6",
+      "version": "6.0.0",
       "deprecated": null
     },
     "lerna-clean-changelogs-cli": {
       "status": "available",
-      "version": "4.2.7",
+      "version": "5.0.0",
       "deprecated": null
     },
     "lerna-link-dep": {
@@ -394,47 +394,47 @@
     },
     "object-all-values-equal-to": {
       "status": "available",
-      "version": "4.2.5",
+      "version": "5.0.0",
       "deprecated": null
     },
     "object-boolean-combinations": {
       "status": "available",
-      "version": "6.3.5",
+      "version": "7.0.0",
       "deprecated": null
     },
     "object-delete-key": {
       "status": "available",
-      "version": "4.2.7",
+      "version": "5.0.0",
       "deprecated": null
     },
     "object-fill-missing-keys": {
       "status": "available",
-      "version": "11.2.6",
+      "version": "12.0.0",
       "deprecated": null
     },
     "object-flatten-all-arrays": {
       "status": "available",
-      "version": "7.2.5",
+      "version": "8.0.0",
       "deprecated": null
     },
     "object-flatten-referencing": {
       "status": "available",
-      "version": "7.2.6",
+      "version": "8.0.0",
       "deprecated": null
     },
     "object-merge-advanced": {
       "status": "available",
-      "version": "14.2.5",
+      "version": "15.0.0",
       "deprecated": null
     },
     "object-no-new-keys": {
       "status": "available",
-      "version": "5.3.5",
+      "version": "6.0.0",
       "deprecated": null
     },
     "object-set-all-values-to": {
       "status": "available",
-      "version": "6.2.6",
+      "version": "7.0.0",
       "deprecated": null
     },
     "perf-ref": {
@@ -494,12 +494,12 @@
     },
     "ranges-apply": {
       "status": "available",
-      "version": "7.2.6",
+      "version": "8.0.0",
       "deprecated": null
     },
     "ranges-crop": {
       "status": "available",
-      "version": "6.2.6",
+      "version": "7.0.0",
       "deprecated": null
     },
     "ranges-ent-decode": {
@@ -509,12 +509,12 @@
     },
     "ranges-invert": {
       "status": "available",
-      "version": "6.2.6",
+      "version": "7.0.0",
       "deprecated": null
     },
     "ranges-is-index-within": {
       "status": "available",
-      "version": "4.2.1",
+      "version": "5.0.0",
       "deprecated": null
     },
     "ranges-iterate": {
@@ -524,7 +524,7 @@
     },
     "ranges-merge": {
       "status": "available",
-      "version": "9.2.6",
+      "version": "10.0.0",
       "deprecated": null
     },
     "ranges-offset": {
@@ -534,12 +534,12 @@
     },
     "ranges-process-outside": {
       "status": "available",
-      "version": "6.2.6",
+      "version": "7.0.0",
       "deprecated": null
     },
     "ranges-push": {
       "status": "available",
-      "version": "7.3.3",
+      "version": "8.0.0",
       "deprecated": null
     },
     "ranges-regex": {
@@ -549,12 +549,12 @@
     },
     "ranges-sort": {
       "status": "available",
-      "version": "6.2.5",
+      "version": "7.0.0",
       "deprecated": null
     },
     "regex-empty-conditional-comments": {
       "status": "available",
-      "version": "3.2.3",
+      "version": "4.0.0",
       "deprecated": null
     },
     "regex-is-jinja-nunjucks": {
@@ -574,17 +574,17 @@
     },
     "rehype-responsive-tables": {
       "status": "available",
-      "version": "2.2.3",
+      "version": "3.0.0",
       "deprecated": null
     },
     "remark-conventional-commit-changelog-timeline": {
       "status": "available",
-      "version": "4.0.0",
+      "version": "5.0.0",
       "deprecated": null
     },
     "remark-typography": {
       "status": "available",
-      "version": "0.8.11",
+      "version": "0.9.0",
       "deprecated": null
     },
     "seo-editor": {
@@ -594,12 +594,12 @@
     },
     "str-indexes-of-plus": {
       "status": "available",
-      "version": "5.2.2",
+      "version": "6.0.0",
       "deprecated": null
     },
     "string-apostrophes": {
       "status": "available",
-      "version": "4.2.7",
+      "version": "5.0.0",
       "deprecated": null
     },
     "string-bionic-split": {
@@ -609,17 +609,17 @@
     },
     "string-character-is-astral-surrogate": {
       "status": "available",
-      "version": "3.2.2",
+      "version": "4.0.0",
       "deprecated": null
     },
     "string-collapse-leading-whitespace": {
       "status": "available",
-      "version": "7.3.1",
+      "version": "8.0.0",
       "deprecated": null
     },
     "string-collapse-white-space": {
       "status": "available",
-      "version": "11.2.7",
+      "version": "12.0.0",
       "deprecated": null
     },
     "string-convert-indexes": {
@@ -629,12 +629,12 @@
     },
     "string-dashes": {
       "status": "available",
-      "version": "1.4.7",
+      "version": "2.0.0",
       "deprecated": null
     },
     "string-extract-class-names": {
       "status": "available",
-      "version": "8.4.1",
+      "version": "9.0.0",
       "deprecated": null
     },
     "string-extract-sass-vars": {
@@ -644,27 +644,27 @@
     },
     "string-find-heads-tails": {
       "status": "available",
-      "version": "6.2.6",
+      "version": "7.0.0",
       "deprecated": null
     },
     "string-find-malformed": {
       "status": "available",
-      "version": "4.2.6",
+      "version": "5.0.0",
       "deprecated": null
     },
     "string-fix-broken-named-entities": {
       "status": "available",
-      "version": "7.2.6",
+      "version": "8.0.0",
       "deprecated": null
     },
     "string-left-right": {
       "status": "available",
-      "version": "6.2.5",
+      "version": "7.0.0",
       "deprecated": null
     },
     "string-match-left-right": {
       "status": "available",
-      "version": "9.2.6",
+      "version": "10.0.0",
       "deprecated": null
     },
     "string-overlap-one-on-another": {
@@ -674,27 +674,27 @@
     },
     "string-process-comma-separated": {
       "status": "available",
-      "version": "4.3.5",
+      "version": "5.0.0",
       "deprecated": null
     },
     "string-range-expander": {
       "status": "available",
-      "version": "4.2.6",
+      "version": "5.0.0",
       "deprecated": null
     },
     "string-remove-duplicate-heads-tails": {
       "status": "available",
-      "version": "7.2.6",
+      "version": "8.0.0",
       "deprecated": null
     },
     "string-remove-thousand-separators": {
       "status": "available",
-      "version": "7.2.6",
+      "version": "8.0.0",
       "deprecated": null
     },
     "string-remove-widows": {
       "status": "available",
-      "version": "4.2.11",
+      "version": "5.0.0",
       "deprecated": null
     },
     "string-replace-slices-array": {
@@ -714,12 +714,12 @@
     },
     "string-strip-html": {
       "status": "available",
-      "version": "13.7.8",
+      "version": "14.0.0",
       "deprecated": null
     },
     "string-trim-spaces-only": {
       "status": "available",
-      "version": "5.3.1",
+      "version": "6.0.0",
       "deprecated": null
     },
     "string-truncator": {
@@ -729,17 +729,17 @@
     },
     "string-typo-match": {
       "status": "available",
-      "version": "1.1.0",
+      "version": "2.0.0",
       "deprecated": null
     },
     "string-uglify": {
       "status": "available",
-      "version": "3.2.2",
+      "version": "4.0.0",
       "deprecated": null
     },
     "string-unfancy": {
       "status": "available",
-      "version": "6.3.1",
+      "version": "7.0.0",
       "deprecated": null
     },
     "stristri": {
@@ -754,12 +754,12 @@
     },
     "test-mixer": {
       "status": "available",
-      "version": "4.4.3",
+      "version": "5.0.0",
       "deprecated": null
     },
     "tsd-extract": {
       "status": "available",
-      "version": "0.10.7",
+      "version": "0.11.0",
       "deprecated": null
     },
     "tsd-extract-noesm": {
@@ -769,17 +769,17 @@
     },
     "update-versions": {
       "status": "available",
-      "version": "7.2.8",
+      "version": "8.0.0",
       "deprecated": null
     },
     "util-array-object-or-both": {
       "status": "available",
-      "version": "5.2.2",
+      "version": "6.0.0",
       "deprecated": null
     },
     "util-nonempty": {
       "status": "available",
-      "version": "5.2.3",
+      "version": "6.0.0",
       "deprecated": null
     }
   }
