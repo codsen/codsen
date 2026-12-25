@@ -851,7 +851,7 @@ export const packages = {
   outsideMonorepo,
   retired,
   deprecated,
-  npmStatusCheckedAt: "2026-12-23T20:50:19.149Z",
+  npmStatusCheckedAt: "2026-12-25T23:20:10.555Z",
   libraries,
   cli,
   browserScripts,
