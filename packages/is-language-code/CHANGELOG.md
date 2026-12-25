@@ -45,7 +45,7 @@ See [Conventional Commits](https://conventionalcommits.org) for commit guideline
 - Eliminate per-call RegExp retention; lookup sets and ranges are initialized once.
 - Fix grandfathered casing, extlang prefixes/count, script→variant parsing, duplicate variants/singletons, extension/private-use handling, and private script endpoints.
 - Update the registry from 2019 to the official IANA 2026-06-14 snapshot.
-- Make [runme.js (line 1)](/Users/royrevelt/Documents/__PROJECTS/_____mono/packages/is-language-code/reference/runme.js:1) deterministic, cwd-independent, and prefix-aware.
+- Make [`reference/runme.js`](https://github.com/codsen/codsen/blob/2ffb6298ec337ec13c270e8d6e00afde161548a3/packages/is-language-code/reference/runme.js) deterministic, cwd-independent, and prefix-aware.
 - Fix the vacuous Datahub assertions and added regressions through test 65.
 - Remove the now-unused codsen-utils dependency and synchronized the lockfile.
 - Remove obsolete debug logging, resolving the line-label violations.
