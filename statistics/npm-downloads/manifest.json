@@ -5,7 +5,7 @@
     "documentation": "https://github.com/npm/registry/blob/main/docs/download-counts.md",
     "earliestDay": "2015-01-10"
   },
-  "through": "2026-09-18",
+  "through": "2026-12-24",
   "packages": {
     "all-named-html-entities": {
       "status": "current",
@@ -13,14 +13,14 @@
       "firstPublishedDay": "2019-04-06",
       "availability": "available",
       "file": "packages/all-named-html-entities.ndjson",
-      "sha256": "671da829e7971092a2843db3c5aaf5d0b6c56744016f2b1f3a60059710c06438",
+      "sha256": "48d9b01a7a0938704d5f384c6f48b35c6fd851fabb1bf9f3f1f0a50794e30540",
       "coverage": {
         "start": "2019-04-06",
-        "end": "2026-09-18",
-        "days": 2723,
+        "end": "2026-12-24",
+        "days": 2820,
         "missing": []
       },
-      "total": 90701
+      "total": 122824
     },
     "array-includes-with-glob": {
       "status": "current",
@@ -28,14 +28,14 @@
       "firstPublishedDay": "2017-04-22",
       "availability": "available",
       "file": "packages/array-includes-with-glob.ndjson",
-      "sha256": "51218bb89786767fac250f38437473f3018b732ead0fdaa95f9fe0da1f6d65b9",
+      "sha256": "ad7f8f5f062665c1f9f2645354dec123634f294c1b0f00cb120b3a2e977c186a",
       "coverage": {
         "start": "2017-04-22",
-        "end": "2026-09-18",
-        "days": 3437,
+        "end": "2026-12-24",
+        "days": 3534,
         "missing": []
       },
-      "total": 1301194
+      "total": 1492240
     },
     "array-of-arrays-into-ast": {
       "status": "current",
@@ -43,14 +43,14 @@
       "firstPublishedDay": "2018-03-31",
       "availability": "available",
       "file": "packages/array-of-arrays-into-ast.ndjson",
-      "sha256": "c8b0593278bfdb6eb4d63f332bbcb4692b5ebb421afdc71207a93170a0ab0b25",
+      "sha256": "6453192f207dba3694fe6ea83cabddc7acae063eb42f8e0a09081f24b13294dd",
       "coverage": {
         "start": "2018-03-31",
-        "end": "2026-09-18",
-        "days": 3094,
+        "end": "2026-12-24",
+        "days": 3191,
         "missing": []
       },
-      "total": 53797
+      "total": 56395
     },
     "array-of-arrays-sort-by-col": {
       "status": "current",
@@ -58,14 +58,14 @@
       "firstPublishedDay": "2018-04-04",
       "availability": "available",
       "file": "packages/array-of-arrays-sort-by-col.ndjson",
-      "sha256": "7a8bf581d3ca0b1460b5e0419af18b6e0260952ac137dbeb71ee04c48782fa78",
+      "sha256": "05424891f40157d8e2e18530ef3f22c4ae767c52fb7368039b000dfb122bf548",
       "coverage": {
         "start": "2018-04-04",
-        "end": "2026-09-18",
-        "days": 3090,
+        "end": "2026-12-24",
+        "days": 3187,
         "missing": []
       },
-      "total": 43631
+      "total": 47308
     },
     "array-pull-all-with-glob": {
       "status": "current",
@@ -73,14 +73,14 @@
       "firstPublishedDay": "2016-11-22",
       "availability": "available",
       "file": "packages/array-pull-all-with-glob.ndjson",
-      "sha256": "4079db8c8471708763f50295e20d5e530232f7e6b9226d9941bbbe58614db90f",
+      "sha256": "1ad5e7e0651bc0aed5a15f78a2213edd7b2f7d89810d02062589e692ea0a8de0",
       "coverage": {
         "start": "2016-11-22",
-        "end": "2026-09-18",
-        "days": 3588,
+        "end": "2026-12-24",
+        "days": 3685,
         "missing": []
       },
-      "total": 3553432
+      "total": 4487835
     },
     "arrayiffy-if-string": {
       "status": "current",
@@ -88,14 +88,14 @@
       "firstPublishedDay": "2017-05-22",
       "availability": "available",
       "file": "packages/arrayiffy-if-string.ndjson",
-      "sha256": "e625e6bcd0cc7935b8ae9821e84e219c8cb65febfd66880bf2205aa73caf0555",
+      "sha256": "523601f4b58015aabbfc8a259c52258c3496251d8955462d5804c401c0837bc2",
       "coverage": {
         "start": "2017-05-22",
-        "end": "2026-09-18",
-        "days": 3407,
+        "end": "2026-12-24",
+        "days": 3504,
         "missing": []
       },
-      "total": 8344704
+      "total": 10057765
     },
     "ast-compare": {
       "status": "current",
@@ -103,14 +103,14 @@
       "firstPublishedDay": "2017-10-24",
       "availability": "available",
       "file": "packages/ast-compare.ndjson",
-      "sha256": "7148845b5d9a62c731d247517928be3692370a4cae4ede4c28ad8f66f82782aa",
+      "sha256": "462353e0fe2788004406ebaf32dcc70bfea98cbf371b8b7cbb1c7e5f5d85d26c",
       "coverage": {
         "start": "2017-10-24",
-        "end": "2026-09-18",
-        "days": 3252,
+        "end": "2026-12-24",
+        "days": 3349,
         "missing": []
       },
-      "total": 458215
+      "total": 488306
     },
     "ast-contains-only-empty-space": {
       "status": "current",
@@ -118,14 +118,14 @@
       "firstPublishedDay": "2018-03-10",
       "availability": "available",
       "file": "packages/ast-contains-only-empty-space.ndjson",
-      "sha256": "bdc9743274d080477a1e498fcc38680e7a43bd3fb0b70585afabe9edf10125b2",
+      "sha256": "94c91814315f26acf1bff750d04e28207fdcccff24b299a0d1c784d8c6b0d8ae",
       "coverage": {
         "start": "2018-03-10",
-        "end": "2026-09-18",
-        "days": 3115,
+        "end": "2026-12-24",
+        "days": 3212,
         "missing": []
       },
-      "total": 432308
+      "total": 456730
     },
     "ast-deep-contains": {
       "status": "current",
@@ -133,14 +133,14 @@
       "firstPublishedDay": "2019-11-11",
       "availability": "available",
       "file": "packages/ast-deep-contains.ndjson",
-      "sha256": "5327d8872cc2d53a28153213e53cd3cea415b84a148443fdbdf21c3ad54d6d2f",
+      "sha256": "b8156f5c9d129600f0e5bf1f8b0b50fb462c51eada0206a5cde686793d30ab1d",
       "coverage": {
         "start": "2019-11-11",
-        "end": "2026-09-18",
-        "days": 2504,
+        "end": "2026-12-24",
+        "days": 2601,
         "missing": []
       },
-      "total": 23081
+      "total": 26105
     },
     "ast-get-values-by-key": {
       "status": "current",
@@ -148,14 +148,14 @@
       "firstPublishedDay": "2018-03-11",
       "availability": "available",
       "file": "packages/ast-get-values-by-key.ndjson",
-      "sha256": "688dbed246aa0a464b62e516a10afa07301fde11e562dd7110f721d97d015c51",
+      "sha256": "6f4bc97f22e9ca24314086b4ed19887da7f1e06b89072904aab69576953fa5f9",
       "coverage": {
         "start": "2018-03-11",
-        "end": "2026-09-18",
-        "days": 3114,
+        "end": "2026-12-24",
+        "days": 3211,
         "missing": []
       },
-      "total": 1252158
+      "total": 1273179
     },
     "ast-is-empty": {
       "status": "current",
@@ -163,14 +163,14 @@
       "firstPublishedDay": "2018-03-11",
       "availability": "available",
       "file": "packages/ast-is-empty.ndjson",
-      "sha256": "fe17433b57f474f7e817a8309647c20b76791026baf1bc6a5dcb0edaa5a88de8",
+      "sha256": "72f64a091ee348404a1b4a442fefe10c3e54d9cb31a32a556de2c96d039571b8",
       "coverage": {
         "start": "2018-03-11",
-        "end": "2026-09-18",
-        "days": 3114,
+        "end": "2026-12-24",
+        "days": 3211,
         "missing": []
       },
-      "total": 1360471
+      "total": 1379924
     },
     "ast-monkey": {
       "status": "current",
@@ -178,14 +178,14 @@
       "firstPublishedDay": "2017-02-15",
       "availability": "available",
       "file": "packages/ast-monkey.ndjson",
-      "sha256": "5a6495094a113a18f8e78a25ed63482721f43e6ef18668c177586aa4899980f7",
+      "sha256": "7f7eb0631fdce4923b7da0100648c640d481692525f16471150ee1694ead8d12",
       "coverage": {
         "start": "2017-02-15",
-        "end": "2026-09-18",
-        "days": 3503,
+        "end": "2026-12-24",
+        "days": 3600,
         "missing": []
       },
-      "total": 451386
+      "total": 485377
     },
     "ast-monkey-util": {
       "status": "current",
@@ -193,14 +193,14 @@
       "firstPublishedDay": "2020-03-16",
       "availability": "available",
       "file": "packages/ast-monkey-util.ndjson",
-      "sha256": "0f79dd662138399cdb8b0ad3f4bf7f54dd17f69eff8f681a29ffdce2a5bc7665",
+      "sha256": "3d67d9bb655a57b99887a6bd3decf8a2cae977215973eabe7e4413573095dafc",
       "coverage": {
         "start": "2020-03-16",
-        "end": "2026-09-18",
-        "days": 2378,
+        "end": "2026-12-24",
+        "days": 2475,
         "missing": []
       },
-      "total": 4205950
+      "total": 4423069
     },
     "bitbucket-slug": {
       "status": "current",
@@ -208,14 +208,14 @@
       "firstPublishedDay": "2018-06-13",
       "availability": "available",
       "file": "packages/bitbucket-slug.ndjson",
-      "sha256": "c2083f979a9a0f12868a335bdf5b55f0a8a9d6a4c18fb67330968b5c121fd85a",
+      "sha256": "f84e3fc42d3ce0b5d30ae3e6e804cf16548b1857739d6f7cf99a1a4f213cddd1",
       "coverage": {
         "start": "2018-06-13",
-        "end": "2026-09-18",
-        "days": 3020,
+        "end": "2026-12-24",
+        "days": 3117,
         "missing": []
       },
-      "total": 47639
+      "total": 51206
     },
     "charcode-is-valid-xml-name-character": {
       "status": "current",
@@ -223,14 +223,14 @@
       "firstPublishedDay": "2018-02-05",
       "availability": "available",
       "file": "packages/charcode-is-valid-xml-name-character.ndjson",
-      "sha256": "ad413cd57a54351fd76d17bb51c712ef5d75bdb4bdf835be68f5137faf8bb1b1",
+      "sha256": "e54e266185b284809f5763b7f0a806f7a1629dd0c80cb857dd503c433f77b702",
       "coverage": {
         "start": "2018-02-05",
-        "end": "2026-09-18",
-        "days": 3148,
+        "end": "2026-12-24",
+        "days": 3245,
         "missing": []
       },
-      "total": 41048
+      "total": 43968
     },
     "check-types-mini": {
       "status": "current",
@@ -238,14 +238,14 @@
       "firstPublishedDay": "2017-05-15",
       "availability": "available",
       "file": "packages/check-types-mini.ndjson",
-      "sha256": "8b7ddc36023d0ae5533a9b50da998e99d953a135488198432ccf64ac78a74145",
+      "sha256": "ae48330773f09851a2c58a0ed30b2cee48a1e23473e7d0de38f905e128f95947",
       "coverage": {
         "start": "2017-05-15",
-        "end": "2026-09-18",
-        "days": 3414,
+        "end": "2026-12-24",
+        "days": 3511,
         "missing": []
       },
-      "total": 2233879
+      "total": 2267047
     },
     "codsen": {
       "status": "current",
@@ -253,14 +253,14 @@
       "firstPublishedDay": "2022-01-11",
       "availability": "available",
       "file": "packages/codsen.ndjson",
-      "sha256": "71e5d4a8183b4a5b9ce4e39a39fc9131811ceea2417c363e726ab7d3c5f7c9d3",
+      "sha256": "56325f022162cf164261631a983b221d157c4cff742f060366063eac4a703e5e",
       "coverage": {
         "start": "2022-01-11",
-        "end": "2026-09-18",
-        "days": 1712,
+        "end": "2026-12-24",
+        "days": 1809,
         "missing": []
       },
-      "total": 7635
+      "total": 9470
     },
     "codsen-format-diagnostic-value": {
       "status": "current",
@@ -268,14 +268,14 @@
       "firstPublishedDay": "2026-08-28",
       "availability": "available",
       "file": "packages/codsen-format-diagnostic-value.ndjson",
-      "sha256": "d33683bfc0362635a2450ffc778031891c0753b454d5361ce31163cda7aa764c",
+      "sha256": "2baffa8268e62cee78bc4b9646fad0d51790418ae7c8530eeca82043a8df8b2f",
       "coverage": {
         "start": "2026-08-28",
-        "end": "2026-09-18",
-        "days": 22,
+        "end": "2026-12-24",
+        "days": 119,
         "missing": []
       },
-      "total": 74472
+      "total": 3079713
     },
     "codsen-glob": {
       "status": "current",
@@ -283,14 +283,14 @@
       "firstPublishedDay": "2026-08-17",
       "availability": "available",
       "file": "packages/codsen-glob.ndjson",
-      "sha256": "736e691901f60dc28f309c5d3a924d342527b8a991fbc19b384b8685056731b0",
+      "sha256": "68a6b9efbdd176558881bfabc349dfdde486f4d3a4df711cfde2e96a3cec8ab0",
       "coverage": {
         "start": "2026-08-17",
-        "end": "2026-09-18",
-        "days": 33,
+        "end": "2026-12-24",
+        "days": 130,
         "missing": []
       },
-      "total": 15720
+      "total": 139679
     },
     "codsen-parser": {
       "status": "current",
@@ -298,14 +298,14 @@
       "firstPublishedDay": "2020-02-09",
       "availability": "available",
       "file": "packages/codsen-parser.ndjson",
-      "sha256": "c2935fb349c49e620e0380673a660afbddb6ce93027d0eac4dee255693fff769",
+      "sha256": "40835f05bc4f38843004a939426248720c8bf319c8ea511a29a3444fd2a4961e",
       "coverage": {
         "start": "2020-02-09",
-        "end": "2026-09-18",
-        "days": 2414,
+        "end": "2026-12-24",
+        "days": 2511,
         "missing": []
       },
-      "total": 34092
+      "total": 37888
     },
     "codsen-tokenizer": {
       "status": "current",
@@ -313,14 +313,14 @@
       "firstPublishedDay": "2019-11-02",
       "availability": "available",
       "file": "packages/codsen-tokenizer.ndjson",
-      "sha256": "7c620a7dbf07de320082ae225e81be82660b51d8e2ab4053fa4143c7a69857f5",
+      "sha256": "8fa04fe81b01c237fccfc1809e8ab5a07158b5c5a074c5c8c5349d0e5a2c5923",
       "coverage": {
         "start": "2019-11-02",
-        "end": "2026-09-18",
-        "days": 2513,
+        "end": "2026-12-24",
+        "days": 2610,
         "missing": []
       },
-      "total": 427365
+      "total": 442447
     },
     "codsen-utils": {
       "status": "current",
@@ -328,14 +328,14 @@
       "firstPublishedDay": "2022-12-22",
       "availability": "available",
       "file": "packages/codsen-utils.ndjson",
-      "sha256": "2dcad341316c1728cc9d02535a9c8a1101800c4613868e2d83078af3fcf705d1",
+      "sha256": "470fee492a56295f11d174b5976e1fab0a77e99ca9bc110e3c20e14d39c86985",
       "coverage": {
         "start": "2022-12-22",
-        "end": "2026-09-18",
-        "days": 1367,
+        "end": "2026-12-24",
+        "days": 1464,
         "missing": []
       },
-      "total": 20379923
+      "total": 28337343
     },
     "color-shorthand-hex-to-six-digit": {
       "status": "current",
@@ -343,14 +343,14 @@
       "firstPublishedDay": "2017-01-06",
       "availability": "available",
       "file": "packages/color-shorthand-hex-to-six-digit.ndjson",
-      "sha256": "c0aeefba5b794370a29e7b6345debc55ad4af37b9cd11764384250ffdb27cefb",
+      "sha256": "949dd3b2be3c6542a053d512cad38ec3776f0825f0a85d1b8d2318e97c3e41f8",
       "coverage": {
         "start": "2017-01-06",
-        "end": "2026-09-18",
-        "days": 3543,
+        "end": "2026-12-24",
+        "days": 3640,
         "missing": []
       },
-      "total": 4430949
+      "total": 5595843
     },
     "csv-sort": {
       "status": "current",
@@ -358,14 +358,14 @@
       "firstPublishedDay": "2017-08-22",
       "availability": "available",
       "file": "packages/csv-sort.ndjson",
-      "sha256": "7d45911cf35d4ff73677caf7a08698960634d238f01b815d5a89149cbe4b29b0",
+      "sha256": "317d0ca84b1a9483cc710921a538db25e9c15093a7a106b43c7c600737cfb1c3",
       "coverage": {
         "start": "2017-08-22",
-        "end": "2026-09-18",
-        "days": 3315,
+        "end": "2026-12-24",
+        "days": 3412,
         "missing": []
       },
-      "total": 62979
+      "total": 67784
     },
     "csv-sort-cli": {
       "status": "current",
@@ -373,14 +373,14 @@
       "firstPublishedDay": "2017-08-26",
       "availability": "available",
       "file": "packages/csv-sort-cli.ndjson",
-      "sha256": "822e288893208f899eff0ed26c900dff19debee984c307e31d034a1d27a4c5f3",
+      "sha256": "8cbe6181a63b3ad2b4a78814a1114b52af7f14d380cbdef7ad56553236cf499c",
       "coverage": {
         "start": "2017-08-26",
-        "end": "2026-09-18",
-        "days": 3311,
+        "end": "2026-12-24",
+        "days": 3408,
         "missing": []
       },
-      "total": 59419
+      "total": 64178
     },
     "csv-split-easy": {
       "status": "current",
@@ -388,14 +388,14 @@
       "firstPublishedDay": "2017-08-13",
       "availability": "available",
       "file": "packages/csv-split-easy.ndjson",
-      "sha256": "f2865d1b5f38582a44c9322f603d10b78c0fdf1eb9789a502ec914d978699993",
+      "sha256": "954693ef96c557a4cb254ad5c15c39c0a130a0f0f558ce907ba04363ac382b86",
       "coverage": {
         "start": "2017-08-13",
-        "end": "2026-09-18",
-        "days": 3324,
+        "end": "2026-12-24",
+        "days": 3421,
         "missing": []
       },
-      "total": 153862
+      "total": 168714
     },
     "detect-templating-language": {
       "status": "current",
@@ -403,14 +403,14 @@
       "firstPublishedDay": "2020-12-04",
       "availability": "available",
       "file": "packages/detect-templating-language.ndjson",
-      "sha256": "149716581c400eda722435d8222518d707b57622e3df031f615215c9144d7f05",
+      "sha256": "32083205dcb87724000aae001b0e0dad985812001e7836774d9ddf61c9436c48",
       "coverage": {
         "start": "2020-12-04",
-        "end": "2026-09-18",
-        "days": 2115,
+        "end": "2026-12-24",
+        "days": 2212,
         "missing": []
       },
-      "total": 30157
+      "total": 42101
     },
     "detergent": {
       "status": "current",
@@ -418,14 +418,14 @@
       "firstPublishedDay": "2015-11-11",
       "availability": "available",
       "file": "packages/detergent.ndjson",
-      "sha256": "29dd7db3a562839eb1518eab773644bf02a9ecdd08d3719e254c15eff4029340",
+      "sha256": "3d81de552f0fbd54223db3032e9107a3f7bfd200adc165912f93d70f81e29108",
       "coverage": {
         "start": "2015-11-11",
-        "end": "2026-09-18",
-        "days": 3965,
+        "end": "2026-12-24",
+        "days": 4062,
         "missing": []
       },
-      "total": 167188
+      "total": 206060
     },
     "easy-replace": {
       "status": "current",
@@ -433,14 +433,14 @@
       "firstPublishedDay": "2016-08-25",
       "availability": "available",
       "file": "packages/easy-replace.ndjson",
-      "sha256": "dad862c52b167b5950b19243ca1ad8d644265a4a9b0a840d8471698aecd8d148",
+      "sha256": "6f1742280aafd25779f2716dd303b4c36a76e75931fa77624af15a841c88a6e3",
       "coverage": {
         "start": "2016-08-25",
-        "end": "2026-09-18",
-        "days": 3677,
+        "end": "2026-12-24",
+        "days": 3774,
         "missing": []
       },
-      "total": 67040
+      "total": 70149
     },
     "edit-package-json": {
       "status": "current",
@@ -448,14 +448,14 @@
       "firstPublishedDay": "2019-09-23",
       "availability": "available",
       "file": "packages/edit-package-json.ndjson",
-      "sha256": "ce77f5f6fe6c381c3bf56c664d5cb92c2c8e57fccb105d43218d89b6204e5ee5",
+      "sha256": "f3a0c2ff14682599d41f29f6dbe818167c0616218de2fd5a6ade6357e60b8028",
       "coverage": {
         "start": "2019-09-23",
-        "end": "2026-09-18",
-        "days": 2553,
+        "end": "2026-12-24",
+        "days": 2650,
         "missing": []
       },
-      "total": 385686
+      "total": 529941
     },
     "email-all-chars-within-ascii": {
       "status": "current",
@@ -463,14 +463,14 @@
       "firstPublishedDay": "2017-08-24",
       "availability": "available",
       "file": "packages/email-all-chars-within-ascii.ndjson",
-      "sha256": "1f81c8ad6f53b94a74b14fa097516cad519132c5e6202561d9c039d875c25255",
+      "sha256": "52e47e361191902f93fc8a16358dd9e559d5755a96525ef4fdb7ebae450e1b36",
       "coverage": {
         "start": "2017-08-24",
-        "end": "2026-09-18",
-        "days": 3313,
+        "end": "2026-12-24",
+        "days": 3410,
         "missing": []
       },
-      "total": 49379
+      "total": 53028
     },
     "email-all-chars-within-ascii-cli": {
       "status": "current",
@@ -478,14 +478,14 @@
       "firstPublishedDay": "2017-08-27",
       "availability": "available",
       "file": "packages/email-all-chars-within-ascii-cli.ndjson",
-      "sha256": "90c08131ec817ef1f0382cf2bcb9474c5e7ddbc7af2daa8a969e413eb736c8b6",
+      "sha256": "bc5396512e5ed363e286bdd489109dd65e8ddd3a388ed33775d500dbc752ef8f",
       "coverage": {
         "start": "2017-08-27",
-        "end": "2026-09-18",
-        "days": 3310,
+        "end": "2026-12-24",
+        "days": 3407,
         "missing": []
       },
-      "total": 54128
+      "total": 58749
     },
     "email-comb": {
       "status": "current",
@@ -493,14 +493,14 @@
       "firstPublishedDay": "2018-12-15",
       "availability": "available",
       "file": "packages/email-comb.ndjson",
-      "sha256": "04e5b0adbc370eb58a9dbf869fa01ebcfb15ab2768299e66c8987bdfaa4d241e",
+      "sha256": "94696ac5995c622541f4aeb0a5122a0b4602704a475c858534054370357434ea",
       "coverage": {
         "start": "2018-12-15",
-        "end": "2026-09-18",
-        "days": 2835,
+        "end": "2026-12-24",
+        "days": 2932,
         "missing": []
       },
-      "total": 5180268
+      "total": 6377717
     },
     "email-homey": {
       "status": "current",
@@ -508,14 +508,14 @@
       "firstPublishedDay": "2016-11-04",
       "availability": "available",
       "file": "packages/email-homey.ndjson",
-      "sha256": "936031fddcc04a0a46ed7c7b591152d64c0a561e63334244108ad1977e53fe3b",
+      "sha256": "3ea5225094e2fddf501e7b276c7345d18da5acfd9524c2022706795e6ce2c613",
       "coverage": {
         "start": "2016-11-04",
-        "end": "2026-09-18",
-        "days": 3606,
+        "end": "2026-12-24",
+        "days": 3703,
         "missing": []
       },
-      "total": 40214
+      "total": 42931
     },
     "emlint": {
       "status": "current",
@@ -523,14 +523,14 @@
       "firstPublishedDay": "2019-01-27",
       "availability": "available",
       "file": "packages/emlint.ndjson",
-      "sha256": "1418635946c6fef8941ef1ed85bc3574c0b77c0caea092331351200b63774cb8",
+      "sha256": "955ad36ce8093ac8f1d201828b5cd53a41cf510f86a5920ed495fc2b092a1188",
       "coverage": {
         "start": "2019-01-27",
-        "end": "2026-09-18",
-        "days": 2792,
+        "end": "2026-12-24",
+        "days": 2889,
         "missing": []
       },
-      "total": 57172
+      "total": 61764
     },
     "eslint-plugin-row-num": {
       "status": "current",
@@ -538,14 +538,14 @@
       "firstPublishedDay": "2019-12-09",
       "availability": "available",
       "file": "packages/eslint-plugin-row-num.ndjson",
-      "sha256": "860f612b295a5bcd678e89219e06b3a2f468bbb8f228bb007ad666145bc5d07a",
+      "sha256": "3e7ab38244902fe8327760a3053ab5177ed2cb2cac74bc76ca56c4a1b380e8be",
       "coverage": {
         "start": "2019-12-09",
-        "end": "2026-09-18",
-        "days": 2476,
+        "end": "2026-12-24",
+        "days": 2573,
         "missing": []
       },
-      "total": 26592
+      "total": 28465
     },
     "eslint-plugin-test-num": {
       "status": "current",
@@ -553,14 +553,14 @@
       "firstPublishedDay": "2020-05-06",
       "availability": "available",
       "file": "packages/eslint-plugin-test-num.ndjson",
-      "sha256": "9e857bf4e950012f9e6961d6651465fa676ef39dffdb6972c23433121a895ef3",
+      "sha256": "22eb0eaed83c804ddeb86b5f1bc9e508eb1e507e86c62b4884ae1118c8d9ae8e",
       "coverage": {
         "start": "2020-05-06",
-        "end": "2026-09-18",
-        "days": 2327,
+        "end": "2026-12-24",
+        "days": 2424,
         "missing": []
       },
-      "total": 18016
+      "total": 19526
     },
     "extract-search-index": {
       "status": "current",
@@ -568,14 +568,14 @@
       "firstPublishedDay": "2022-05-17",
       "availability": "available",
       "file": "packages/extract-search-index.ndjson",
-      "sha256": "b4498cd8cee94d4c8270b5cdce4b58f24b78b62172c8ca9aa9739ae7b120f4a1",
+      "sha256": "32729f62c130a752230ea72da4ad01964227aca53267e7b7796d726445429dcc",
       "coverage": {
         "start": "2022-05-17",
-        "end": "2026-09-18",
-        "days": 1586,
+        "end": "2026-12-24",
+        "days": 1683,
         "missing": []
       },
-      "total": 12772
+      "total": 16044
     },
     "generate-atomic-css": {
       "status": "current",
@@ -583,14 +583,14 @@
       "firstPublishedDay": "2019-06-29",
       "availability": "available",
       "file": "packages/generate-atomic-css.ndjson",
-      "sha256": "77f0cff08686d569ccdad88ea60093efed4f816e010ad691c11da59f3e98e21c",
+      "sha256": "5f1141e2d7a03be184940b8ef26edfbd003c392d8080e6270a4512521d6998e3",
       "coverage": {
         "start": "2019-06-29",
-        "end": "2026-09-18",
-        "days": 2639,
+        "end": "2026-12-24",
+        "days": 2736,
         "missing": []
       },
-      "total": 35537
+      "total": 38781
     },
     "generate-atomic-css-cli": {
       "status": "current",
@@ -598,14 +598,14 @@
       "firstPublishedDay": "2019-07-19",
       "availability": "available",
       "file": "packages/generate-atomic-css-cli.ndjson",
-      "sha256": "4994c46cdb816d6b63a8de6acc2c6675a7720c1b35520f6cc2fd5824b626e2f4",
+      "sha256": "f8b9a2343b8d0994bc9dbb6536c4d5c0f706fed499742b1d1f5311a7c878e199",
       "coverage": {
         "start": "2019-07-19",
-        "end": "2026-09-18",
-        "days": 2619,
+        "end": "2026-12-24",
+        "days": 2716,
         "missing": []
       },
-      "total": 39012
+      "total": 44351
     },
     "gulp-email-remove-unused-css": {
       "status": "current",
@@ -613,14 +613,14 @@
       "firstPublishedDay": "2016-12-02",
       "availability": "available",
       "file": "packages/gulp-email-remove-unused-css.ndjson",
-      "sha256": "709767d469801791f743ed392463749be21ab8519fdf0c25a904aebfd5ed30fe",
+      "sha256": "5e0ab060583e28d0d281ca40863e7d04c3e6c2d203c5dd68293aff7cd27cbd35",
       "coverage": {
         "start": "2016-12-02",
-        "end": "2026-09-18",
-        "days": 3578,
+        "end": "2026-12-24",
+        "days": 3675,
         "missing": []
       },
-      "total": 82493
+      "total": 86343
     },
     "helga": {
       "status": "current",
@@ -628,14 +628,14 @@
       "firstPublishedDay": "2019-06-17",
       "availability": "available",
       "file": "packages/helga.ndjson",
-      "sha256": "5ff54bd5990e03b314a9641a7deacb46cf2df21a201a666fb379f2cba471abbc",
+      "sha256": "3b7598dc62286716b928184d8d476cfb8c8a95d44862f0a70b3563735a302244",
       "coverage": {
         "start": "2019-06-17",
-        "end": "2026-09-18",
-        "days": 2651,
+        "end": "2026-12-24",
+        "days": 2748,
         "missing": []
       },
-      "total": 28599
+      "total": 30964
     },
     "html-all-known-attributes": {
       "status": "current",
@@ -643,14 +643,14 @@
       "firstPublishedDay": "2019-12-27",
       "availability": "available",
       "file": "packages/html-all-known-attributes.ndjson",
-      "sha256": "b5949c0c56a42862ea67880561c41177115d2d1f84bcda30286a98640e801773",
+      "sha256": "56c04ce9a969db8c11071d99ada88e7578c881f8912cf245f58990ad45ba49a0",
       "coverage": {
         "start": "2019-12-27",
-        "end": "2026-09-18",
-        "days": 2458,
+        "end": "2026-12-24",
+        "days": 2555,
         "missing": []
       },
-      "total": 411283
+      "total": 424511
     },
     "html-crush": {
       "status": "current",
@@ -658,14 +658,14 @@
       "firstPublishedDay": "2018-12-10",
       "availability": "available",
       "file": "packages/html-crush.ndjson",
-      "sha256": "b2e87b4c1c52584301db08749702b5a6b303e948f604f8c26afbf2c36d849ff5",
+      "sha256": "9b8774061e17d3962b1ca11ef3e907b17e76f52913df4bb91ba4938bed650824",
       "coverage": {
         "start": "2018-12-10",
-        "end": "2026-09-18",
-        "days": 2840,
+        "end": "2026-12-24",
+        "days": 2937,
         "missing": []
       },
-      "total": 5371751
+      "total": 6977390
     },
     "html-entities-not-email-friendly": {
       "status": "current",
@@ -673,14 +673,14 @@
       "firstPublishedDay": "2019-08-26",
       "availability": "available",
       "file": "packages/html-entities-not-email-friendly.ndjson",
-      "sha256": "7c0ce939e197d355e238aec8b5c2130cdc8725ec647f4515bd0bb235056c5a1b",
+      "sha256": "c08713aa0b91e1a7276c6c750bc0c323b48e3ee50d6871d78c5aa7d65686d7c8",
       "coverage": {
         "start": "2019-08-26",
-        "end": "2026-09-18",
-        "days": 2581,
+        "end": "2026-12-24",
+        "days": 2678,
         "missing": []
       },
-      "total": 77296
+      "total": 108799
     },
     "html-entity-codec": {
       "status": "current",
@@ -688,14 +688,14 @@
       "firstPublishedDay": "2026-09-05",
       "availability": "available",
       "file": "packages/html-entity-codec.ndjson",
-      "sha256": "f1e4bfca408a27b9ffcbd619c6ff220d05ff1af2489b0ecb31c03190e2ac2c59",
+      "sha256": "6e38351082e85ccb416cd3fd6fabf1e3f62f0e0a543874d86ed21a8d0682ac32",
       "coverage": {
         "start": "2026-09-05",
-        "end": "2026-09-18",
-        "days": 14,
+        "end": "2026-12-24",
+        "days": 111,
         "missing": []
       },
-      "total": 23529
+      "total": 2323212
     },
     "is-char-suitable-for-html-attr-name": {
       "status": "current",
@@ -703,14 +703,14 @@
       "firstPublishedDay": "2020-04-13",
       "availability": "available",
       "file": "packages/is-char-suitable-for-html-attr-name.ndjson",
-      "sha256": "dc5a99169ebc6fc5a7c5226877b707b01074d35002063d246d212c9f46adfc21",
+      "sha256": "ccd6a02e8469b5f3661eff90534dd641b3a555fa68027aae3cae322f1c053d89",
       "coverage": {
         "start": "2020-04-13",
-        "end": "2026-09-18",
-        "days": 2350,
+        "end": "2026-12-24",
+        "days": 2447,
         "missing": []
       },
-      "total": 88611
+      "total": 102044
     },
     "is-html-attribute-closing": {
       "status": "current",
@@ -718,14 +718,14 @@
       "firstPublishedDay": "2020-04-13",
       "availability": "available",
       "file": "packages/is-html-attribute-closing.ndjson",
-      "sha256": "b0e1185f022e8137ff749e5f558922e59115319e9953a34c8c076bf01e50062f",
+      "sha256": "d6d5336b70bf2e28e91828c90ba03602b6442def6e4b1e00262904e52dde561f",
       "coverage": {
         "start": "2020-04-13",
-        "end": "2026-09-18",
-        "days": 2350,
+        "end": "2026-12-24",
+        "days": 2447,
         "missing": []
       },
-      "total": 94728
+      "total": 108812
     },
     "is-html-tag-opening": {
       "status": "current",
@@ -733,14 +733,14 @@
       "firstPublishedDay": "2019-11-02",
       "availability": "available",
       "file": "packages/is-html-tag-opening.ndjson",
-      "sha256": "7549ebcbb6b555d8fbeace7c3baf2e6a3779ac446f18ddf2bc3f013ce490990c",
+      "sha256": "93dbb4622ce97fe73d81b3c69ad5a29f86f010ceafebf5ae88bf6ea90b904c9c",
       "coverage": {
         "start": "2019-11-02",
-        "end": "2026-09-18",
-        "days": 2513,
+        "end": "2026-12-24",
+        "days": 2610,
         "missing": []
       },
-      "total": 434370
+      "total": 451165
     },
     "is-language-code": {
       "status": "current",
@@ -748,14 +748,14 @@
       "firstPublishedDay": "2020-01-05",
       "availability": "available",
       "file": "packages/is-language-code.ndjson",
-      "sha256": "e304e4d54dc701ac45e4815f5d09347d03004fc90e22481443877a2481a0f756",
+      "sha256": "f38064b17a79c96c2d0df0d3ae3d46a281cffebdb7e68308811d7d950013eb5f",
       "coverage": {
         "start": "2020-01-05",
-        "end": "2026-09-18",
-        "days": 2449,
+        "end": "2026-12-24",
+        "days": 2546,
         "missing": []
       },
-      "total": 53920693
+      "total": 65066065
     },
     "is-media-descriptor": {
       "status": "current",
@@ -763,14 +763,14 @@
       "firstPublishedDay": "2020-01-05",
       "availability": "available",
       "file": "packages/is-media-descriptor.ndjson",
-      "sha256": "acd10f3f303ba83e1028749955434afa1dc845238ec8d5066ddb27a20ad735ea",
+      "sha256": "97e0b3c2f23aaed900fa742632825f54ff9c0fa0716bc8c01d1fe8a39514a9be",
       "coverage": {
         "start": "2020-01-05",
-        "end": "2026-09-18",
-        "days": 2449,
+        "end": "2026-12-24",
+        "days": 2546,
         "missing": []
       },
-      "total": 23847
+      "total": 26680
     },
     "is-relative-uri": {
       "status": "current",
@@ -778,14 +778,14 @@
       "firstPublishedDay": "2020-01-11",
       "availability": "available",
       "file": "packages/is-relative-uri.ndjson",
-      "sha256": "566f8d945df6373aded6a9b6c84c00d4489508bdba8de90c64e98acc567b3e8b",
+      "sha256": "fe0e1e78d17395eaf987ad5c0566849ace8eda4521745887f7187048c47d6a2c",
       "coverage": {
         "start": "2020-01-11",
-        "end": "2026-09-18",
-        "days": 2443,
+        "end": "2026-12-24",
+        "days": 2540,
         "missing": []
       },
-      "total": 26309
+      "total": 29708
     },
     "js-row-num": {
       "status": "current",
@@ -793,14 +793,14 @@
       "firstPublishedDay": "2018-07-11",
       "availability": "available",
       "file": "packages/js-row-num.ndjson",
-      "sha256": "e4cc047e7b1779d41102efdc10803be2f2330d644fe5949e2d8fdeaa2dd0c415",
+      "sha256": "74867bcb9f2c2f284558ba5d140dfb5487b3f58a4ec838d9d8acfe5294bd5a90",
       "coverage": {
         "start": "2018-07-11",
-        "end": "2026-09-18",
-        "days": 2992,
+        "end": "2026-12-24",
+        "days": 3089,
         "missing": []
       },
-      "total": 55829
+      "total": 60780
     },
     "js-row-num-cli": {
       "status": "current",
@@ -808,14 +808,14 @@
       "firstPublishedDay": "2018-07-12",
       "availability": "available",
       "file": "packages/js-row-num-cli.ndjson",
-      "sha256": "b30383f19e5a2d5f1bcbb7852891e155e28320d3204ddbe7af0dd62caef48828",
+      "sha256": "9641680191efcd99d737b20572b52f66fec3c565db00c8026673435781367430",
       "coverage": {
         "start": "2018-07-12",
-        "end": "2026-09-18",
-        "days": 2991,
+        "end": "2026-12-24",
+        "days": 3088,
         "missing": []
       },
-      "total": 56988
+      "total": 62093
     },
     "json-comb": {
       "status": "current",
@@ -823,14 +823,14 @@
       "firstPublishedDay": "2017-12-12",
       "availability": "available",
       "file": "packages/json-comb.ndjson",
-      "sha256": "2abba2177060cdc48b0054129490657e506c360a83edaa3efc0fc5f3a6591204",
+      "sha256": "dae3903be7f6e175c2d67327f4a85f6b770d1ac7479cc68ddd83e0b1f96d5f2d",
       "coverage": {
         "start": "2017-12-12",
-        "end": "2026-09-18",
-        "days": 3203,
+        "end": "2026-12-24",
+        "days": 3300,
         "missing": []
       },
-      "total": 62982
+      "total": 69402
     },
     "json-comb-core": {
       "status": "current",
@@ -838,14 +838,14 @@
       "firstPublishedDay": "2017-03-18",
       "availability": "available",
       "file": "packages/json-comb-core.ndjson",
-      "sha256": "85ba132f18c519c6e17e38838d558c15853cd3c01c2bdc2fa175d5248783302f",
+      "sha256": "d5d2f05caa2e0ef8fa58d83175304cd784538b33c62a6d196aec0afffe27c1bb",
       "coverage": {
         "start": "2017-03-18",
-        "end": "2026-09-18",
-        "days": 3472,
+        "end": "2026-12-24",
+        "days": 3569,
         "missing": []
       },
-      "total": 86320
+      "total": 92687
     },
     "json-sort-cli": {
       "status": "current",
@@ -853,14 +853,14 @@
       "firstPublishedDay": "2017-10-12",
       "availability": "available",
       "file": "packages/json-sort-cli.ndjson",
-      "sha256": "41814e1d93bf7444ee849197562cadfacf37d2b85f7f3ad6d93fe8e694ffc6a8",
+      "sha256": "01050e6345f465912291a49e7500680ab6216cc6edd9e35d51abd4952b68c6db",
       "coverage": {
         "start": "2017-10-12",
-        "end": "2026-09-18",
-        "days": 3264,
+        "end": "2026-12-24",
+        "days": 3361,
         "missing": []
       },
-      "total": 3947718
+      "total": 4281479
     },
     "json-variables": {
       "status": "current",
@@ -868,14 +868,14 @@
       "firstPublishedDay": "2017-03-28",
       "availability": "available",
       "file": "packages/json-variables.ndjson",
-      "sha256": "35c218f82570ca739a89249e8b2ffe6697c15815c8f73fc53ab361eeeac1b75f",
+      "sha256": "3bb0cc05bf3e010235acc9f652f0fe187d75dbe7be393daf8eb481b064836bb1",
       "coverage": {
         "start": "2017-03-28",
-        "end": "2026-09-18",
-        "days": 3462,
+        "end": "2026-12-24",
+        "days": 3559,
         "missing": []
       },
-      "total": 1281239
+      "total": 1304541
     },
     "lect": {
       "status": "current",
@@ -883,14 +883,14 @@
       "firstPublishedDay": "2017-12-07",
       "availability": "available",
       "file": "packages/lect.ndjson",
-      "sha256": "6cff7bf84b0f87a06ec5c2a189352a9b3f8630bd57dc421993163093caf53fd3",
+      "sha256": "a689b703718f559376b290c133a241a4384bf9b30fed92564c15a3efb0e3e744",
       "coverage": {
         "start": "2017-12-07",
-        "end": "2026-09-18",
-        "days": 3208,
+        "end": "2026-12-24",
+        "days": 3305,
         "missing": []
       },
-      "total": 44628
+      "total": 48708
     },
     "lerna-clean-changelogs": {
       "status": "current",
@@ -898,14 +898,14 @@
       "firstPublishedDay": "2019-01-20",
       "availability": "available",
       "file": "packages/lerna-clean-changelogs.ndjson",
-      "sha256": "63ac64bc5dff307531bc4f781d9b3ead7ad8f750f9d001a722b03cca990be347",
+      "sha256": "766fcecbcfdcaf8cd9c3ca48718e88615a474fa96f78eb0b08c073431fc151aa",
       "coverage": {
         "start": "2019-01-20",
-        "end": "2026-09-18",
-        "days": 2799,
+        "end": "2026-12-24",
+        "days": 2896,
         "missing": []
       },
-      "total": 182628
+      "total": 197873
     },
     "lerna-clean-changelogs-cli": {
       "status": "current",
@@ -913,14 +913,14 @@
       "firstPublishedDay": "2019-01-20",
       "availability": "available",
       "file": "packages/lerna-clean-changelogs-cli.ndjson",
-      "sha256": "0a0e551d6a69dde7b45247397e51ac9b1f12195f0d45889c58c1a4568a56b2f0",
+      "sha256": "fbe4119bc58f1c4803ad2123c792ff35fbdf1fb8d0e16eb4dc6a7f2550ad2ac7",
       "coverage": {
         "start": "2019-01-20",
-        "end": "2026-09-18",
-        "days": 2799,
+        "end": "2026-12-24",
+        "days": 2896,
         "missing": []
       },
-      "total": 187904
+      "total": 203515
     },
     "lerna-link-dep": {
       "status": "current",
@@ -928,14 +928,14 @@
       "firstPublishedDay": "2019-08-15",
       "availability": "available",
       "file": "packages/lerna-link-dep.ndjson",
-      "sha256": "2102297c3f091651e8694dd3fad38749a78d235680d97f7ac8247f2bea4472f8",
+      "sha256": "319539f190f6fed1b0e36d2a43fe106c89ebc9c50287511be928bc0233c1f78a",
       "coverage": {
         "start": "2019-08-15",
-        "end": "2026-09-18",
-        "days": 2592,
+        "end": "2026-12-24",
+        "days": 2689,
         "missing": []
       },
-      "total": 26259
+      "total": 28050
     },
     "line-column-mini": {
       "status": "current",
@@ -943,14 +943,14 @@
       "firstPublishedDay": "2021-01-23",
       "availability": "available",
       "file": "packages/line-column-mini.ndjson",
-      "sha256": "25e8999a3f100594c90f7f98ceebe42c42a1bc5d48c056d7d6aba58407ab0f1b",
+      "sha256": "e01925ae8c1efa8e20807f2f53017bda7e24432a2c64f922d82b5d110631d78e",
       "coverage": {
         "start": "2021-01-23",
-        "end": "2026-09-18",
-        "days": 2065,
+        "end": "2026-12-24",
+        "days": 2162,
         "missing": []
       },
-      "total": 12265
+      "total": 13601
     },
     "object-all-values-equal-to": {
       "status": "current",
@@ -958,14 +958,14 @@
       "firstPublishedDay": "2017-12-13",
       "availability": "available",
       "file": "packages/object-all-values-equal-to.ndjson",
-      "sha256": "1d8e4cdda6216c363d8c777715122bbcbf75f34b5e89f6f37ff28340d09bee44",
+      "sha256": "f237824ebfe3f2d7fbb1ec6bc0df4e282331a492acd3953aaf27c903a43de136",
       "coverage": {
         "start": "2017-12-13",
-        "end": "2026-09-18",
-        "days": 3202,
+        "end": "2026-12-24",
+        "days": 3299,
         "missing": []
       },
-      "total": 127926
+      "total": 134420
     },
     "object-boolean-combinations": {
       "status": "current",
@@ -973,14 +973,14 @@
       "firstPublishedDay": "2015-12-14",
       "availability": "available",
       "file": "packages/object-boolean-combinations.ndjson",
-      "sha256": "bd08265a4304b09aa24f3159f17a9b66b94227baf3c4ea25e2ff8e9b28287d78",
+      "sha256": "99d3f42e493a8fe482fcaa121e55b91805c2b49f5c5f68e2558d276ebd6d9b40",
       "coverage": {
         "start": "2015-12-14",
-        "end": "2026-09-18",
-        "days": 3932,
+        "end": "2026-12-24",
+        "days": 4029,
         "missing": []
       },
-      "total": 4849643
+      "total": 5899649
     },
     "object-delete-key": {
       "status": "current",
@@ -988,14 +988,14 @@
       "firstPublishedDay": "2017-10-23",
       "availability": "available",
       "file": "packages/object-delete-key.ndjson",
-      "sha256": "8d75cb4b39a77437c603e4119a2da02c9d6b1fef6efe6372b8770baf0b72ab41",
+      "sha256": "cb6f74a02ce3363c63b3983c0a7ae56753757756fc421145c575b81486faaf16",
       "coverage": {
         "start": "2017-10-23",
-        "end": "2026-09-18",
-        "days": 3253,
+        "end": "2026-12-24",
+        "days": 3350,
         "missing": []
       },
-      "total": 383428
+      "total": 411145
     },
     "object-fill-missing-keys": {
       "status": "current",
@@ -1003,14 +1003,14 @@
       "firstPublishedDay": "2016-12-05",
       "availability": "available",
       "file": "packages/object-fill-missing-keys.ndjson",
-      "sha256": "9feafe4071d6fab6fb658a06ac24ef2b5c4f8452799fbbc39b32d24f2d247f6c",
+      "sha256": "e33a36431cc9059763f31cb6265860e60bdc49264ff8658e1d899e3ccc2ddaad",
       "coverage": {
         "start": "2016-12-05",
-        "end": "2026-09-18",
-        "days": 3575,
+        "end": "2026-12-24",
+        "days": 3672,
         "missing": []
       },
-      "total": 148666
+      "total": 155913
     },
     "object-flatten-all-arrays": {
       "status": "current",
@@ -1018,14 +1018,14 @@
       "firstPublishedDay": "2016-12-03",
       "availability": "available",
       "file": "packages/object-flatten-all-arrays.ndjson",
-      "sha256": "f96e3209aa7e80c1275a3a5ce86c909610052c64e9b2ba002fde453848f532e9",
+      "sha256": "e1fc676eab484d78c1648d9af08b065fe479b082ea5f84bdc8ba27f5ef437aad",
       "coverage": {
         "start": "2016-12-03",
-        "end": "2026-09-18",
-        "days": 3577,
+        "end": "2026-12-24",
+        "days": 3674,
         "missing": []
       },
-      "total": 73629
+      "total": 77764
     },
     "object-flatten-referencing": {
       "status": "current",
@@ -1033,14 +1033,14 @@
       "firstPublishedDay": "2017-04-03",
       "availability": "available",
       "file": "packages/object-flatten-referencing.ndjson",
-      "sha256": "b020fff77e24567fa5846b9ec60b89968396270e7bc4f97ed42de5bfb0b41ffe",
+      "sha256": "b690574fa4bff1a9e8c50979d3d559859bdd760c364fadb77d1feb7d967c9acf",
       "coverage": {
         "start": "2017-04-03",
-        "end": "2026-09-18",
-        "days": 3456,
+        "end": "2026-12-24",
+        "days": 3553,
         "missing": []
       },
-      "total": 52409
+      "total": 56373
     },
     "object-merge-advanced": {
       "status": "current",
@@ -1048,14 +1048,14 @@
       "firstPublishedDay": "2016-12-05",
       "availability": "available",
       "file": "packages/object-merge-advanced.ndjson",
-      "sha256": "d8c67bc507982835db4aff1524633e6c193b569d7f84d2754caadd50133b7c46",
+      "sha256": "f6750bd11e194399a0ae14870a287c3c0631156f94f71f475f8310d3a3bddb64",
       "coverage": {
         "start": "2016-12-05",
-        "end": "2026-09-18",
-        "days": 3575,
+        "end": "2026-12-24",
+        "days": 3672,
         "missing": []
       },
-      "total": 1319585
+      "total": 1500571
     },
     "object-no-new-keys": {
       "status": "current",
@@ -1063,14 +1063,14 @@
       "firstPublishedDay": "2017-05-15",
       "availability": "available",
       "file": "packages/object-no-new-keys.ndjson",
-      "sha256": "c75aff57ce30aebae2ac7f2faa169af022e5a655e8455a15daa43889dc07e3de",
+      "sha256": "df415198becf625c102394ba8e9aef941a5ed4bd774b64964ba98f3d8915b7ee",
       "coverage": {
         "start": "2017-05-15",
-        "end": "2026-09-18",
-        "days": 3414,
+        "end": "2026-12-24",
+        "days": 3511,
         "missing": []
       },
-      "total": 67951
+      "total": 72177
     },
     "object-set-all-values-to": {
       "status": "current",
@@ -1078,14 +1078,14 @@
       "firstPublishedDay": "2016-12-02",
       "availability": "available",
       "file": "packages/object-set-all-values-to.ndjson",
-      "sha256": "cddcc89d6764c1035c77deb89eb342cf8d73bbe9b7cf9e487b3d68dc779032ae",
+      "sha256": "5cf3f6ae87149678dce27565efbbe905f7a61ecf40bb7ee865ebb54682bca4bc",
       "coverage": {
         "start": "2016-12-02",
-        "end": "2026-09-18",
-        "days": 3578,
+        "end": "2026-12-24",
+        "days": 3675,
         "missing": []
       },
-      "total": 69736
+      "total": 75463
     },
     "perf-ref": {
       "status": "current",
@@ -1093,14 +1093,14 @@
       "firstPublishedDay": "2021-11-08",
       "availability": "available",
       "file": "packages/perf-ref.ndjson",
-      "sha256": "3f00350e261a8a0868bf2d5ddeb5b9310c5195326ee2fcfb8fb70fb7c0fd691f",
+      "sha256": "54f01949b5392dd6a04cfa99179deb12b57c3b1a5b3b0d031cb5d29d0201417c",
       "coverage": {
         "start": "2021-11-08",
-        "end": "2026-09-18",
-        "days": 1776,
+        "end": "2026-12-24",
+        "days": 1873,
         "missing": []
       },
-      "total": 2414
+      "total": 4152
     },
     "ranges-apply": {
       "status": "current",
@@ -1108,14 +1108,14 @@
       "firstPublishedDay": "2018-06-18",
       "availability": "available",
       "file": "packages/ranges-apply.ndjson",
-      "sha256": "be6f7ccc6f2c4c244d299f8c7236f40ea1e3ae6c24b70e26fd552afcebdc4db4",
+      "sha256": "5304bf313e1344d7c2a1ee77d5d9ebcf3692120bb14b2df07acdb198f916791b",
       "coverage": {
         "start": "2018-06-18",
-        "end": "2026-09-18",
-        "days": 3015,
+        "end": "2026-12-24",
+        "days": 3112,
         "missing": []
       },
-      "total": 35397882
+      "total": 43380549
     },
     "ranges-crop": {
       "status": "current",
@@ -1123,14 +1123,14 @@
       "firstPublishedDay": "2018-08-17",
       "availability": "available",
       "file": "packages/ranges-crop.ndjson",
-      "sha256": "e0368e4d4e116dc16c50191eaa791d866f512e6203eaa2bde4d6a68c3ed21d28",
+      "sha256": "a123079bcc6a9a277e5191f1907d58f199a5ad5e39bca96015458e320c3aef0d",
       "coverage": {
         "start": "2018-08-17",
-        "end": "2026-09-18",
-        "days": 2955,
+        "end": "2026-12-24",
+        "days": 3052,
         "missing": []
       },
-      "total": 191071
+      "total": 227273
     },
     "ranges-invert": {
       "status": "current",
@@ -1138,14 +1138,14 @@
       "firstPublishedDay": "2018-06-10",
       "availability": "available",
       "file": "packages/ranges-invert.ndjson",
-      "sha256": "f6988159048ea0b09b8cb6971a52320dd922bced606971dc16da12bebdf80bec",
+      "sha256": "a37502fb43d85c5120d0f794009f0e986ab5e5c09017696dcdee11b690a11dc8",
       "coverage": {
         "start": "2018-06-10",
-        "end": "2026-09-18",
-        "days": 3023,
+        "end": "2026-12-24",
+        "days": 3120,
         "missing": []
       },
-      "total": 183188
+      "total": 218925
     },
     "ranges-is-index-within": {
       "status": "current",
@@ -1153,14 +1153,14 @@
       "firstPublishedDay": "2017-09-13",
       "availability": "available",
       "file": "packages/ranges-is-index-within.ndjson",
-      "sha256": "126efc7e3aae6d91d891f916d1ca3b43e4c0207d4179fe914a8593e99785a439",
+      "sha256": "4100837a522273dd5b11fbb80693793e1ddd99de49292216009880dfb989a4bc",
       "coverage": {
         "start": "2017-09-13",
-        "end": "2026-09-18",
-        "days": 3293,
+        "end": "2026-12-24",
+        "days": 3390,
         "missing": []
       },
-      "total": 83063
+      "total": 86761
     },
     "ranges-merge": {
       "status": "current",
@@ -1168,14 +1168,14 @@
       "firstPublishedDay": "2017-09-18",
       "availability": "available",
       "file": "packages/ranges-merge.ndjson",
-      "sha256": "a4f0121660d5e1216ab49d55ad44dd06d6de96a3f0e94f058505bdeb4aa3d510",
+      "sha256": "19767b654c7d7d5c4d1c06bf476bde0b7905a42dae5eac91900ea33a44bb8707",
       "coverage": {
         "start": "2017-09-18",
-        "end": "2026-09-18",
-        "days": 3288,
+        "end": "2026-12-24",
+        "days": 3385,
         "missing": []
       },
-      "total": 35841168
+      "total": 43769744
     },
     "ranges-offset": {
       "status": "current",
@@ -1183,14 +1183,14 @@
       "firstPublishedDay": "2020-11-02",
       "availability": "available",
       "file": "packages/ranges-offset.ndjson",
-      "sha256": "f88a6e644335a475f016da7ff0a251bb7b8c02d30359c19434c1275dd614ed2d",
+      "sha256": "f81eca161de8992c406b4e60634d940b1ec51dbe8c2fde3436bc83dab72c242c",
       "coverage": {
         "start": "2020-11-02",
-        "end": "2026-09-18",
-        "days": 2147,
+        "end": "2026-12-24",
+        "days": 2244,
         "missing": []
       },
-      "total": 17942
+      "total": 19032
     },
     "ranges-process-outside": {
       "status": "current",
@@ -1198,14 +1198,14 @@
       "firstPublishedDay": "2019-01-27",
       "availability": "available",
       "file": "packages/ranges-process-outside.ndjson",
-      "sha256": "b99eea831b7f00d512a86b2178e135e2bdb4392ce50aefa119bfd4e6ae31ceaa",
+      "sha256": "61cbad18b47626de33792e9b37af8c0b31127dea284375a60f343261ab73f079",
       "coverage": {
         "start": "2019-01-27",
-        "end": "2026-09-18",
-        "days": 2792,
+        "end": "2026-12-24",
+        "days": 2889,
         "missing": []
       },
-      "total": 95779
+      "total": 127970
     },
     "ranges-push": {
       "status": "current",
@@ -1213,14 +1213,14 @@
       "firstPublishedDay": "2018-06-18",
       "availability": "available",
       "file": "packages/ranges-push.ndjson",
-      "sha256": "e6d277cf74ae94bd3efe10e19e4ce2d7ed880325b4566dd2aff71565bc4c69ee",
+      "sha256": "46a6883312df3bc8eccbf331e13c575e589353ef697a8f3583cec2a68b8a7d02",
       "coverage": {
         "start": "2018-06-18",
-        "end": "2026-09-18",
-        "days": 3015,
+        "end": "2026-12-24",
+        "days": 3112,
         "missing": []
       },
-      "total": 35300520
+      "total": 43277049
     },
     "ranges-sort": {
       "status": "current",
@@ -1228,14 +1228,14 @@
       "firstPublishedDay": "2017-09-11",
       "availability": "available",
       "file": "packages/ranges-sort.ndjson",
-      "sha256": "b0b33653569602dee9f5108b51fbbad96046d8fc5369dc9fd73309cd99c7a869",
+      "sha256": "de92b3cd896b1daee5eaf5d3b2b9299f44899b08cabc71a7e25cb413a313dbfc",
       "coverage": {
         "start": "2017-09-11",
-        "end": "2026-09-18",
-        "days": 3295,
+        "end": "2026-12-24",
+        "days": 3392,
         "missing": []
       },
-      "total": 35680701
+      "total": 43738940
     },
     "regex-empty-conditional-comments": {
       "status": "current",
@@ -1243,14 +1243,14 @@
       "firstPublishedDay": "2018-04-19",
       "availability": "available",
       "file": "packages/regex-empty-conditional-comments.ndjson",
-      "sha256": "621d3e58a0d3980d8c836a88c0dd84ea19f5ea90f4fa123e556cfc155ca15420",
+      "sha256": "ae3d7803929b3071a316c370769af56920a4f3c58a3c70a3dce6f08ec1315b9b",
       "coverage": {
         "start": "2018-04-19",
-        "end": "2026-09-18",
-        "days": 3075,
+        "end": "2026-12-24",
+        "days": 3172,
         "missing": []
       },
-      "total": 3504199
+      "total": 4437317
     },
     "regex-is-jinja-nunjucks": {
       "status": "current",
@@ -1258,14 +1258,14 @@
       "firstPublishedDay": "2020-12-04",
       "availability": "available",
       "file": "packages/regex-is-jinja-nunjucks.ndjson",
-      "sha256": "cd37e27b185058a36796f4771cbb83c8a08c2b194a1171c8c588dbde59397fc8",
+      "sha256": "4801ce4d2a624eecddce2f7a6737e6de6d3f4ad9fce86bdf400446e2b0b8190a",
       "coverage": {
         "start": "2020-12-04",
-        "end": "2026-09-18",
-        "days": 2115,
+        "end": "2026-12-24",
+        "days": 2212,
         "missing": []
       },
-      "total": 30330
+      "total": 42709
     },
     "regex-is-jsp": {
       "status": "current",
@@ -1273,14 +1273,14 @@
       "firstPublishedDay": "2020-12-04",
       "availability": "available",
       "file": "packages/regex-is-jsp.ndjson",
-      "sha256": "c15e460ccf594861739a828cafa3246633035232bd2661685d1beea896233864",
+      "sha256": "7bb6aee9038d7ddb51290709512295de743ddf92ee5f61df84bc488136680dd6",
       "coverage": {
         "start": "2020-12-04",
-        "end": "2026-09-18",
-        "days": 2115,
+        "end": "2026-12-24",
+        "days": 2212,
         "missing": []
       },
-      "total": 30261
+      "total": 42488
     },
     "regex-jinja-specific": {
       "status": "current",
@@ -1288,14 +1288,14 @@
       "firstPublishedDay": "2020-12-09",
       "availability": "available",
       "file": "packages/regex-jinja-specific.ndjson",
-      "sha256": "086f8aa600030a6e4588e176cf87f2c535658fba8785d1339d53d4522e15bb67",
+      "sha256": "0abe0e2bf378f507fda14b91d03b7bcb43924a1e85c97d90576a3d159dbabbf3",
       "coverage": {
         "start": "2020-12-09",
-        "end": "2026-09-18",
-        "days": 2110,
+        "end": "2026-12-24",
+        "days": 2207,
         "missing": []
       },
-      "total": 29690
+      "total": 41918
     },
     "rehype-responsive-tables": {
       "status": "current",
@@ -1303,14 +1303,14 @@
       "firstPublishedDay": "2022-09-27",
       "availability": "available",
       "file": "packages/rehype-responsive-tables.ndjson",
-      "sha256": "8de50430c72232436dac05bc5312199da6795e482406d139f2ceeb2597ca22ef",
+      "sha256": "c72594e503208d29b4ee722d035de28170b138958447eedf9a631e4fcb14b151",
       "coverage": {
         "start": "2022-09-27",
-        "end": "2026-09-18",
-        "days": 1453,
+        "end": "2026-12-24",
+        "days": 1550,
         "missing": []
       },
-      "total": 10534
+      "total": 15484
     },
     "remark-conventional-commit-changelog-timeline": {
       "status": "current",
@@ -1318,14 +1318,14 @@
       "firstPublishedDay": "2022-10-22",
       "availability": "available",
       "file": "packages/remark-conventional-commit-changelog-timeline.ndjson",
-      "sha256": "35f4af52f9d11bc1a16507dd8f108457abcd94db518600edf83080401d0233b9",
+      "sha256": "29137a3bbd3209ae813e77203627de6856137bdc110943a0475551b35d4b70a6",
       "coverage": {
         "start": "2022-10-22",
-        "end": "2026-09-18",
-        "days": 1428,
+        "end": "2026-12-24",
+        "days": 1525,
         "missing": []
       },
-      "total": 7614
+      "total": 8970
     },
     "remark-typography": {
       "status": "current",
@@ -1333,14 +1333,14 @@
       "firstPublishedDay": "2022-09-19",
       "availability": "available",
       "file": "packages/remark-typography.ndjson",
-      "sha256": "9e91730398c1ea19ac6c08139293b5b57251e01f9459f39c33f49230c0999fe4",
+      "sha256": "3abaefe23ba3ec84785474b0ccee80944256384fe49db51f7597a4d525c09c78",
       "coverage": {
         "start": "2022-09-19",
-        "end": "2026-09-18",
-        "days": 1461,
+        "end": "2026-12-24",
+        "days": 1558,
         "missing": []
       },
-      "total": 740740
+      "total": 1149051
     },
     "seo-editor": {
       "status": "current",
@@ -1348,14 +1348,14 @@
       "firstPublishedDay": "2022-08-29",
       "availability": "available",
       "file": "packages/seo-editor.ndjson",
-      "sha256": "657043077c4ced873c2b5a585d3515c31ca0b22aa268232a7ad97a8c0d5ae593",
+      "sha256": "bb52198436ef6eafbaf52f3672c7983eb5a893cb5603abaecf7273d2f4b0443e",
       "coverage": {
         "start": "2022-08-29",
-        "end": "2026-09-18",
-        "days": 1482,
+        "end": "2026-12-24",
+        "days": 1579,
         "missing": []
       },
-      "total": 5807
+      "total": 6593
     },
     "str-indexes-of-plus": {
       "status": "current",
@@ -1363,14 +1363,14 @@
       "firstPublishedDay": "2017-03-23",
       "availability": "available",
       "file": "packages/str-indexes-of-plus.ndjson",
-      "sha256": "0f0363272e68a86395fc4acf6af543c350e1ce8a34e9733f75faba18040e6c61",
+      "sha256": "42d7543ecedb937ad933798e7e9a8f112b23ea86e02939538fe80d03fac4f249",
       "coverage": {
         "start": "2017-03-23",
-        "end": "2026-09-18",
-        "days": 3467,
+        "end": "2026-12-24",
+        "days": 3564,
         "missing": []
       },
-      "total": 41344
+      "total": 44394
     },
     "string-apostrophes": {
       "status": "current",
@@ -1378,14 +1378,14 @@
       "firstPublishedDay": "2019-09-11",
       "availability": "available",
       "file": "packages/string-apostrophes.ndjson",
-      "sha256": "3f1b0872f7c0a3b92a652b08e9aba48c06404189004ec45e816c146998e390ab",
+      "sha256": "978a2c39da356981ef0a03e30ca809e0e5343302c6e6dd79bc8ed3a28bdf7871",
       "coverage": {
         "start": "2019-09-11",
-        "end": "2026-09-18",
-        "days": 2565,
+        "end": "2026-12-24",
+        "days": 2662,
         "missing": []
       },
-      "total": 119177
+      "total": 469193
     },
     "string-bionic-split": {
       "status": "current",
@@ -1393,14 +1393,14 @@
       "firstPublishedDay": "2022-05-24",
       "availability": "available",
       "file": "packages/string-bionic-split.ndjson",
-      "sha256": "455c000018a36b6e47a43f148d67a6ba950de2b0d2429a6f6ef60df6c0680795",
+      "sha256": "86959235ef7cf6bec9e22d95558de3c964cc5dbe84a3145e67603f5b3b55d161",
       "coverage": {
         "start": "2022-05-24",
-        "end": "2026-09-18",
-        "days": 1579,
+        "end": "2026-12-24",
+        "days": 1676,
         "missing": []
       },
-      "total": 4681
+      "total": 5214
     },
     "string-character-is-astral-surrogate": {
       "status": "current",
@@ -1408,14 +1408,14 @@
       "firstPublishedDay": "2018-03-04",
       "availability": "available",
       "file": "packages/string-character-is-astral-surrogate.ndjson",
-      "sha256": "b02bca8bfa115f8b382831fdea0729cc9198ae565fcbf484dd06b38773906329",
+      "sha256": "94a245db1ba2ac6d10c451ac86c9ef7a15add425edae28f121b9df3ec15aaf45",
       "coverage": {
         "start": "2018-03-04",
-        "end": "2026-09-18",
-        "days": 3121,
+        "end": "2026-12-24",
+        "days": 3218,
         "missing": []
       },
-      "total": 7230915
+      "total": 8336171
     },
     "string-collapse-leading-whitespace": {
       "status": "current",
@@ -1423,14 +1423,14 @@
       "firstPublishedDay": "2018-01-18",
       "availability": "available",
       "file": "packages/string-collapse-leading-whitespace.ndjson",
-      "sha256": "6f1251619fa7cdf3c99a8c36a84b206f744716b0a01855017abfe9eedc9e2564",
+      "sha256": "9cf9bf97de5a7b8fe113e324643064f358435751290b02e64ef5715572622032",
       "coverage": {
         "start": "2018-01-18",
-        "end": "2026-09-18",
-        "days": 3166,
+        "end": "2026-12-24",
+        "days": 3263,
         "missing": []
       },
-      "total": 35249771
+      "total": 43253393
     },
     "string-collapse-white-space": {
       "status": "current",
@@ -1438,14 +1438,14 @@
       "firstPublishedDay": "2017-09-02",
       "availability": "available",
       "file": "packages/string-collapse-white-space.ndjson",
-      "sha256": "52ffd11c39ad81d6e677464ccf2c1de2a01e1349efc691f42e09d96e3003187d",
+      "sha256": "a886dcb3494ad05a9e2d956691ee7e65d79c96aeef84c5372d542abad2df5bac",
       "coverage": {
         "start": "2017-09-02",
-        "end": "2026-09-18",
-        "days": 3304,
+        "end": "2026-12-24",
+        "days": 3401,
         "missing": []
       },
-      "total": 313568
+      "total": 363823
     },
     "string-dashes": {
       "status": "current",
@@ -1453,14 +1453,14 @@
       "firstPublishedDay": "2022-12-26",
       "availability": "available",
       "file": "packages/string-dashes.ndjson",
-      "sha256": "846a891e98b2c4475351b2ef56977641701115e066eb4836542f75711f41e9fc",
+      "sha256": "1f059fe5e103e0170ec7576b4f7a577fa066207078e6b2528979fab5ab01a676",
       "coverage": {
         "start": "2022-12-26",
-        "end": "2026-09-18",
-        "days": 1363,
+        "end": "2026-12-24",
+        "days": 1460,
         "missing": []
       },
-      "total": 39088
+      "total": 361602
     },
     "string-extract-class-names": {
       "status": "current",
@@ -1468,14 +1468,14 @@
       "firstPublishedDay": "2016-10-21",
       "availability": "available",
       "file": "packages/string-extract-class-names.ndjson",
-      "sha256": "b7f76d454262c35b06ded1a4f2ec5fe11300babf4f99ff98294132a7ad1247fb",
+      "sha256": "66206d197282a155f8a5170db3edc7023910bb2b1bfe703d98451e36b074e88d",
       "coverage": {
         "start": "2016-10-21",
-        "end": "2026-09-18",
-        "days": 3620,
+        "end": "2026-12-24",
+        "days": 3717,
         "missing": []
       },
-      "total": 3697980
+      "total": 4689594
     },
     "string-find-heads-tails": {
       "status": "current",
@@ -1483,14 +1483,14 @@
       "firstPublishedDay": "2017-12-25",
       "availability": "available",
       "file": "packages/string-find-heads-tails.ndjson",
-      "sha256": "cdc894d15c8006409c5cfbb6f8df32959da1c2e8f9046b62448f3adfbcc69e5e",
+      "sha256": "d2eab221c27f8a1d926b44a09cf34a02f8643e8742aede71ea2989d339b0326b",
       "coverage": {
         "start": "2017-12-25",
-        "end": "2026-09-18",
-        "days": 3190,
+        "end": "2026-12-24",
+        "days": 3287,
         "missing": []
       },
-      "total": 1259582
+      "total": 1281041
     },
     "string-find-malformed": {
       "status": "current",
@@ -1498,14 +1498,14 @@
       "firstPublishedDay": "2020-03-16",
       "availability": "available",
       "file": "packages/string-find-malformed.ndjson",
-      "sha256": "eb8e7cb0ea0a21e5a082963570733d887f099c688695a19c838ff3c15f19737b",
+      "sha256": "490e3dd0b8f009e21c1e2cbeb623cc2aa6cacf3bdf3f5d5b4fdfaf22f1e9b86b",
       "coverage": {
         "start": "2020-03-16",
-        "end": "2026-09-18",
-        "days": 2378,
+        "end": "2026-12-24",
+        "days": 2475,
         "missing": []
       },
-      "total": 24321
+      "total": 27263
     },
     "string-fix-broken-named-entities": {
       "status": "current",
@@ -1513,14 +1513,14 @@
       "firstPublishedDay": "2018-08-29",
       "availability": "available",
       "file": "packages/string-fix-broken-named-entities.ndjson",
-      "sha256": "6ad173cbd7f5d26209d882873973b92a675d1147309288904b80fea4bad32f23",
+      "sha256": "4c26951d57820564e9104821e12e66242efd873760ea9f55d30b287a7a71c248",
       "coverage": {
         "start": "2018-08-29",
-        "end": "2026-09-18",
-        "days": 2943,
+        "end": "2026-12-24",
+        "days": 3040,
         "missing": []
       },
-      "total": 107916
+      "total": 141121
     },
     "string-left-right": {
       "status": "current",
@@ -1528,14 +1528,14 @@
       "firstPublishedDay": "2019-03-04",
       "availability": "available",
       "file": "packages/string-left-right.ndjson",
-      "sha256": "4e4994976c5793271b43bc663ad80996fd9686ded3cbe89e1fc3b6767fe28121",
+      "sha256": "242ba1a6fee62054c6f942f21b79d2656ae0e91d5a13910533f3578fc61f129b",
       "coverage": {
         "start": "2019-03-04",
-        "end": "2026-09-18",
-        "days": 2756,
+        "end": "2026-12-24",
+        "days": 2853,
         "missing": []
       },
-      "total": 33973174
+      "total": 41985658
     },
     "string-match-left-right": {
       "status": "current",
@@ -1543,14 +1543,14 @@
       "firstPublishedDay": "2017-10-28",
       "availability": "available",
       "file": "packages/string-match-left-right.ndjson",
-      "sha256": "511016bc44351c18f9d66917c4054ea64b6fcd5a2593f64e6a480bf2b73835a4",
+      "sha256": "a6a52ac0eb5134025b30e1d19a6649fcaebd751433bf13df024079095c0a00af",
       "coverage": {
         "start": "2017-10-28",
-        "end": "2026-09-18",
-        "days": 3248,
+        "end": "2026-12-24",
+        "days": 3345,
         "missing": []
       },
-      "total": 7337573
+      "total": 9027390
     },
     "string-overlap-one-on-another": {
       "status": "current",
@@ -1558,14 +1558,14 @@
       "firstPublishedDay": "2018-08-16",
       "availability": "available",
       "file": "packages/string-overlap-one-on-another.ndjson",
-      "sha256": "e3305d2f4a9367bef48ea8ef50644def8dbbef0becffa9dd97d3ce6c4ccedc1e",
+      "sha256": "a096e9aae26a34d2f499014aadee035fbaea538e940a6698e84cdd6ebfc10356",
       "coverage": {
         "start": "2018-08-16",
-        "end": "2026-09-18",
-        "days": 2956,
+        "end": "2026-12-24",
+        "days": 3053,
         "missing": []
       },
-      "total": 33709
+      "total": 35698
     },
     "string-process-comma-separated": {
       "status": "current",
@@ -1573,14 +1573,14 @@
       "firstPublishedDay": "2019-12-27",
       "availability": "available",
       "file": "packages/string-process-comma-separated.ndjson",
-      "sha256": "517c12f215709453d3bfa4d174f35330d4a283165bbb0d04a5a27346fd6bcc96",
+      "sha256": "7592ac14f903d83664e89140e9f2e5d07bed19123fa7b83a4c7132e71a45f457",
       "coverage": {
         "start": "2019-12-27",
-        "end": "2026-09-18",
-        "days": 2458,
+        "end": "2026-12-24",
+        "days": 2555,
         "missing": []
       },
-      "total": 19135
+      "total": 21713
     },
     "string-range-expander": {
       "status": "current",
@@ -1588,14 +1588,14 @@
       "firstPublishedDay": "2018-09-11",
       "availability": "available",
       "file": "packages/string-range-expander.ndjson",
-      "sha256": "87d8c20f44da1a3080350bc3f34bfd002ca554cc2d275ff46243142b261d5c02",
+      "sha256": "6527e85b01289ca58ecbf77209f97ee46bdce2b498204a6d0aa57bb3f5e2fad5",
       "coverage": {
         "start": "2018-09-11",
-        "end": "2026-09-18",
-        "days": 2930,
+        "end": "2026-12-24",
+        "days": 3027,
         "missing": []
       },
-      "total": 5906096
+      "total": 7553210
     },
     "string-remove-duplicate-heads-tails": {
       "status": "current",
@@ -1603,14 +1603,14 @@
       "firstPublishedDay": "2018-01-19",
       "availability": "available",
       "file": "packages/string-remove-duplicate-heads-tails.ndjson",
-      "sha256": "d201adbacc539a98008e4f9770b5905271c483d392bae20d17b8d40302525cc8",
+      "sha256": "23b950bac96f5d3c125809c3da0354dedd1ec13b201df37976f1e86e0625b1ce",
       "coverage": {
         "start": "2018-01-19",
-        "end": "2026-09-18",
-        "days": 3165,
+        "end": "2026-12-24",
+        "days": 3262,
         "missing": []
       },
-      "total": 1261058
+      "total": 1281384
     },
     "string-remove-thousand-separators": {
       "status": "current",
@@ -1618,14 +1618,14 @@
       "firstPublishedDay": "2017-08-15",
       "availability": "available",
       "file": "packages/string-remove-thousand-separators.ndjson",
-      "sha256": "cc8f9d3536973690e0c3385220298eaa63bfdaa17355f0b3fa84385e28437d63",
+      "sha256": "991f61e19b011bd9a34697db34465abd42c45069299d20ea689916a83d91038f",
       "coverage": {
         "start": "2017-08-15",
-        "end": "2026-09-18",
-        "days": 3322,
+        "end": "2026-12-24",
+        "days": 3419,
         "missing": []
       },
-      "total": 181134
+      "total": 199836
     },
     "string-remove-widows": {
       "status": "current",
@@ -1633,14 +1633,14 @@
       "firstPublishedDay": "2019-08-08",
       "availability": "available",
       "file": "packages/string-remove-widows.ndjson",
-      "sha256": "0708647d3f149f97678a174aa3e87a60ab3aa85a106866e2cbfb2ea81c57340d",
+      "sha256": "0a79e1ecdc88c81b7cee1eb859e88e7d87acbd9ce40b50a51fea3ffb29f9a1ae",
       "coverage": {
         "start": "2019-08-08",
-        "end": "2026-09-18",
-        "days": 2599,
+        "end": "2026-12-24",
+        "days": 2696,
         "missing": []
       },
-      "total": 2016465
+      "total": 2615099
     },
     "string-strip-html": {
       "status": "current",
@@ -1648,14 +1648,14 @@
       "firstPublishedDay": "2017-11-27",
       "availability": "available",
       "file": "packages/string-strip-html.ndjson",
-      "sha256": "cc4fbdc2f02b2f9b8184a94bdcc35e53efa9e4c18adf1d67f20828fd798b8066",
+      "sha256": "8899dc5454d11eb8419e3021df13d70b32b7b07ee0f5fb87e002af3a669e201e",
       "coverage": {
         "start": "2017-11-27",
-        "end": "2026-09-18",
-        "days": 3218,
+        "end": "2026-12-24",
+        "days": 3315,
         "missing": []
       },
-      "total": 42808030
+      "total": 51823424
     },
     "string-trim-spaces-only": {
       "status": "current",
@@ -1663,14 +1663,14 @@
       "firstPublishedDay": "2018-02-13",
       "availability": "available",
       "file": "packages/string-trim-spaces-only.ndjson",
-      "sha256": "76d5cdce23d93de55fba360a640fab241b29d63d32696934fb4a78021479c903",
+      "sha256": "bdda0fc969a61388f5b16528e7f74ac2190d69df787c9082c71c11a04098da5e",
       "coverage": {
         "start": "2018-02-13",
-        "end": "2026-09-18",
-        "days": 3140,
+        "end": "2026-12-24",
+        "days": 3237,
         "missing": []
       },
-      "total": 34695886
+      "total": 39362171
     },
     "string-truncator": {
       "status": "current",
@@ -1678,14 +1678,14 @@
       "firstPublishedDay": "2022-06-16",
       "availability": "available",
       "file": "packages/string-truncator.ndjson",
-      "sha256": "87e73391b7fdc2bddf27bde7d8278fdee211da2cfb19563d1ed6e141fe8da6ef",
+      "sha256": "68c7b5a487f7076f310580650a894dc4dc8ce93895f51c744926cd9719aa197d",
       "coverage": {
         "start": "2022-06-16",
-        "end": "2026-09-18",
-        "days": 1556,
+        "end": "2026-12-24",
+        "days": 1653,
         "missing": []
       },
-      "total": 5843
+      "total": 6576
     },
     "string-typo-match": {
       "status": "current",
@@ -1693,14 +1693,14 @@
       "firstPublishedDay": "2026-09-05",
       "availability": "available",
       "file": "packages/string-typo-match.ndjson",
-      "sha256": "2f8430df2f652299b14b70fd55cef030a1f379ad9aa843c52abf7841f9faf421",
+      "sha256": "7797faf1a277e173c08f2ea89972b00569ded4204eff243799e301c3cfc27708",
       "coverage": {
         "start": "2026-09-05",
-        "end": "2026-09-18",
-        "days": 14,
+        "end": "2026-12-24",
+        "days": 111,
         "missing": []
       },
-      "total": 396
+      "total": 1175
     },
     "string-uglify": {
       "status": "current",
@@ -1708,14 +1708,14 @@
       "firstPublishedDay": "2019-06-21",
       "availability": "available",
       "file": "packages/string-uglify.ndjson",
-      "sha256": "d4ec1e930229ab661ffcc4d0ae9168bba785af86b3093f47c66e9b5abd39c5c0",
+      "sha256": "1635c92967d9e586645cabfdce46092977bd0e4b6fdc9fad27b1db8f8b86a1b8",
       "coverage": {
         "start": "2019-06-21",
-        "end": "2026-09-18",
-        "days": 2647,
+        "end": "2026-12-24",
+        "days": 2744,
         "missing": []
       },
-      "total": 3504897
+      "total": 4430029
     },
     "string-unfancy": {
       "status": "current",
@@ -1723,14 +1723,14 @@
       "firstPublishedDay": "2017-06-26",
       "availability": "available",
       "file": "packages/string-unfancy.ndjson",
-      "sha256": "0f02aed07b84a1f9a489d37446131db9c647c0cf0dd7d497a3182398462d2790",
+      "sha256": "96145e0af9659730f2b35818032261f122593d7a160384898e0eea70612696f6",
       "coverage": {
         "start": "2017-06-26",
-        "end": "2026-09-18",
-        "days": 3372,
+        "end": "2026-12-24",
+        "days": 3469,
         "missing": []
       },
-      "total": 519930
+      "total": 524763
     },
     "stristri": {
       "status": "current",
@@ -1738,14 +1738,14 @@
       "firstPublishedDay": "2020-12-06",
       "availability": "available",
       "file": "packages/stristri.ndjson",
-      "sha256": "3ef5a15d6ccd107849b346124382645711b1c70c7e868646b05b4d586ce1844f",
+      "sha256": "1c3502444533e7e490ffe00be83f62bb7537ce7ce2e1b5bf218e83edd0d8a172",
       "coverage": {
         "start": "2020-12-06",
-        "end": "2026-09-18",
-        "days": 2113,
+        "end": "2026-12-24",
+        "days": 2210,
         "missing": []
       },
-      "total": 37015
+      "total": 49612
     },
     "tap-parse-string-to-object": {
       "status": "current",
@@ -1753,14 +1753,14 @@
       "firstPublishedDay": "2019-12-09",
       "availability": "available",
       "file": "packages/tap-parse-string-to-object.ndjson",
-      "sha256": "e31e26f391a51db15ea6923193e8124dc065022beddabed86c70fe98e56e3110",
+      "sha256": "2ac021c971bd29b07e3fa1c277d194568cce76d0b94aea3cb54b123104cc31fd",
       "coverage": {
         "start": "2019-12-09",
-        "end": "2026-09-18",
-        "days": 2476,
+        "end": "2026-12-24",
+        "days": 2573,
         "missing": []
       },
-      "total": 20301
+      "total": 22327
     },
     "test-mixer": {
       "status": "current",
@@ -1768,14 +1768,14 @@
       "firstPublishedDay": "2020-12-06",
       "availability": "available",
       "file": "packages/test-mixer.ndjson",
-      "sha256": "0edaa1556a50b8f1e3f5141aae83c656e0addcfa83f0bfd8c8bc94cff88fb4a1",
+      "sha256": "815d5ac328c9744c4dd4dd6bf81dab3d5f1a595aaa9576b6009121331d07ef29",
       "coverage": {
         "start": "2020-12-06",
-        "end": "2026-09-18",
-        "days": 2113,
+        "end": "2026-12-24",
+        "days": 2210,
         "missing": []
       },
-      "total": 4728700
+      "total": 5784337
     },
     "tsd-extract": {
       "status": "current",
@@ -1783,14 +1783,14 @@
       "firstPublishedDay": "2022-03-21",
       "availability": "available",
       "file": "packages/tsd-extract.ndjson",
-      "sha256": "76435ba3c4773bc6cbf9cda3fa78b03fcfc649a17e51ccf3aa866e82844c94cd",
+      "sha256": "b32ca1fdcd396338bac9eb84e643e8fe88abdfcac8f18e29752021f78c823b4f",
       "coverage": {
         "start": "2022-03-21",
-        "end": "2026-09-18",
-        "days": 1643,
+        "end": "2026-12-24",
+        "days": 1740,
         "missing": []
       },
-      "total": 11527
+      "total": 13503
     },
     "tsd-extract-noesm": {
       "status": "current",
@@ -1798,14 +1798,14 @@
       "firstPublishedDay": "2022-04-06",
       "availability": "available",
       "file": "packages/tsd-extract-noesm.ndjson",
-      "sha256": "4d520b9ec8bb3157a65b28c8eb2282a972b5fb08107b505c53cf65594cd55a27",
+      "sha256": "e0fe40d6ee11e96b069eeca6818cb8e0b884803c966b6ae284c52294199a60f7",
       "coverage": {
         "start": "2022-04-06",
-        "end": "2026-09-18",
-        "days": 1627,
+        "end": "2026-12-24",
+        "days": 1724,
         "missing": []
       },
-      "total": 1729
+      "total": 2017
     },
     "update-versions": {
       "status": "current",
@@ -1813,14 +1813,14 @@
       "firstPublishedDay": "2019-01-27",
       "availability": "available",
       "file": "packages/update-versions.ndjson",
-      "sha256": "f5e42cda7055eff2f48dd934f69618dea953cf15d6dae8dc30c0d5a336967dab",
+      "sha256": "8fdf142a66e45ce225211e11be3ca30b43043b6cb584e1fff0d27102d8cbafaf",
       "coverage": {
         "start": "2019-01-27",
-        "end": "2026-09-18",
-        "days": 2792,
+        "end": "2026-12-24",
+        "days": 2889,
         "missing": []
       },
-      "total": 56104
+      "total": 61824
     },
     "util-array-object-or-both": {
       "status": "current",
@@ -1828,14 +1828,14 @@
       "firstPublishedDay": "2017-06-14",
       "availability": "available",
       "file": "packages/util-array-object-or-both.ndjson",
-      "sha256": "726208fbccc29c4483a73e2a4efeeb2c160ce526a5cf0c562edb0423dfb5a23e",
+      "sha256": "a4d6611eb810bc4f4f0a0d1b990745f0fc808e5ea8b3b77d203972eea9a54632",
       "coverage": {
         "start": "2017-06-14",
-        "end": "2026-09-18",
-        "days": 3384,
+        "end": "2026-12-24",
+        "days": 3481,
         "missing": []
       },
-      "total": 403240
+      "total": 434225
     },
     "util-nonempty": {
       "status": "current",
@@ -1843,14 +1843,14 @@
       "firstPublishedDay": "2016-12-23",
       "availability": "available",
       "file": "packages/util-nonempty.ndjson",
-      "sha256": "c8153c27d44d03c29aa3c63a95c86aa25e40d3f96c39d9b5efcca3c18becd10f",
+      "sha256": "ccce9fadb24213eed6606b460b851414baf465610958a7140b3dded86be62894",
       "coverage": {
         "start": "2016-12-23",
-        "end": "2026-09-18",
-        "days": 3557,
+        "end": "2026-12-24",
+        "days": 3654,
         "missing": []
       },
-      "total": 1315711
+      "total": 1499491
     }
   },
   "anomalies": [
@@ -1966,496 +1966,14 @@
       "day": "2025-10-17",
       "kind": "suspected-shared-zero",
       "packages": [
+        "array-of-arrays-sort-by-col",
         "helga",
         "lerna-link-dep",
         "string-overlap-one-on-another"
       ]
-    },
-    {
-      "day": "2025-10-18",
-      "kind": "suspected-shared-zero",
-      "packages": [
-        "arrayiffy-if-string",
-        "codsen-utils",
-        "object-boolean-combinations",
-        "string-uglify",
-        "util-nonempty"
-      ]
-    },
-    {
-      "day": "2025-10-19",
-      "kind": "suspected-shared-zero",
-      "packages": [
-        "array-pull-all-with-glob",
-        "ranges-push",
-        "string-left-right",
-        "string-trim-spaces-only"
-      ]
-    },
-    {
-      "day": "2025-10-21",
-      "kind": "suspected-shared-zero",
-      "packages": [
-        "arrayiffy-if-string",
-        "codsen-utils",
-        "color-shorthand-hex-to-six-digit",
-        "edit-package-json",
-        "json-variables",
-        "object-boolean-combinations",
-        "object-merge-advanced",
-        "ranges-apply",
-        "string-collapse-leading-whitespace",
-        "string-collapse-white-space",
-        "string-extract-class-names",
-        "string-range-expander",
-        "string-strip-html",
-        "string-uglify",
-        "test-mixer"
-      ]
-    },
-    {
-      "day": "2026-05-09",
-      "kind": "suspected-shared-zero",
-      "packages": [
-        "array-pull-all-with-glob",
-        "ranges-push",
-        "string-character-is-astral-surrogate",
-        "string-left-right",
-        "string-trim-spaces-only"
-      ]
-    },
-    {
-      "day": "2026-05-13",
-      "kind": "suspected-shared-zero",
-      "packages": [
-        "array-pull-all-with-glob",
-        "ast-compare",
-        "ast-get-values-by-key",
-        "ranges-push",
-        "string-remove-widows"
-      ]
-    },
-    {
-      "day": "2026-06-03",
-      "kind": "suspected-shared-zero",
-      "packages": [
-        "ast-contains-only-empty-space",
-        "edit-package-json",
-        "json-variables",
-        "object-boolean-combinations",
-        "ranges-apply",
-        "ranges-crop",
-        "regex-empty-conditional-comments",
-        "string-collapse-leading-whitespace",
-        "string-match-left-right",
-        "string-remove-thousand-separators",
-        "string-strip-html",
-        "string-uglify",
-        "util-array-object-or-both"
-      ]
-    },
-    {
-      "day": "2026-06-04",
-      "kind": "suspected-shared-zero",
-      "packages": [
-        "arrayiffy-if-string",
-        "color-shorthand-hex-to-six-digit",
-        "detergent",
-        "is-language-code",
-        "json-sort-cli",
-        "ranges-sort",
-        "string-collapse-white-space",
-        "string-range-expander"
-      ]
-    },
-    {
-      "day": "2026-06-05",
-      "kind": "suspected-shared-zero",
-      "packages": [
-        "array-includes-with-glob",
-        "array-pull-all-with-glob",
-        "check-types-mini",
-        "email-comb",
-        "html-crush",
-        "ranges-merge",
-        "ranges-push",
-        "remark-typography",
-        "string-remove-widows"
-      ]
-    },
-    {
-      "day": "2026-06-25",
-      "kind": "suspected-shared-zero",
-      "packages": [
-        "ast-contains-only-empty-space",
-        "check-types-mini",
-        "ranges-crop",
-        "string-character-is-astral-surrogate",
-        "string-find-heads-tails",
-        "string-left-right",
-        "string-trim-spaces-only",
-        "util-nonempty"
-      ]
-    },
-    {
-      "day": "2026-07-01",
-      "kind": "suspected-shared-zero",
-      "packages": [
-        "all-named-html-entities",
-        "ranges-process-outside",
-        "remark-typography",
-        "string-apostrophes",
-        "string-extract-class-names"
-      ]
-    },
-    {
-      "day": "2026-07-09",
-      "kind": "suspected-shared-zero",
-      "packages": [
-        "arrayiffy-if-string",
-        "ast-contains-only-empty-space",
-        "ast-monkey",
-        "ast-monkey-util",
-        "codsen-utils",
-        "color-shorthand-hex-to-six-digit",
-        "csv-split-easy",
-        "detect-templating-language",
-        "detergent",
-        "edit-package-json",
-        "is-char-suitable-for-html-attr-name",
-        "is-html-attribute-closing",
-        "is-html-tag-opening",
-        "is-language-code",
-        "json-sort-cli",
-        "json-variables",
-        "object-delete-key",
-        "object-merge-advanced",
-        "ranges-crop",
-        "ranges-sort",
-        "regex-empty-conditional-comments",
-        "string-collapse-leading-whitespace",
-        "string-collapse-white-space",
-        "string-extract-class-names",
-        "string-find-heads-tails",
-        "string-fix-broken-named-entities",
-        "string-match-left-right",
-        "string-range-expander",
-        "string-strip-html",
-        "stristri",
-        "test-mixer",
-        "util-array-object-or-both",
-        "util-nonempty"
-      ]
-    },
-    {
-      "day": "2026-07-12",
-      "kind": "suspected-shared-zero",
-      "packages": [
-        "array-includes-with-glob",
-        "array-pull-all-with-glob",
-        "arrayiffy-if-string",
-        "ast-get-values-by-key",
-        "ast-monkey-util",
-        "codsen-utils",
-        "color-shorthand-hex-to-six-digit",
-        "email-comb",
-        "html-crush",
-        "is-html-tag-opening",
-        "is-language-code",
-        "json-sort-cli",
-        "json-variables",
-        "object-boolean-combinations",
-        "object-merge-advanced",
-        "ranges-apply",
-        "ranges-merge",
-        "ranges-push",
-        "ranges-sort",
-        "regex-empty-conditional-comments",
-        "remark-typography",
-        "string-character-is-astral-surrogate",
-        "string-collapse-leading-whitespace",
-        "string-extract-class-names",
-        "string-find-heads-tails",
-        "string-left-right",
-        "string-match-left-right",
-        "string-range-expander",
-        "string-remove-duplicate-heads-tails",
-        "string-remove-thousand-separators",
-        "string-remove-widows",
-        "string-strip-html",
-        "string-trim-spaces-only",
-        "string-uglify",
-        "test-mixer",
-        "util-nonempty"
-      ]
-    },
-    {
-      "day": "2026-07-26",
-      "kind": "suspected-shared-zero",
-      "packages": [
-        "ast-contains-only-empty-space",
-        "ast-monkey-util",
-        "csv-split-easy",
-        "edit-package-json",
-        "lerna-clean-changelogs",
-        "object-all-values-equal-to",
-        "object-merge-advanced",
-        "regex-empty-conditional-comments",
-        "string-collapse-leading-whitespace",
-        "string-match-left-right",
-        "string-strip-html",
-        "test-mixer",
-        "util-array-object-or-both",
-        "util-nonempty"
-      ]
-    },
-    {
-      "day": "2026-08-11",
-      "kind": "suspected-shared-zero",
-      "packages": [
-        "ast-compare",
-        "ast-monkey",
-        "detergent",
-        "is-html-tag-opening",
-        "is-language-code",
-        "json-sort-cli",
-        "object-boolean-combinations",
-        "ranges-apply",
-        "ranges-sort",
-        "util-nonempty"
-      ]
-    },
-    {
-      "day": "2026-08-14",
-      "kind": "suspected-shared-zero",
-      "packages": [
-        "array-includes-with-glob",
-        "array-pull-all-with-glob",
-        "arrayiffy-if-string",
-        "ast-monkey-util",
-        "codsen-utils",
-        "color-shorthand-hex-to-six-digit",
-        "edit-package-json",
-        "email-comb",
-        "html-crush",
-        "is-language-code",
-        "json-sort-cli",
-        "object-boolean-combinations",
-        "object-merge-advanced",
-        "ranges-apply",
-        "ranges-merge",
-        "ranges-push",
-        "ranges-sort",
-        "regex-empty-conditional-comments",
-        "remark-typography",
-        "string-character-is-astral-surrogate",
-        "string-collapse-leading-whitespace",
-        "string-extract-class-names",
-        "string-left-right",
-        "string-match-left-right",
-        "string-range-expander",
-        "string-remove-widows",
-        "string-strip-html",
-        "string-trim-spaces-only",
-        "string-uglify",
-        "test-mixer",
-        "util-nonempty"
-      ]
-    },
-    {
-      "day": "2026-08-31",
-      "kind": "suspected-shared-zero",
-      "packages": [
-        "codsen-glob",
-        "string-dashes",
-        "string-extract-class-names"
-      ]
-    },
-    {
-      "day": "2026-09-03",
-      "kind": "suspected-shared-zero",
-      "packages": [
-        "array-includes-with-glob",
-        "array-pull-all-with-glob",
-        "arrayiffy-if-string",
-        "ast-compare",
-        "ast-contains-only-empty-space",
-        "ast-get-values-by-key",
-        "ast-monkey",
-        "ast-monkey-util",
-        "codsen-format-diagnostic-value",
-        "codsen-tokenizer",
-        "color-shorthand-hex-to-six-digit",
-        "csv-split-easy",
-        "detect-templating-language",
-        "detergent",
-        "edit-package-json",
-        "email-comb",
-        "html-all-known-attributes",
-        "html-crush",
-        "html-entities-not-email-friendly",
-        "is-html-attribute-closing",
-        "is-html-tag-opening",
-        "is-language-code",
-        "json-comb",
-        "json-sort-cli",
-        "json-variables",
-        "lerna-clean-changelogs-cli",
-        "object-boolean-combinations",
-        "object-merge-advanced",
-        "ranges-apply",
-        "ranges-crop",
-        "ranges-merge",
-        "ranges-process-outside",
-        "ranges-push",
-        "ranges-sort",
-        "regex-empty-conditional-comments",
-        "regex-is-jsp",
-        "regex-jinja-specific",
-        "remark-typography",
-        "string-apostrophes",
-        "string-collapse-leading-whitespace",
-        "string-collapse-white-space",
-        "string-dashes",
-        "string-extract-class-names",
-        "string-find-heads-tails",
-        "string-fix-broken-named-entities",
-        "string-match-left-right",
-        "string-range-expander",
-        "string-remove-duplicate-heads-tails",
-        "string-remove-thousand-separators",
-        "string-remove-widows",
-        "string-strip-html",
-        "string-uglify",
-        "stristri",
-        "test-mixer",
-        "util-array-object-or-both"
-      ]
-    },
-    {
-      "day": "2026-09-15",
-      "kind": "suspected-shared-zero",
-      "packages": [
-        "all-named-html-entities",
-        "array-includes-with-glob",
-        "array-pull-all-with-glob",
-        "arrayiffy-if-string",
-        "ast-compare",
-        "ast-get-values-by-key",
-        "ast-is-empty",
-        "ast-monkey",
-        "ast-monkey-util",
-        "check-types-mini",
-        "codsen-format-diagnostic-value",
-        "codsen-glob",
-        "codsen-utils",
-        "color-shorthand-hex-to-six-digit",
-        "csv-split-easy",
-        "detergent",
-        "edit-package-json",
-        "email-comb",
-        "html-crush",
-        "html-entities-not-email-friendly",
-        "html-entity-codec",
-        "is-language-code",
-        "json-sort-cli",
-        "json-variables",
-        "object-boolean-combinations",
-        "object-merge-advanced",
-        "ranges-apply",
-        "ranges-crop",
-        "ranges-invert",
-        "ranges-merge",
-        "ranges-process-outside",
-        "ranges-push",
-        "ranges-sort",
-        "regex-empty-conditional-comments",
-        "remark-typography",
-        "string-apostrophes",
-        "string-character-is-astral-surrogate",
-        "string-collapse-leading-whitespace",
-        "string-collapse-white-space",
-        "string-dashes",
-        "string-extract-class-names",
-        "string-find-heads-tails",
-        "string-fix-broken-named-entities",
-        "string-left-right",
-        "string-match-left-right",
-        "string-range-expander",
-        "string-remove-duplicate-heads-tails",
-        "string-remove-thousand-separators",
-        "string-remove-widows",
-        "string-strip-html",
-        "string-trim-spaces-only",
-        "string-uglify",
-        "test-mixer",
-        "util-nonempty"
-      ]
-    },
-    {
-      "day": "2026-09-17",
-      "kind": "suspected-shared-zero",
-      "packages": [
-        "all-named-html-entities",
-        "array-includes-with-glob",
-        "array-pull-all-with-glob",
-        "arrayiffy-if-string",
-        "ast-compare",
-        "ast-get-values-by-key",
-        "ast-is-empty",
-        "ast-monkey",
-        "ast-monkey-util",
-        "check-types-mini",
-        "codsen-format-diagnostic-value",
-        "codsen-glob",
-        "codsen-utils",
-        "color-shorthand-hex-to-six-digit",
-        "csv-split-easy",
-        "detergent",
-        "edit-package-json",
-        "email-comb",
-        "html-crush",
-        "html-entities-not-email-friendly",
-        "html-entity-codec",
-        "is-language-code",
-        "json-sort-cli",
-        "json-variables",
-        "object-boolean-combinations",
-        "object-delete-key",
-        "object-merge-advanced",
-        "ranges-apply",
-        "ranges-crop",
-        "ranges-invert",
-        "ranges-merge",
-        "ranges-process-outside",
-        "ranges-push",
-        "ranges-sort",
-        "regex-empty-conditional-comments",
-        "remark-typography",
-        "string-apostrophes",
-        "string-character-is-astral-surrogate",
-        "string-collapse-leading-whitespace",
-        "string-collapse-white-space",
-        "string-dashes",
-        "string-extract-class-names",
-        "string-find-heads-tails",
-        "string-fix-broken-named-entities",
-        "string-left-right",
-        "string-match-left-right",
-        "string-range-expander",
-        "string-remove-duplicate-heads-tails",
-        "string-remove-thousand-separators",
-        "string-remove-widows",
-        "string-strip-html",
-        "string-trim-spaces-only",
-        "string-uglify",
-        "test-mixer",
-        "util-array-object-or-both",
-        "util-nonempty"
-      ]
     }
   ],
   "retiredRevision": "88468912b2456fa5ea61dd1deca33e64346047a8ca23e63abdcc63f7c71a2087",
-  "revision": "04bc3dbe658f61a414ca3cd404d4626aa5bc2fdcbfd65e1c76b94059dc3401de",
-  "updatedAt": "2026-09-20T09:32:13.080Z"
+  "revision": "05eaa74de149c7258a6fd85f75c30726fdd8237492f030ad54e9ea4522b977b0",
+  "updatedAt": "2026-12-26T00:50:31.023Z"
 }

@@ -45,8 +45,8 @@ a:focus{outline:2px solid #007c78}
 <circle cx="703.5555555555555" cy="192.67126390497276" r="4" fill="white" stroke="#007c78" stroke-width="2"><title>2023: Download share of the top fifth 94.8%; provisional because the archive flags suspected zeros</title></circle>
 <line x1="703.5555555555555" y1="192.67126390497276" x2="791.7777777777777" y2="186.52612963898653" stroke="#007c78" stroke-width="2.5"/>
 <circle cx="791.7777777777777" cy="186.52612963898653" r="4" fill="#007c78" stroke="#007c78" stroke-width="2"><title>2024: Download share of the top fifth 97.3%</title></circle>
-<line x1="791.7777777777777" y1="186.52612963898653" x2="880" y2="187.34013444829122" stroke="#007c78" stroke-width="2.5"/>
-<circle cx="880" cy="187.34013444829122" r="4" fill="white" stroke="#007c78" stroke-width="2"><title>2025: Download share of the top fifth 97.0%; provisional because the archive flags suspected zeros</title></circle>
+<line x1="791.7777777777777" y1="186.52612963898653" x2="880" y2="187.3606908356026" stroke="#007c78" stroke-width="2.5"/>
+<circle cx="880" cy="187.3606908356026" r="4" fill="white" stroke="#007c78" stroke-width="2"><title>2025: Download share of the top fifth 97.0%; provisional because the archive flags suspected zeros</title></circle>
 <line x1="454" y1="145" x2="479" y2="145" stroke="#b86619" stroke-width="3"/>
 <text x="488" y="149" font-size="12" fill="#526a73" >Package share needed to reach 80%</text>
 <circle cx="86" cy="415.0975609756098" r="4" fill="#b86619" stroke="#b86619" stroke-width="2"><title>2016: Package share needed to reach 80% 3.3%</title></circle>
