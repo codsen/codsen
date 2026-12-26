@@ -7,8 +7,8 @@ export const interdeps = [
   },
   {
     "name": "array-includes-with-glob",
-    "tarballSizeBytes": 13339,
-    "unpackedSizeBytes": 35742,
+    "tarballSizeBytes": 13285,
+    "unpackedSizeBytes": 35653,
     "imports": [
       "codsen-utils"
     ]
@@ -62,8 +62,8 @@ export const interdeps = [
   },
   {
     "name": "ast-monkey",
-    "tarballSizeBytes": 41554,
-    "unpackedSizeBytes": 132380,
+    "tarballSizeBytes": 41583,
+    "unpackedSizeBytes": 132428,
     "imports": [
       "ast-compare",
       "check-types-mini",
