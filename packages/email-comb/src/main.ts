@@ -1701,7 +1701,8 @@ function comb(str: string, opts?: InputOpts | null): Res {
     const rawTextStarts = rawTextRanges.keys();
     let nextRawTextAt = rawTextStarts.next().value ?? len;
 
-    stepOuter: for (let i = 0; i < len; i++) {
+    let i = 0;
+    stepOuter: for (; i < len; i++) {
       if (i >= nextRawTextAt) {
         while (i > nextRawTextAt) {
           nextRawTextAt = rawTextStarts.next().value ?? len;
