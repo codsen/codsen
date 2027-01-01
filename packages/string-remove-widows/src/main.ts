@@ -543,7 +543,8 @@ function removeWidows(str: string, opts?: Partial<Opts>): Res {
     );
 
   // iterate the string
-  for (let i = 0; i <= len; i++) {
+  let i = 0;
+  for (; i <= len; i++) {
     //
     //
     //
