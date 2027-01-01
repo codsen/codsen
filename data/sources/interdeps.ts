@@ -565,7 +565,7 @@ export const interdeps = [
   },
   {
     "name": "remark-typography",
-    "tarballSizeBytes": 7198,
+    "tarballSizeBytes": 7194,
     "unpackedSizeBytes": 17540,
     "imports": [
       "codsen-utils",

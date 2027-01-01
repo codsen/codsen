@@ -5842,7 +5842,7 @@ export const packageJSONData = {
     },
     "dependencies": {
       "@types/hast": "^3.0.5",
-      "unified": "^11.0.5",
+      "unified": "^11.0.6",
       "unist-util-visit": "^5.2.0"
     },
     "devDependencies": {
@@ -6025,8 +6025,8 @@ export const packageJSONData = {
       "string-apostrophes": "^5.0.0",
       "string-dashes": "^2.0.0",
       "string-remove-widows": "^5.0.0",
-      "unified": "^11.0.5",
-      "vfile": "^6.0.3"
+      "unified": "^11.0.6",
+      "vfile": "^6.0.4"
     },
     "engines": {
       "node": ">=20.19.4"
