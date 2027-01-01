@@ -624,7 +624,9 @@ function prepLine(
       );
     // if (pad) {
     let startPoint = 0;
-    for (let y = 0, len = source.length; y < len; y++) {
+    const len = source.length;
+    let y = 0;
+    for (; y < len; y++) {
       // the charcode is read inside the log, not hoisted into a local above it
       DEV &&
         console.log(
