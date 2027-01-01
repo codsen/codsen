@@ -524,7 +524,9 @@ export async function updateVersions({
 
           if (isPlainObject(parsedContents.dependencies)) {
             let keys = Object.keys(parsedContents.dependencies);
-            for (let y = 0, len2 = keys.length; y < len2; y++) {
+            const len2 = keys.length;
+            let y = 0;
+            for (; y < len2; y++) {
               // delete this dependency from lect.various.devDependencies if present
               // ---------------------
               if (
