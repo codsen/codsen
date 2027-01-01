@@ -253,7 +253,8 @@ function rangeAlternatives(value: string): string[] | undefined {
 }
 
 function expandBraces(pattern: string): string[] {
-  for (let index = 0; index < pattern.length; index++) {
+  let index = 0;
+  for (; index < pattern.length; index++) {
     if (pattern[index] === "\\") {
       index++;
       continue;
@@ -281,7 +282,8 @@ function expandBraces(pattern: string): string[] {
 }
 
 function expandSlashExtglobs(pattern: string): string[] {
-  for (let index = 0; index < pattern.length - 1; index++) {
+  let index = 0;
+  for (; index < pattern.length - 1; index++) {
     if (pattern[index] === "\\") {
       index++;
       continue;
