@@ -55,7 +55,9 @@ function ensureXIsNotPresentBeforeOneOfY(
   y: string[] = [],
 ): boolean {
   DEV && console.log(`014e ensureXIsNotPresentBeforeOneOfY() called`);
-  for (let i = startingIdx, len = str.length; i < len; i++) {
+  const len = str.length;
+  let i = startingIdx;
+  for (; i < len; i++) {
     DEV && console.log(`016e str[i] = ${str[i]}`);
     if (y.some((oneOfStr) => str.startsWith(oneOfStr, i))) {
       // it's escape clause, bracket or whatever was reached and yet,
