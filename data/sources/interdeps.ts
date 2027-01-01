@@ -103,8 +103,8 @@ export const interdeps = [
   },
   {
     "name": "codsen-glob",
-    "tarballSizeBytes": 7657,
-    "unpackedSizeBytes": 20718,
+    "tarballSizeBytes": 7663,
+    "unpackedSizeBytes": 20720,
     "imports": []
   },
   {
@@ -153,8 +153,8 @@ export const interdeps = [
   },
   {
     "name": "detergent",
-    "tarballSizeBytes": 136818,
-    "unpackedSizeBytes": 459905,
+    "tarballSizeBytes": 136814,
+    "unpackedSizeBytes": 459933,
     "imports": [
       "all-named-html-entities",
       "codsen-utils",
@@ -205,8 +205,8 @@ export const interdeps = [
   },
   {
     "name": "email-comb",
-    "tarballSizeBytes": 82777,
-    "unpackedSizeBytes": 255740,
+    "tarballSizeBytes": 82781,
+    "unpackedSizeBytes": 255752,
     "imports": [
       "array-pull-all-with-glob",
       "codsen-utils",
@@ -235,8 +235,8 @@ export const interdeps = [
   },
   {
     "name": "generate-atomic-css",
-    "tarballSizeBytes": 14737,
-    "unpackedSizeBytes": 40913,
+    "tarballSizeBytes": 14726,
+    "unpackedSizeBytes": 40907,
     "imports": [
       "codsen-utils",
       "string-left-right"
@@ -292,8 +292,8 @@ export const interdeps = [
   },
   {
     "name": "is-html-attribute-closing",
-    "tarballSizeBytes": 18956,
-    "unpackedSizeBytes": 53195,
+    "tarballSizeBytes": 18978,
+    "unpackedSizeBytes": 53197,
     "imports": [
       "html-all-known-attributes",
       "is-char-suitable-for-html-attr-name",
@@ -582,8 +582,8 @@ export const interdeps = [
   },
   {
     "name": "string-apostrophes",
-    "tarballSizeBytes": 14424,
-    "unpackedSizeBytes": 45036,
+    "tarballSizeBytes": 14423,
+    "unpackedSizeBytes": 45030,
     "imports": [
       "codsen-utils",
       "ranges-apply"
@@ -712,8 +712,8 @@ export const interdeps = [
   },
   {
     "name": "string-remove-widows",
-    "tarballSizeBytes": 29799,
-    "unpackedSizeBytes": 85437,
+    "tarballSizeBytes": 29833,
+    "unpackedSizeBytes": 85444,
     "imports": [
       "codsen-utils",
       "ranges-apply",
@@ -781,8 +781,8 @@ export const interdeps = [
   },
   {
     "name": "update-versions",
-    "tarballSizeBytes": 16279,
-    "unpackedSizeBytes": 59534,
+    "tarballSizeBytes": 16291,
+    "unpackedSizeBytes": 59566,
     "imports": [
       "codsen-glob",
       "codsen-utils",
