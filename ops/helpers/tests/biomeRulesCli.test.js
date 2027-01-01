@@ -933,4 +933,117 @@ export const label = ready ? "ready" : "waiting";
   equal(good.report.diagnostics, [], "43.04");
 });
 
+test("44 - a labelled scan catches each inline capture from email-comb", () => {
+  const filename = "packages/fixture/src/main.ts";
+  for (const statement of [
+    "if (markers.some(value => str.startsWith(value, i))) continue stepOuter;",
+    'if (matchRight(str, i, "body", { cb: (_ch, _rest, at) => at - i > 5 })) continue stepOuter;',
+    'if (matchLeft(str, i, "body", { cb() { return i > 0; } })) continue stepOuter;',
+  ]) {
+    const body = `{ for (let j = 0; j < 3; j++) { ${statement} } }`;
+    const bad = lint({
+      [filename]: `stepOuter: for (let i = 0; i < str.length; i++) ${body}`,
+    });
+    equal(bad.status, 1, "44.01");
+    equal(
+      hasPluginDiagnostic(bad, "'i'", "V8", "before the loop"),
+      true,
+      "44.02",
+    );
+    const good = lint({
+      [filename]: `let i = 0; stepOuter: for (; i < str.length; i++) ${body}`,
+    });
+    equal(good.status, 0, "44.03");
+    equal(good.report.diagnostics, [], "44.04");
+  }
+});
+
+test("45 - report each captured binding once across nested loops and writes", () => {
+  const bad = lint({
+    "packages/fixture/src/scan.ts": `for (let left = 0, right = 9; left < right; left++) {
+  for (let other = 0; other < 3; other++) {
+    values.find(function (value) { return value === left || this.has(left); }, seen);
+    values.some(() => { right = 2; return true; });
+  }
+}`,
+  });
+  equal(bad.status, 1, "45.01");
+  equal(bad.report.diagnostics.length, 2, "45.02");
+  equal(hasPluginDiagnostic(bad, "'left'"), true, "45.03");
+  equal(hasPluginDiagnostic(bad, "'right'"), true, "45.04");
+});
+
+test("46 - only runtime references to the loop binding count", () => {
+  const good = lint({
+    "packages/fixture/src/scan.ts": `export function scan(values: number[]) {
+  for (let i = 0; i < values.length; i++) {
+    const snapshot = i;
+    values.some(i => i === snapshot);
+    values.find((value: typeof i) => value === 1);
+    values.filter(value => ({ i: value }).i > 0);
+    values.some(() => { const i = 1; return i > 0; });
+  }
+  for (const i of values) values.some(value => value === i);
+  for (const i in values) values.some(value => String(value) === i);
+}`,
+  });
+  equal(good.status, 0, "46.01");
+  equal(good.report.diagnostics, [], "46.02");
+});
+
+test("47 - a retained or deferred callback can need its own index", () => {
+  const good = lint({
+    "packages/fixture/src/scan.ts": `for (let i = 0; i < 10; i++) {
+  cb(i, i + 1, (offset) => { i += offset; });
+}
+for (let i = 0; i < 10; i++) values.map(async () => i);
+for (let i = 0; i < 10; i++) values.map(function* () { yield i; });
+for (let i = 0; i < 10; i++) values.map(() => () => i);
+for (let i = 0; i < 10; i++) values.map(readReceiver, () => i);
+for (let i = 0; i < 10; i++) setTimeout(() => values.some(v => v === i), 0);
+for (let i = 0; i < 10; i++) {
+  values.some(value => value === i);
+  handlers.push(() => i);
+}`,
+  });
+  equal(good.status, 0, "47.01");
+  equal(good.report.diagnostics, [], "47.02");
+});
+
+test("48 - the loop rule covers CLI code without rewriting it or linting test fixtures", () => {
+  const source = `export function scan(values) {
+  for (let pos = 0; pos < values.length; pos++) {
+    values.filter((item) => item === pos);
+  }
+}
+`;
+  const bad = lint(
+    { "packages/fixture/cli.js": source },
+    { command: "check", args: ["--write", "--unsafe"] },
+  );
+  equal(bad.status, 1, "48.01");
+  equal(hasPluginDiagnostic(bad, "'pos'"), true, "48.02");
+  const good = lint({
+    "packages/fixture/test/example.js": source,
+    "ops/sentinel.js": source,
+  });
+  equal(good.status, 0, "48.03");
+  equal(good.report.diagnostics, [], "48.04");
+});
+
+test("49 - an immediate call is checked and a lazy mapper can keep its own index", () => {
+  const bad = lint({
+    "packages/fixture/src/scan.ts": `for (let n = 3; n > 0; --n) record((() => n)());`,
+  });
+  equal(bad.status, 1, "49.01");
+  equal(hasPluginDiagnostic(bad, "'n'"), true, "49.02");
+  const good = lint({
+    "packages/fixture/src/scan.ts": `// biome-ignore lint/plugin/noCapturedLoopIndex: The iterator stores its mapper until consumption.
+for (let n = 3; n > 0; --n) pending.push(iterator.map(() => n));
+`,
+  });
+  equal(good.status, 0, "49.03");
+  equal(good.report.diagnostics, [], "49.04");
+});
+
 test.run();

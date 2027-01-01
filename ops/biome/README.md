@@ -1,5 +1,41 @@
 # Biome checks
 
+## Captured loop counters
+
+In [email-comb PR #152](https://github.com/codsen/codsen/pull/152), Mathias
+Lundell traced intermittent stalls on Node 24 and 26 to a character scan.
+Two callbacks captured the `let` counter declared in the `for` header. V8 could
+enter and leave optimized code on every character.
+
+If every callback finishes in the current iteration, declare the counter
+immediately before the loop. Keep it inside any enclosing loop so each pass
+starts at the original index.
+
+```js
+let i = 0;
+for (; i < str.length; i++) {
+  if (markers.some((marker) => str.startsWith(marker, i))) break;
+}
+```
+
+The `noCapturedLoopIndex` Biome plugin checks `packages/*/src/**` and
+`packages/*/cli.js`. It resolves references to individual `let` bindings in
+classic `for` headers. A callback parameter shadowing the index is harmless.
+The plugin recognizes immediate calls, inline callbacks to common array
+methods, and the `cb` option of the four `string-match-left-right` matchers.
+It skips a binding if any capture is async, a generator, stored, or passed
+to an unrecognized function. Review those cases by hand.
+
+Hoisting changes what a callback can observe later. The plugin offers no
+automatic fix. Check the receiver before changing code since a custom method
+or a lazy iterator can also be called `map`. If the callback needs its own
+index, keep the declaration in the header and explain why in a
+`// biome-ignore lint/plugin/noCapturedLoopIndex` comment above the loop.
+
+Biome supplies `@biomejs/runtime/plugin` when loading the JavaScript plugin.
+Run `node_modules/.bin/uvu ops/helpers/tests biomeRulesCli` after changing
+the rule or upgrading Biome.
+
 ## uvu runner guard
 
 `require-uvu-test-run.grit` checks runtime runner imports from `uvu`, regardless

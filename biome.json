@@ -1,6 +1,12 @@
 {
   "$schema": "https://biomejs.dev/schemas/2.6.12/schema.json",
-  "plugins": ["./ops/biome/require-uvu-test-run.grit"],
+  "plugins": [
+    "./ops/biome/require-uvu-test-run.grit",
+    {
+      "path": "./ops/biome/no-captured-loop-index.js",
+      "includes": ["packages/*/src/**", "packages/*/cli.js"]
+    }
+  ],
   "vcs": {
     "enabled": true,
     "clientKind": "git",
