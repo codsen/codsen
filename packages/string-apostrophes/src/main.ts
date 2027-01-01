@@ -1130,7 +1130,8 @@ function convertAll(str: string, opts?: Partial<Opts>): convertAllRes {
 
   let len = str.length;
   // loop through the given string
-  for (let i = 0; i < len; i++) {
+  let i = 0;
+  for (; i < len; i++) {
     const currentChar = str[i];
     if (
       preppedOpts.value === undefined &&
