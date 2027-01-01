@@ -68,7 +68,7 @@ To report bugs or request features or assistance, [raise an issue](https://githu
 
 MIT License
 
-Copyright © 2010-2026 Roy Revelt and other contributors
+Copyright © 2010-2027 Roy Revelt and other contributors
 
 Some unit tests are based on email-client targeting techniques from [howtotarget.email](https://howtotarget.email).
 

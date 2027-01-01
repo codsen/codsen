@@ -28,4 +28,4 @@ For bugs, feature requests and so on, use the [Issue Tracker](https://github.com
 
 MIT License
 
-Copyright (c) 2010-2026 Roy Revelt and other contributors
+Copyright (c) 2010-2027 Roy Revelt and other contributors
