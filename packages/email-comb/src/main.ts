@@ -592,7 +592,8 @@ function cleanBlankLines(str: string, backend: HeadsAndTailsObj[]): string {
   let preformattedDepth = 0;
   let tagStartedAt: number | null = null;
 
-  for (let i = 0; i < str.length; i++) {
+  let i = 0;
+  for (; i < str.length; i++) {
     if (blankLineMatch?.index === i) {
       const matchEndsAt = i + blankLineMatch[0].length;
       // An attribute value is data, and so is raw text; a preformatted
@@ -1579,7 +1580,8 @@ function comb(str: string, opts?: InputOpts | null): Res {
   // ---------------------------------------------------------------------------
 
   // this is the main FOR loop which will traverse the input string twice:
-  for (let round = 1; round <= 2; round++) {
+  let round = 1;
+  for (; round <= 2; round++) {
     // all cleaning will be achieved within two traversals. The traversal is
     // identified by a number assigned to a variable "round". Either "round" is
     // 1 or 2.
